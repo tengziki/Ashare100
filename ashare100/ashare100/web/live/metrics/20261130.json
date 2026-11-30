@@ -1,7 +1,7 @@
 {
  "meta": {
   "quote_date": "2026-11-30",
-  "generated_at": "2026-11-30T22:24:52+08:00",
+  "generated_at": "2026-12-01T04:14:00+08:00",
   "snapshot_generated_at": "2026-11-30T22:19:29+08:00",
   "sources": {
    "kline": "腾讯前复权日 K",
@@ -153,6 +153,17 @@
    "dividend_yield": 4.8,
    "dps_fiscal_year": 2025,
    "dps_pretax": 2.016
+  },
+  "300750.SZ": {
+   "price": 218.8,
+   "ytd_return": -39.04,
+   "return_1y": -40.04,
+   "return_3y": 48.93,
+   "high_52w": 467.348,
+   "low_52w": 200.16,
+   "dividend_yield": 3.64,
+   "dps_fiscal_year": 2025,
+   "dps_pretax": 7.964
   },
   "601318.SH": {
    "price": 55.8,
@@ -1099,17 +1110,6 @@
    "dividend_yield": 0.04,
    "dps_fiscal_year": 2025,
    "dps_pretax": 0.1
-  },
-  "300750.SZ": {
-   "price": 218.8,
-   "ytd_return": -39.04,
-   "return_1y": -40.04,
-   "return_3y": 48.93,
-   "high_52w": 467.348,
-   "low_52w": 200.16,
-   "dividend_yield": 3.64,
-   "dps_fiscal_year": 2025,
-   "dps_pretax": 7.964
   }
  },
  "errors": {}
