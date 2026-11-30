@@ -784,5 +784,12 @@
   "bytes": 8919,
   "via": "sse-e-avatar",
   "px": 78
+ },
+ "300604.SZ": {
+  "file": "300604.SZ.png",
+  "source": "https://www.google.com/s2/favicons?domain=www.hzcctech.com&sz=128",
+  "bytes": 7304,
+  "via": "google-s2",
+  "px": 64
  }
 }
