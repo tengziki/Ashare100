@@ -53,12 +53,6 @@
   "last_rank": 100,
   "profile_status": "auto_profile"
  },
- "600989.SH": {
-  "name": "宝丰能源",
-  "exited_on": "2026-11-27",
-  "last_rank": 94,
-  "profile_status": "verified_snapshot"
- },
  "000776.SZ": {
   "name": "广发证券",
   "exited_on": "2026-11-30",
@@ -70,5 +64,11 @@
   "exited_on": "2026-12-01",
   "last_rank": 100,
   "profile_status": "auto_profile"
+ },
+ "300033.SZ": {
+  "name": "同花顺",
+  "exited_on": "2026-12-01",
+  "last_rank": 98,
+  "profile_status": "verified_snapshot"
  }
 }
