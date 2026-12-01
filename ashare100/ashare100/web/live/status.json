@@ -15,7 +15,7 @@
    "schedule": "收盘榜单后接力",
    "warn_hours": 28,
    "stale_hours": 52,
-   "last_success": "2026-12-01T11:40:52+08:00",
+   "last_success": "2026-12-01T15:15:20+08:00",
    "data_date": "2026-12-01",
    "detail": "100/100 家",
    "problems": []
@@ -41,5 +41,5 @@
    "problems": []
   }
  },
- "updated": "2026-12-01T15:13:42+08:00"
+ "updated": "2026-12-01T15:15:20+08:00"
 }
