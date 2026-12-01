@@ -29,12 +29,6 @@
   "last_rank": 100,
   "profile_status": "verified_snapshot"
  },
- "300408.SZ": {
-  "name": "三环集团",
-  "exited_on": "2026-11-13",
-  "last_rank": 94,
-  "profile_status": "verified_snapshot"
- },
  "688795.SH": {
   "name": "摩尔线程-U",
   "exited_on": "2026-11-19",
@@ -70,5 +64,11 @@
   "exited_on": "2026-11-30",
   "last_rank": 100,
   "profile_status": "verified_snapshot"
+ },
+ "300604.SZ": {
+  "name": "长川科技",
+  "exited_on": "2026-12-01",
+  "last_rank": 100,
+  "profile_status": "auto_profile"
  }
 }

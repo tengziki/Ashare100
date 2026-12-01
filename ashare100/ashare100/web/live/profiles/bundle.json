@@ -1,10 +1,10 @@
 {
  "meta": {
-  "snapshot": "snapshots/20261130T141930Z.json",
-  "generated_at": "2026-11-30T22:20:29+08:00",
+  "snapshot": "snapshots/20261201T033612Z.json",
+  "generated_at": "2026-12-01T11:37:12+08:00",
   "baseline": "data.js",
   "verified_changed": 5,
-  "auto": 1,
+  "auto": 0,
   "missing": []
  },
  "profiles": {
@@ -971,510 +971,6 @@
     }
    }
   },
-  "600809.SH": {
-   "status": "verified_snapshot",
-   "profile": {
-    "identity": {
-     "code": "600809",
-     "exchange": "SH",
-     "board": "主板",
-     "name_full": "山西杏花村汾酒厂股份有限公司",
-     "name_abbr": "山西汾酒",
-     "aliases": [],
-     "name_en": "Shanxi Xinghuacun Fen Wine Factory Co.,Ltd.",
-     "former_names": [
-      "山西汾酒→G汾酒"
-     ],
-     "industry_sw1": "食品饮料",
-     "industry_sw2": "白酒Ⅱ",
-     "list_date": "1994-01-06",
-     "found_date": "1985-12-25",
-     "province": "山西",
-     "city": null,
-     "website": "www.fenjiu.com.cn",
-     "chairman": "袁清茂",
-     "employees": 14026,
-     "business_summary": "汾酒、竹叶青酒、杏花村酒及其系列酒的生产、销售",
-     "profile": "山西杏花村汾酒厂股份有限公司是以生产销售汾酒、竹叶青酒和杏花村酒为主,集白酒、大健康产业、产业链、文化旅游、产业基金于一体的省管重要骨干企业,是国家工信部认定的“全国工业品牌培育示范企业”、国务院国资委“国企改革双百行动”入选企业。公司拥有“杏花村”“竹叶青”“汾”三件中国驰名商标。杏花村汾酒老作坊遗址是全国重点文物保护单位,入选世界文化遗产预备名单;杏花村汾酒酿制技艺是首批国家级非物质文化遗产,竹叶青酒泡制技艺是省级非物质文化遗产;汾酒技术中心是国家级企业技术中心、博士后科研工作站。公司同时还是全国企业文化示范基地、全国十大工业旅游示范基地、国家级酒文化学术活动基地等。汾酒既是中国名白酒的杰出代表,也是清香型白酒国家标准的制定者。汾酒文化源远流长,悠久的酿造历史,精湛的酿造技艺,卓越的清香品质,被誉为“中国白酒产业的奠基者、传承中国白酒文化的火炬手、中国白酒酿造技艺的教科书、见证中国白酒发展历史的活化石”,是“国酒之源,清香之祖,文化之根”,是当之无愧的“中国酒魂”。杏花村已有6000多年的酿酒历史。早在1500年前的南北朝时期,汾酒就作为宫廷御酒受到北齐武成帝的推崇,载入廿四史。晚唐大诗人杜牧的“借问酒家何处有,牧童遥指杏花村”使汾酒家喻户晓。1915年,汾酒在巴拿马万国博览会上荣获甲等大奖章,成为获此殊荣的唯一中国白酒品牌。1949年,山西杏花村汾酒厂成立,汾酒、竹叶青酒成为新中国第一届全国政治协商会议和开国大典国宴用酒。近年来,公司相继获得国家质量管理奖、国家科技进步奖、国家技术发明奖、全国国企管理创新成果一等奖、中国商标金奖、山西省政府质量奖等多项荣誉。全体汾酒人将在习近平新时代中国特色社会主义思想指引下,在省委、省政府的坚强领导下,在省国资委、省国资运营公司的正确指导下,在社会各界的大力支持下,贯彻党的二十大精神,践行汾酒复兴纲领,公正立道、科学经营、重点突破、提势增能,以更高的政治站位和责任担当,进一步解放思想、守正创新,求真务实、团结奋斗,推动汾酒高质量发展!",
-     "st_status": null,
-     "audit_opinion": "标准无保留意见"
-    },
-    "financials": {
-     "unit": "CNY",
-     "annual": [
-      {
-       "fiscal_year": 2021,
-       "report_date": "2021-12-31",
-       "revenue": 19970986259.0,
-       "revenue_yoy": 42.75,
-       "net_profit": 5313612016.0,
-       "net_profit_yoy": 72.56,
-       "net_profit_deducted": 5259396088.0,
-       "gross_margin": 74.91,
-       "net_margin": 26.99,
-       "eps": 4.375,
-       "bvps": 12.48,
-       "roe": 42.04,
-       "roa": 21.67,
-       "debt_ratio": 47.97,
-       "total_liab": 14367804020.0,
-       "total_assets": 29951644820,
-       "ocf_to_np": null,
-       "ocf": 7645105077.97
-      },
-      {
-       "fiscal_year": 2022,
-       "report_date": "2022-12-31",
-       "revenue": 26213860718.0,
-       "revenue_yoy": 31.26,
-       "net_profit": 8095872133.0,
-       "net_profit_yoy": 52.36,
-       "net_profit_deducted": 8087317895.0,
-       "gross_margin": 75.36,
-       "net_margin": 31.12,
-       "eps": 6.649,
-       "bvps": 17.48,
-       "roe": 44.74,
-       "roa": 24.48,
-       "debt_ratio": 40.73,
-       "total_liab": 14944976112.0,
-       "total_assets": 36692796740,
-       "ocf_to_np": null,
-       "ocf": 10310203977.44
-      },
-      {
-       "fiscal_year": 2023,
-       "report_date": "2023-12-31",
-       "revenue": 31928483054.0,
-       "revenue_yoy": 21.8,
-       "net_profit": 10438114410.0,
-       "net_profit_yoy": 28.93,
-       "net_profit_deducted": 10444776853.0,
-       "gross_margin": 75.31,
-       "net_margin": 32.76,
-       "eps": 8.563,
-       "bvps": 22.82,
-       "roe": 43.06,
-       "roa": 25.89,
-       "debt_ratio": 35.88,
-       "total_liab": 15820768150.0,
-       "total_assets": 44093556717,
-       "ocf_to_np": null,
-       "ocf": 7225083460.39
-      },
-      {
-       "fiscal_year": 2024,
-       "report_date": "2024-12-31",
-       "revenue": 36010992321.0,
-       "revenue_yoy": 12.79,
-       "net_profit": 12242884324.0,
-       "net_profit_yoy": 17.29,
-       "net_profit_deducted": 12245617493.0,
-       "gross_margin": 76.2,
-       "net_margin": 34.03,
-       "eps": 10.035,
-       "bvps": 28.49,
-       "roe": 39.68,
-       "roa": 25.11,
-       "debt_ratio": 34.19,
-       "total_liab": 18290715229.0,
-       "total_assets": 53497265952,
-       "ocf_to_np": null,
-       "ocf": 12172323337.21
-      },
-      {
-       "fiscal_year": 2025,
-       "report_date": "2025-12-31",
-       "revenue": 38718257658.0,
-       "revenue_yoy": 7.52,
-       "net_profit": 12246329337.0,
-       "net_profit_yoy": 0.03,
-       "net_profit_deducted": 12253039163.0,
-       "gross_margin": 74.85,
-       "net_margin": 31.76,
-       "eps": 10.038,
-       "bvps": 32.49,
-       "roe": 33.48,
-       "roa": 22.39,
-       "debt_ratio": 28.74,
-       "total_liab": 16189005334.0,
-       "total_assets": 56329176527,
-       "ocf_to_np": null,
-       "ocf": 9013519822.15
-      }
-     ],
-     "latest": {
-      "report_period": "2026-09-30",
-      "report_type": "2026年三季报",
-      "revenue": 28381899020.0,
-      "revenue_yoy": -13.8,
-      "net_profit": 8337890045.0,
-      "net_profit_yoy": -26.89,
-      "net_profit_deducted": 8337084204.0,
-      "gross_margin": 74.01,
-      "net_margin": 29.51,
-      "eps": 6.83,
-      "roe": 20.26,
-      "debt_ratio": 30.96,
-      "ocf": 7934297538.9
-     },
-     "derived": {
-      "revenue_cagr_3y": 13.88,
-      "net_profit_cagr_3y": 14.79,
-      "receivables_to_revenue": null,
-      "goodwill_to_equity": null
-     }
-    },
-    "shareholders": {
-     "controller": "山西省人民政府国有资产监督管理委员会",
-     "controlling_shareholder": null,
-     "controlling_ratio": null,
-     "top10": [
-      {
-       "rank": 1,
-       "name": "山西杏花村汾酒集团有限责任公司",
-       "hold_num": 691089466.0,
-       "hold_ratio": 56.65,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 2,
-       "name": "华创鑫睿(香港)有限公司",
-       "hold_num": 111913697.0,
-       "hold_ratio": 9.17,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 3,
-       "name": "中国银行股份有限公司-招商中证白酒指数分级证券投资基金",
-       "hold_num": 51856468.0,
-       "hold_ratio": 4.25,
-       "hold_num_change": 8373297.0
-      },
-      {
-       "rank": 4,
-       "name": "香港中央结算有限公司",
-       "hold_num": 18537343.0,
-       "hold_ratio": 1.52,
-       "hold_num_change": -3608039.0
-      },
-      {
-       "rank": 5,
-       "name": "中国建设银行股份有限公司-鹏华中证酒交易型开放式指数证券投资基金",
-       "hold_num": 14007245.0,
-       "hold_ratio": 1.15,
-       "hold_num_change": -649194.0
-      },
-      {
-       "rank": 6,
-       "name": "山西杏花村国际贸易有限责任公司",
-       "hold_num": 8251558.0,
-       "hold_ratio": 0.68,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 7,
-       "name": "中国农业银行股份有限公司-易方达消费行业股票型证券投资基金",
-       "hold_num": 7539090.0,
-       "hold_ratio": 0.62,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 8,
-       "name": "中国工商银行股份有限公司-中证主要消费交易型开放式指数证券投资基金",
-       "hold_num": 6539053.0,
-       "hold_ratio": 0.54,
-       "hold_num_change": -127200.0
-      },
-      {
-       "rank": 9,
-       "name": "瑞众人寿保险有限责任公司-自有资金",
-       "hold_num": 5572077.0,
-       "hold_ratio": 0.46,
-       "hold_num_change": 827434.0
-      },
-      {
-       "rank": 10,
-       "name": "阿布达比投资局-自有资金",
-       "hold_num": 4816497.0,
-       "hold_ratio": 0.39,
-       "hold_num_change": null
-      }
-     ],
-     "top10_date": "2026-09-30",
-     "holder_num": 113888.0,
-     "holder_num_change_pct": -3.41,
-     "holder_num_date": "2026-09-30",
-     "inst_hold_ratio": null,
-     "northbound_ratio": 1.52,
-     "executives": [
-      {
-       "name": "袁清茂",
-       "title": "董事长",
-       "pay": null
-      },
-      {
-       "name": "陈曦",
-       "title": "董事会秘书",
-       "pay": null
-      }
-     ],
-     "pledge_ratio_total": null,
-     "unlock_12m": []
-    },
-    "dividends": {
-     "annual": [
-      {
-       "fiscal_year": 2021,
-       "dps_pretax": 1.8,
-       "total_amount": 2196132159.6,
-       "payout_ratio": 41.33,
-       "dividend_yield": null,
-       "ex_date": "2022-06-28"
-      },
-      {
-       "fiscal_year": 2022,
-       "dps_pretax": 3.32,
-       "total_amount": 4050281217.04,
-       "payout_ratio": 50.03,
-       "dividend_yield": null,
-       "ex_date": "2023-06-26"
-      },
-      {
-       "fiscal_year": 2023,
-       "dps_pretax": 4.37,
-       "total_amount": 5331243650.14,
-       "payout_ratio": 51.07,
-       "dividend_yield": null,
-       "ex_date": "2024-07-05"
-      },
-      {
-       "fiscal_year": 2024,
-       "dps_pretax": 6.06,
-       "total_amount": 7392983185.32,
-       "payout_ratio": 60.39,
-       "dividend_yield": null,
-       "ex_date": "2025-07-07"
-      },
-      {
-       "fiscal_year": 2025,
-       "dps_pretax": 6.56,
-       "total_amount": 8002965296.32,
-       "payout_ratio": 65.35,
-       "dividend_yield": null,
-       "ex_date": "2026-07-31"
-      }
-     ],
-     "consecutive_years": 5,
-     "cum_dividend_5y": 26973605508.42,
-     "cum_netprofit_5y": 48336812220.0,
-     "payout_5y": 55.8,
-     "buyback_3y": null
-    },
-    "peers": {
-     "peer_codes": [],
-     "segments": [
-      {
-       "name": "汾酒",
-       "revenue": 37441361212.24,
-       "ratio": 96.7,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "其他酒类",
-       "revenue": 1151373260.88,
-       "ratio": 2.97,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "其他(补充)",
-       "revenue": 125523184.62,
-       "ratio": 0.32,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "省外",
-       "revenue": 25202184766.32,
-       "ratio": 65.09,
-       "type": "region",
-       "period": "2025年报"
-      },
-      {
-       "name": "省内",
-       "revenue": 13390549706.8,
-       "ratio": 34.58,
-       "type": "region",
-       "period": "2025年报"
-      },
-      {
-       "name": "其他(补充)",
-       "revenue": 125523184.62,
-       "ratio": 0.32,
-       "type": "region",
-       "period": "2025年报"
-      }
-     ]
-    },
-    "announcements": {
-     "items": [
-      {
-       "title": "2026年第三季度报告",
-       "date": "2026-10-29",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636805.PDF"
-      },
-      {
-       "title": "2026年前三季度经营数据公告",
-       "date": "2026-10-29",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636798.PDF"
-      },
-      {
-       "title": "关于召开2026年第三季度业绩说明会的公告",
-       "date": "2026-10-29",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636773.PDF"
-      },
-      {
-       "title": "第九届董事会第十八次会议决议公告",
-       "date": "2026-08-31",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225535295.PDF"
-      },
-      {
-       "title": "2026年半年度报告",
-       "date": "2026-08-31",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225535289.PDF"
-      },
-      {
-       "title": "董事会秘书工作制度(2026年8月)",
-       "date": "2026-08-31",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225535017.PDF"
-      },
-      {
-       "title": "关于召开2026年半年度业绩说明会的公告",
-       "date": "2026-08-31",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534739.PDF"
-      },
-      {
-       "title": "董事会提名委员会议事规则(2026年8月)",
-       "date": "2026-08-31",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534333.PDF"
-      },
-      {
-       "title": "2026年半年度报告摘要",
-       "date": "2026-08-31",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534322.PDF"
-      },
-      {
-       "title": "董事会薪酬与考核委员会议事规则(2026年8月)",
-       "date": "2026-08-31",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534236.PDF"
-      },
-      {
-       "title": "董事会审计委员会议事规则(2026年8月)",
-       "date": "2026-08-31",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534220.PDF"
-      },
-      {
-       "title": "2026年半年度经营数据公告",
-       "date": "2026-08-31",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534145.PDF"
-      },
-      {
-       "title": "董事会战略委员会议事规则(2026年8月)",
-       "date": "2026-08-31",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534124.PDF"
-      },
-      {
-       "title": "关于董事会秘书离任暨聘任董事会秘书的公告",
-       "date": "2026-07-29",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225444330.PDF"
-      },
-      {
-       "title": "关于公司高级管理人员离任暨聘任总会计师的公告",
-       "date": "2026-07-29",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225444318.PDF"
-      },
-      {
-       "title": "2025年年度权益分派实施公告",
-       "date": "2026-07-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-07-27/1225442097.PDF"
-      },
-      {
-       "title": "2025年度股东会决议公告",
-       "date": "2026-06-17",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-06-17/1225374611.PDF"
-      },
-      {
-       "title": "第九届董事会第十三次会议决议公告",
-       "date": "2026-06-17",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-06-17/1225374605.PDF"
-      },
-      {
-       "title": "2025年度股东会法律意见书",
-       "date": "2026-06-17",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-06-17/1225374602.PDF"
-      },
-      {
-       "title": "2025年度股东会资料",
-       "date": "2026-06-09",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-06-09/1225357542.PDF"
-      }
-     ],
-     "count_12m": 67
-    },
-    "qa": {
-     "items": []
-    },
-    "_extras": {
-     "announcements": {
-      "fetched_at": "2026-10-30T00:01:11+08:00",
-      "error": null
-     },
-     "qa": {
-      "fetched_at": "2026-10-30T00:01:44+08:00",
-      "error": null
-     }
-    },
-    "review": {
-     "reviewer": "自动复核（scripts/auto_review.py）",
-     "note": "与巨潮年报摘要、权益分派实施公告交叉核对营收、归母净利润、审计意见与分红",
-     "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
-     "fetched_at": "2026-11-06T11:35:58+08:00",
-     "reviewed_at": "2026-11-07T13:15:05+08:00",
-     "method": "auto",
-     "checks": {
-      "revenue": "2025 年营业收入与《2025年年度报告摘要》一致（差 0.00%）",
-      "net_profit": "2025 年归母净利润与《2025年年度报告摘要》一致（差 0.00%）",
-      "audit_opinion": "2025 年报审计意见：标准无保留意见",
-      "dividend": "2025 年每股派息 6.56 元与 1 份权益分派实施公告合计 6.56 元一致"
-     },
-     "sources": [
-      "https://static.cninfo.com.cn/finalpage/2026-04-23/1225156765.PDF"
-     ]
-    }
-   }
-  },
   "601009.SH": {
    "status": "verified_snapshot",
    "profile": {
@@ -1981,6 +1477,510 @@
     }
    }
   },
+  "600809.SH": {
+   "status": "verified_snapshot",
+   "profile": {
+    "identity": {
+     "code": "600809",
+     "exchange": "SH",
+     "board": "主板",
+     "name_full": "山西杏花村汾酒厂股份有限公司",
+     "name_abbr": "山西汾酒",
+     "aliases": [],
+     "name_en": "Shanxi Xinghuacun Fen Wine Factory Co.,Ltd.",
+     "former_names": [
+      "山西汾酒→G汾酒"
+     ],
+     "industry_sw1": "食品饮料",
+     "industry_sw2": "白酒Ⅱ",
+     "list_date": "1994-01-06",
+     "found_date": "1985-12-25",
+     "province": "山西",
+     "city": null,
+     "website": "www.fenjiu.com.cn",
+     "chairman": "袁清茂",
+     "employees": 14026,
+     "business_summary": "汾酒、竹叶青酒、杏花村酒及其系列酒的生产、销售",
+     "profile": "山西杏花村汾酒厂股份有限公司是以生产销售汾酒、竹叶青酒和杏花村酒为主,集白酒、大健康产业、产业链、文化旅游、产业基金于一体的省管重要骨干企业,是国家工信部认定的“全国工业品牌培育示范企业”、国务院国资委“国企改革双百行动”入选企业。公司拥有“杏花村”“竹叶青”“汾”三件中国驰名商标。杏花村汾酒老作坊遗址是全国重点文物保护单位,入选世界文化遗产预备名单;杏花村汾酒酿制技艺是首批国家级非物质文化遗产,竹叶青酒泡制技艺是省级非物质文化遗产;汾酒技术中心是国家级企业技术中心、博士后科研工作站。公司同时还是全国企业文化示范基地、全国十大工业旅游示范基地、国家级酒文化学术活动基地等。汾酒既是中国名白酒的杰出代表,也是清香型白酒国家标准的制定者。汾酒文化源远流长,悠久的酿造历史,精湛的酿造技艺,卓越的清香品质,被誉为“中国白酒产业的奠基者、传承中国白酒文化的火炬手、中国白酒酿造技艺的教科书、见证中国白酒发展历史的活化石”,是“国酒之源,清香之祖,文化之根”,是当之无愧的“中国酒魂”。杏花村已有6000多年的酿酒历史。早在1500年前的南北朝时期,汾酒就作为宫廷御酒受到北齐武成帝的推崇,载入廿四史。晚唐大诗人杜牧的“借问酒家何处有,牧童遥指杏花村”使汾酒家喻户晓。1915年,汾酒在巴拿马万国博览会上荣获甲等大奖章,成为获此殊荣的唯一中国白酒品牌。1949年,山西杏花村汾酒厂成立,汾酒、竹叶青酒成为新中国第一届全国政治协商会议和开国大典国宴用酒。近年来,公司相继获得国家质量管理奖、国家科技进步奖、国家技术发明奖、全国国企管理创新成果一等奖、中国商标金奖、山西省政府质量奖等多项荣誉。全体汾酒人将在习近平新时代中国特色社会主义思想指引下,在省委、省政府的坚强领导下,在省国资委、省国资运营公司的正确指导下,在社会各界的大力支持下,贯彻党的二十大精神,践行汾酒复兴纲领,公正立道、科学经营、重点突破、提势增能,以更高的政治站位和责任担当,进一步解放思想、守正创新,求真务实、团结奋斗,推动汾酒高质量发展!",
+     "st_status": null,
+     "audit_opinion": "标准无保留意见"
+    },
+    "financials": {
+     "unit": "CNY",
+     "annual": [
+      {
+       "fiscal_year": 2021,
+       "report_date": "2021-12-31",
+       "revenue": 19970986259.0,
+       "revenue_yoy": 42.75,
+       "net_profit": 5313612016.0,
+       "net_profit_yoy": 72.56,
+       "net_profit_deducted": 5259396088.0,
+       "gross_margin": 74.91,
+       "net_margin": 26.99,
+       "eps": 4.375,
+       "bvps": 12.48,
+       "roe": 42.04,
+       "roa": 21.67,
+       "debt_ratio": 47.97,
+       "total_liab": 14367804020.0,
+       "total_assets": 29951644820,
+       "ocf_to_np": null,
+       "ocf": 7645105077.97
+      },
+      {
+       "fiscal_year": 2022,
+       "report_date": "2022-12-31",
+       "revenue": 26213860718.0,
+       "revenue_yoy": 31.26,
+       "net_profit": 8095872133.0,
+       "net_profit_yoy": 52.36,
+       "net_profit_deducted": 8087317895.0,
+       "gross_margin": 75.36,
+       "net_margin": 31.12,
+       "eps": 6.649,
+       "bvps": 17.48,
+       "roe": 44.74,
+       "roa": 24.48,
+       "debt_ratio": 40.73,
+       "total_liab": 14944976112.0,
+       "total_assets": 36692796740,
+       "ocf_to_np": null,
+       "ocf": 10310203977.44
+      },
+      {
+       "fiscal_year": 2023,
+       "report_date": "2023-12-31",
+       "revenue": 31928483054.0,
+       "revenue_yoy": 21.8,
+       "net_profit": 10438114410.0,
+       "net_profit_yoy": 28.93,
+       "net_profit_deducted": 10444776853.0,
+       "gross_margin": 75.31,
+       "net_margin": 32.76,
+       "eps": 8.563,
+       "bvps": 22.82,
+       "roe": 43.06,
+       "roa": 25.89,
+       "debt_ratio": 35.88,
+       "total_liab": 15820768150.0,
+       "total_assets": 44093556717,
+       "ocf_to_np": null,
+       "ocf": 7225083460.39
+      },
+      {
+       "fiscal_year": 2024,
+       "report_date": "2024-12-31",
+       "revenue": 36010992321.0,
+       "revenue_yoy": 12.79,
+       "net_profit": 12242884324.0,
+       "net_profit_yoy": 17.29,
+       "net_profit_deducted": 12245617493.0,
+       "gross_margin": 76.2,
+       "net_margin": 34.03,
+       "eps": 10.035,
+       "bvps": 28.49,
+       "roe": 39.68,
+       "roa": 25.11,
+       "debt_ratio": 34.19,
+       "total_liab": 18290715229.0,
+       "total_assets": 53497265952,
+       "ocf_to_np": null,
+       "ocf": 12172323337.21
+      },
+      {
+       "fiscal_year": 2025,
+       "report_date": "2025-12-31",
+       "revenue": 38718257658.0,
+       "revenue_yoy": 7.52,
+       "net_profit": 12246329337.0,
+       "net_profit_yoy": 0.03,
+       "net_profit_deducted": 12253039163.0,
+       "gross_margin": 74.85,
+       "net_margin": 31.76,
+       "eps": 10.038,
+       "bvps": 32.49,
+       "roe": 33.48,
+       "roa": 22.39,
+       "debt_ratio": 28.74,
+       "total_liab": 16189005334.0,
+       "total_assets": 56329176527,
+       "ocf_to_np": null,
+       "ocf": 9013519822.15
+      }
+     ],
+     "latest": {
+      "report_period": "2026-09-30",
+      "report_type": "2026年三季报",
+      "revenue": 28381899020.0,
+      "revenue_yoy": -13.8,
+      "net_profit": 8337890045.0,
+      "net_profit_yoy": -26.89,
+      "net_profit_deducted": 8337084204.0,
+      "gross_margin": 74.01,
+      "net_margin": 29.51,
+      "eps": 6.83,
+      "roe": 20.26,
+      "debt_ratio": 30.96,
+      "ocf": 7934297538.9
+     },
+     "derived": {
+      "revenue_cagr_3y": 13.88,
+      "net_profit_cagr_3y": 14.79,
+      "receivables_to_revenue": null,
+      "goodwill_to_equity": null
+     }
+    },
+    "shareholders": {
+     "controller": "山西省人民政府国有资产监督管理委员会",
+     "controlling_shareholder": null,
+     "controlling_ratio": null,
+     "top10": [
+      {
+       "rank": 1,
+       "name": "山西杏花村汾酒集团有限责任公司",
+       "hold_num": 691089466.0,
+       "hold_ratio": 56.65,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 2,
+       "name": "华创鑫睿(香港)有限公司",
+       "hold_num": 111913697.0,
+       "hold_ratio": 9.17,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 3,
+       "name": "中国银行股份有限公司-招商中证白酒指数分级证券投资基金",
+       "hold_num": 51856468.0,
+       "hold_ratio": 4.25,
+       "hold_num_change": 8373297.0
+      },
+      {
+       "rank": 4,
+       "name": "香港中央结算有限公司",
+       "hold_num": 18537343.0,
+       "hold_ratio": 1.52,
+       "hold_num_change": -3608039.0
+      },
+      {
+       "rank": 5,
+       "name": "中国建设银行股份有限公司-鹏华中证酒交易型开放式指数证券投资基金",
+       "hold_num": 14007245.0,
+       "hold_ratio": 1.15,
+       "hold_num_change": -649194.0
+      },
+      {
+       "rank": 6,
+       "name": "山西杏花村国际贸易有限责任公司",
+       "hold_num": 8251558.0,
+       "hold_ratio": 0.68,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 7,
+       "name": "中国农业银行股份有限公司-易方达消费行业股票型证券投资基金",
+       "hold_num": 7539090.0,
+       "hold_ratio": 0.62,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 8,
+       "name": "中国工商银行股份有限公司-中证主要消费交易型开放式指数证券投资基金",
+       "hold_num": 6539053.0,
+       "hold_ratio": 0.54,
+       "hold_num_change": -127200.0
+      },
+      {
+       "rank": 9,
+       "name": "瑞众人寿保险有限责任公司-自有资金",
+       "hold_num": 5572077.0,
+       "hold_ratio": 0.46,
+       "hold_num_change": 827434.0
+      },
+      {
+       "rank": 10,
+       "name": "阿布达比投资局-自有资金",
+       "hold_num": 4816497.0,
+       "hold_ratio": 0.39,
+       "hold_num_change": null
+      }
+     ],
+     "top10_date": "2026-09-30",
+     "holder_num": 113888.0,
+     "holder_num_change_pct": -3.41,
+     "holder_num_date": "2026-09-30",
+     "inst_hold_ratio": null,
+     "northbound_ratio": 1.52,
+     "executives": [
+      {
+       "name": "袁清茂",
+       "title": "董事长",
+       "pay": null
+      },
+      {
+       "name": "陈曦",
+       "title": "董事会秘书",
+       "pay": null
+      }
+     ],
+     "pledge_ratio_total": null,
+     "unlock_12m": []
+    },
+    "dividends": {
+     "annual": [
+      {
+       "fiscal_year": 2021,
+       "dps_pretax": 1.8,
+       "total_amount": 2196132159.6,
+       "payout_ratio": 41.33,
+       "dividend_yield": null,
+       "ex_date": "2022-06-28"
+      },
+      {
+       "fiscal_year": 2022,
+       "dps_pretax": 3.32,
+       "total_amount": 4050281217.04,
+       "payout_ratio": 50.03,
+       "dividend_yield": null,
+       "ex_date": "2023-06-26"
+      },
+      {
+       "fiscal_year": 2023,
+       "dps_pretax": 4.37,
+       "total_amount": 5331243650.14,
+       "payout_ratio": 51.07,
+       "dividend_yield": null,
+       "ex_date": "2024-07-05"
+      },
+      {
+       "fiscal_year": 2024,
+       "dps_pretax": 6.06,
+       "total_amount": 7392983185.32,
+       "payout_ratio": 60.39,
+       "dividend_yield": null,
+       "ex_date": "2025-07-07"
+      },
+      {
+       "fiscal_year": 2025,
+       "dps_pretax": 6.56,
+       "total_amount": 8002965296.32,
+       "payout_ratio": 65.35,
+       "dividend_yield": null,
+       "ex_date": "2026-07-31"
+      }
+     ],
+     "consecutive_years": 5,
+     "cum_dividend_5y": 26973605508.42,
+     "cum_netprofit_5y": 48336812220.0,
+     "payout_5y": 55.8,
+     "buyback_3y": null
+    },
+    "peers": {
+     "peer_codes": [],
+     "segments": [
+      {
+       "name": "汾酒",
+       "revenue": 37441361212.24,
+       "ratio": 96.7,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "其他酒类",
+       "revenue": 1151373260.88,
+       "ratio": 2.97,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "其他(补充)",
+       "revenue": 125523184.62,
+       "ratio": 0.32,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "省外",
+       "revenue": 25202184766.32,
+       "ratio": 65.09,
+       "type": "region",
+       "period": "2025年报"
+      },
+      {
+       "name": "省内",
+       "revenue": 13390549706.8,
+       "ratio": 34.58,
+       "type": "region",
+       "period": "2025年报"
+      },
+      {
+       "name": "其他(补充)",
+       "revenue": 125523184.62,
+       "ratio": 0.32,
+       "type": "region",
+       "period": "2025年报"
+      }
+     ]
+    },
+    "announcements": {
+     "items": [
+      {
+       "title": "2026年第三季度报告",
+       "date": "2026-10-29",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636805.PDF"
+      },
+      {
+       "title": "2026年前三季度经营数据公告",
+       "date": "2026-10-29",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636798.PDF"
+      },
+      {
+       "title": "关于召开2026年第三季度业绩说明会的公告",
+       "date": "2026-10-29",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636773.PDF"
+      },
+      {
+       "title": "第九届董事会第十八次会议决议公告",
+       "date": "2026-08-31",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225535295.PDF"
+      },
+      {
+       "title": "2026年半年度报告",
+       "date": "2026-08-31",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225535289.PDF"
+      },
+      {
+       "title": "董事会秘书工作制度(2026年8月)",
+       "date": "2026-08-31",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225535017.PDF"
+      },
+      {
+       "title": "关于召开2026年半年度业绩说明会的公告",
+       "date": "2026-08-31",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534739.PDF"
+      },
+      {
+       "title": "董事会提名委员会议事规则(2026年8月)",
+       "date": "2026-08-31",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534333.PDF"
+      },
+      {
+       "title": "2026年半年度报告摘要",
+       "date": "2026-08-31",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534322.PDF"
+      },
+      {
+       "title": "董事会薪酬与考核委员会议事规则(2026年8月)",
+       "date": "2026-08-31",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534236.PDF"
+      },
+      {
+       "title": "董事会审计委员会议事规则(2026年8月)",
+       "date": "2026-08-31",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534220.PDF"
+      },
+      {
+       "title": "2026年半年度经营数据公告",
+       "date": "2026-08-31",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534145.PDF"
+      },
+      {
+       "title": "董事会战略委员会议事规则(2026年8月)",
+       "date": "2026-08-31",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534124.PDF"
+      },
+      {
+       "title": "关于董事会秘书离任暨聘任董事会秘书的公告",
+       "date": "2026-07-29",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225444330.PDF"
+      },
+      {
+       "title": "关于公司高级管理人员离任暨聘任总会计师的公告",
+       "date": "2026-07-29",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225444318.PDF"
+      },
+      {
+       "title": "2025年年度权益分派实施公告",
+       "date": "2026-07-27",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-07-27/1225442097.PDF"
+      },
+      {
+       "title": "2025年度股东会决议公告",
+       "date": "2026-06-17",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-06-17/1225374611.PDF"
+      },
+      {
+       "title": "第九届董事会第十三次会议决议公告",
+       "date": "2026-06-17",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-06-17/1225374605.PDF"
+      },
+      {
+       "title": "2025年度股东会法律意见书",
+       "date": "2026-06-17",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-06-17/1225374602.PDF"
+      },
+      {
+       "title": "2025年度股东会资料",
+       "date": "2026-06-09",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-06-09/1225357542.PDF"
+      }
+     ],
+     "count_12m": 67
+    },
+    "qa": {
+     "items": []
+    },
+    "_extras": {
+     "announcements": {
+      "fetched_at": "2026-10-30T00:01:11+08:00",
+      "error": null
+     },
+     "qa": {
+      "fetched_at": "2026-10-30T00:01:44+08:00",
+      "error": null
+     }
+    },
+    "review": {
+     "reviewer": "自动复核（scripts/auto_review.py）",
+     "note": "与巨潮年报摘要、权益分派实施公告交叉核对营收、归母净利润、审计意见与分红",
+     "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
+     "fetched_at": "2026-11-06T11:35:58+08:00",
+     "reviewed_at": "2026-11-07T13:15:05+08:00",
+     "method": "auto",
+     "checks": {
+      "revenue": "2025 年营业收入与《2025年年度报告摘要》一致（差 0.00%）",
+      "net_profit": "2025 年归母净利润与《2025年年度报告摘要》一致（差 0.00%）",
+      "audit_opinion": "2025 年报审计意见：标准无保留意见",
+      "dividend": "2025 年每股派息 6.56 元与 1 份权益分派实施公告合计 6.56 元一致"
+     },
+     "sources": [
+      "https://static.cninfo.com.cn/finalpage/2026-04-23/1225156765.PDF"
+     ]
+    }
+   }
+  },
   "600016.SH": {
    "status": "verified_snapshot",
    "profile": {
@@ -2453,494 +2453,6 @@
      "qa": {
       "fetched_at": "2026-10-27T17:23:25+08:00",
       "error": null
-     }
-    }
-   }
-  },
-  "300604.SZ": {
-   "status": "auto_profile",
-   "profile": {
-    "identity": {
-     "code": "300604",
-     "exchange": "SZ",
-     "board": "创业板",
-     "name_full": "杭州长川科技股份有限公司",
-     "name_abbr": "长川科技",
-     "aliases": [],
-     "name_en": "Hangzhou Chang Chuan Technology Co.,Ltd.",
-     "former_names": [],
-     "industry_sw1": "电子",
-     "industry_sw2": "半导体",
-     "list_date": "2017-04-17",
-     "found_date": "2008-04-10",
-     "province": "浙江",
-     "city": null,
-     "website": "www.hzcctech.com",
-     "chairman": "赵轶",
-     "employees": 4457,
-     "business_summary": "生产:半导体设备",
-     "profile": "杭州长川科技股份有限公司成立于2008年4月,是一家致力于提升集成电路专用装备技术水平、积极推动集成电路装备业升级的高新技术企业。公司于2017年4月17日在深交所创业板挂牌上市(股票代码300604)公司总部位于杭州市滨江区创智街500号。目前,在日本、上海、北京、成都、哈尔滨、苏州、内江、长沙、合肥等地设有分支机构,并先后并购新加坡AOI设备制造商STI、日本SATO公司半导体事业部和马来西亚测试设备制造商EXIS。在深耕中国大陆、台湾地区市场的同时,公司海外市场已开拓至美国、英国、德国、韩国、新加坡,马来西亚、泰国、菲律宾等国家,逐步形成全球化布局。长川科技一直致力于自主研发。公司先后被认定为高新技术企业、国家重点软件企业、工信部“专精特新”小巨人企业、国家知识产权优势企业、工信部制造业单项冠军企业等。",
-     "st_status": null,
-     "audit_opinion": null
-    },
-    "financials": {
-     "unit": "CNY",
-     "annual": [
-      {
-       "fiscal_year": 2021,
-       "report_date": "2021-12-31",
-       "revenue": 1511230398.0,
-       "revenue_yoy": 88.0,
-       "net_profit": 218236746.0,
-       "net_profit_yoy": 157.17,
-       "net_profit_deducted": 193496349.0,
-       "gross_margin": 51.83,
-       "net_margin": 14.7,
-       "eps": 0.37,
-       "bvps": 2.93,
-       "roe": 15.87,
-       "roa": 8.57,
-       "debt_ratio": 30.0,
-       "total_liab": 995526808.0,
-       "total_assets": 3318422693,
-       "ocf_to_np": null,
-       "ocf": -9637689.05
-      },
-      {
-       "fiscal_year": 2022,
-       "report_date": "2022-12-31",
-       "revenue": 2576529049.0,
-       "revenue_yoy": 70.49,
-       "net_profit": 461186507.0,
-       "net_profit_yoy": 111.32,
-       "net_profit_deducted": 395093781.0,
-       "gross_margin": 56.75,
-       "net_margin": 18.64,
-       "eps": 0.77,
-       "bvps": 3.78,
-       "roe": 22.81,
-       "roa": 11.99,
-       "debt_ratio": 39.19,
-       "total_liab": 1838575123.0,
-       "total_assets": 4691439456,
-       "ocf_to_np": null,
-       "ocf": 123522356.94
-      },
-      {
-       "fiscal_year": 2023,
-       "report_date": "2023-12-31",
-       "revenue": 1775054860.0,
-       "revenue_yoy": -31.11,
-       "net_profit": 45159576.0,
-       "net_profit_yoy": -90.21,
-       "net_profit_deducted": -76557144.0,
-       "gross_margin": 56.67,
-       "net_margin": 3.42,
-       "eps": 0.07,
-       "bvps": 4.63,
-       "roe": 1.79,
-       "roa": 1.15,
-       "debt_ratio": 41.2,
-       "total_liab": 2431274573.0,
-       "total_assets": 5901151876,
-       "ocf_to_np": null,
-       "ocf": -744096619.38
-      },
-      {
-       "fiscal_year": 2024,
-       "report_date": "2024-12-31",
-       "revenue": 3641525980.0,
-       "revenue_yoy": 105.15,
-       "net_profit": 458433340.0,
-       "net_profit_yoy": 915.14,
-       "net_profit_deducted": 414146340.0,
-       "gross_margin": 54.85,
-       "net_margin": 12.82,
-       "eps": 0.73,
-       "bvps": 5.27,
-       "roe": 14.65,
-       "roa": 7.1,
-       "debt_ratio": 49.75,
-       "total_liab": 3610549045.0,
-       "total_assets": 7257385015,
-       "ocf_to_np": null,
-       "ocf": 625571646.96
-      },
-      {
-       "fiscal_year": 2025,
-       "report_date": "2025-12-31",
-       "revenue": 5291542093.0,
-       "revenue_yoy": 45.31,
-       "net_profit": 1331383095.0,
-       "net_profit_yoy": 190.42,
-       "net_profit_deducted": 1250159053.0,
-       "gross_margin": 55.05,
-       "net_margin": 25.39,
-       "eps": 2.12,
-       "bvps": 7.48,
-       "roe": 33.05,
-       "roa": 14.79,
-       "debt_ratio": 51.03,
-       "total_liab": 5571186458.0,
-       "total_assets": 10917472973,
-       "ocf_to_np": null,
-       "ocf": 562370204.67
-      }
-     ],
-     "latest": {
-      "report_period": "2026-09-30",
-      "report_type": "2026年三季报",
-      "revenue": 5942231967.0,
-      "revenue_yoy": 57.25,
-      "net_profit": 1764726237.0,
-      "net_profit_yoy": 103.92,
-      "net_profit_deducted": 1716827361.0,
-      "gross_margin": 55.81,
-      "net_margin": 30.02,
-      "eps": 2.778,
-      "roe": 28.14,
-      "debt_ratio": 46.54,
-      "ocf": 1038692392.69
-     },
-     "derived": {
-      "revenue_cagr_3y": 27.11,
-      "net_profit_cagr_3y": 42.39,
-      "receivables_to_revenue": null,
-      "goodwill_to_equity": null
-     }
-    },
-    "shareholders": {
-     "controller": "赵轶,徐昕",
-     "controlling_shareholder": null,
-     "controlling_ratio": null,
-     "top10": [
-      {
-       "rank": 1,
-       "name": "赵轶",
-       "hold_num": 141562196.0,
-       "hold_ratio": 21.81,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 2,
-       "name": "钟锋浩",
-       "hold_num": 31720030.0,
-       "hold_ratio": 4.89,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 3,
-       "name": "香港中央结算有限公司",
-       "hold_num": 19934475.0,
-       "hold_ratio": 3.07,
-       "hold_num_change": -1891557.0
-      },
-      {
-       "rank": 4,
-       "name": "孙峰",
-       "hold_num": 16808194.0,
-       "hold_ratio": 2.59,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 5,
-       "name": "广发证券股份有限公司-国泰中证半导体材料设备主题交易型开放式指数证券投资基金",
-       "hold_num": 10913406.0,
-       "hold_ratio": 1.68,
-       "hold_num_change": -352222.0
-      },
-      {
-       "rank": 6,
-       "name": "UBS AG",
-       "hold_num": 10423409.0,
-       "hold_ratio": 1.61,
-       "hold_num_change": -2325.0
-      },
-      {
-       "rank": 7,
-       "name": "中国工商银行股份有限公司-易方达创业板交易型开放式指数证券投资基金",
-       "hold_num": 9198759.0,
-       "hold_ratio": 1.42,
-       "hold_num_change": 3817624.0
-      },
-      {
-       "rank": 8,
-       "name": "杭州长川投资管理合伙企业(有限合伙)",
-       "hold_num": 7360588.0,
-       "hold_ratio": 1.13,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 9,
-       "name": "中国银行股份有限公司-易方达中证半导体材料设备主题交易型开放式指数证券投资基金",
-       "hold_num": 5532724.0,
-       "hold_ratio": 0.85,
-       "hold_num_change": -32700.0
-      },
-      {
-       "rank": 10,
-       "name": "韩笑",
-       "hold_num": 4894300.0,
-       "hold_ratio": 0.75,
-       "hold_num_change": 0
-      }
-     ],
-     "top10_date": "2026-10-26",
-     "holder_num": 101795.0,
-     "holder_num_change_pct": -15.31,
-     "holder_num_date": "2026-09-30",
-     "inst_hold_ratio": null,
-     "northbound_ratio": 3.07,
-     "executives": [
-      {
-       "name": "赵轶",
-       "title": "董事长",
-       "pay": null
-      },
-      {
-       "name": "赵轶",
-       "title": "总经理",
-       "pay": null
-      },
-      {
-       "name": "邵靖阳",
-       "title": "董事会秘书",
-       "pay": null
-      }
-     ],
-     "pledge_ratio_total": null,
-     "unlock_12m": []
-    },
-    "dividends": {
-     "annual": [
-      {
-       "fiscal_year": 2021,
-       "dps_pretax": 0.1,
-       "total_amount": 60432872.8,
-       "payout_ratio": 27.69,
-       "dividend_yield": null,
-       "ex_date": "2022-07-20"
-      },
-      {
-       "fiscal_year": 2022,
-       "dps_pretax": 0.1,
-       "total_amount": 60794378.2,
-       "payout_ratio": 13.18,
-       "dividend_yield": null,
-       "ex_date": "2023-06-30"
-      },
-      {
-       "fiscal_year": 2023,
-       "dps_pretax": 0.1,
-       "total_amount": 62678350.2,
-       "payout_ratio": 138.79,
-       "dividend_yield": null,
-       "ex_date": "2024-07-12"
-      },
-      {
-       "fiscal_year": 2024,
-       "dps_pretax": 0.1,
-       "total_amount": 63046585.4,
-       "payout_ratio": 13.75,
-       "dividend_yield": null,
-       "ex_date": "2025-07-18"
-      },
-      {
-       "fiscal_year": 2025,
-       "dps_pretax": 0.1,
-       "total_amount": 63441861.4,
-       "payout_ratio": 4.77,
-       "dividend_yield": null,
-       "ex_date": "2026-06-04"
-      }
-     ],
-     "consecutive_years": 6,
-     "cum_dividend_5y": 310394048.0,
-     "cum_netprofit_5y": 2514399264.0,
-     "payout_5y": 12.34,
-     "buyback_3y": null
-    },
-    "peers": {
-     "peer_codes": [],
-     "segments": [
-      {
-       "name": "测试机",
-       "revenue": 3202974215.46,
-       "ratio": 60.53,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "分选机",
-       "revenue": 1568471040.77,
-       "ratio": 29.64,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "其他",
-       "revenue": 520096836.94,
-       "ratio": 9.83,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "中国境内",
-       "revenue": 4473969281.04,
-       "ratio": 84.55,
-       "type": "region",
-       "period": "2025年报"
-      },
-      {
-       "name": "中国境外",
-       "revenue": 817572812.13,
-       "ratio": 15.45,
-       "type": "region",
-       "period": "2025年报"
-      }
-     ]
-    },
-    "announcements": {
-     "items": [
-      {
-       "title": "杭州长川科技股份有限公司关于签署募集资金四方监管协议的公告",
-       "date": "2026-11-26",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225689069.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司关于首次回购公司股份的公告",
-       "date": "2026-11-25",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225686829.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
-       "date": "2026-11-25",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225686828.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司回购股份报告书",
-       "date": "2026-11-25",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225686827.PDF"
-      },
-      {
-       "title": "国浩律师（杭州）事务所关于杭州长川科技股份有限公司2026年第五次临时股东会之法律意见书",
-       "date": "2026-11-13",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225669048.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司2026年第五次临时股东会决议的公告",
-       "date": "2026-11-13",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-11-13/1225669047.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司关于召开2026年第三季度业绩说明会的公告",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627259.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司章程修正案",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627258.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司董事会议事规则（2026年10月）",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627257.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司关于公司及子公司向银行申请增加综合授信额度的公告",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627256.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司2026年第三季度报告披露的提示性公告",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627255.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司关于归还募集资金的公告",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627254.PDF"
-      },
-      {
-       "title": "华泰联合证券有限责任公司关于杭州长川科技股份有限公司使用部分闲置募集资金临时补充流动资金的核查意见",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627253.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司关于归还募集资金及继续使用部分闲置募集资金临时补充流动资金的公告",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627252.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司关于召开2026年第五次临时股东会通知的公告",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627251.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司第四届董事会第二十一次会议决议的公告",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627250.PDF"
-      },
-      {
-       "title": "2026年三季度报告",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627248.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司关于回购公司股份方案的公告",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627229.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司2026年半年度权益分派实施公告",
-       "date": "2026-10-26",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-26/1225626625.PDF"
-      },
-      {
-       "title": "杭州长川科技股份有限公司2026年前三季度业绩预告",
-       "date": "2026-10-22",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225614937.PDF"
-      }
-     ],
-     "count_12m": 203
-    },
-    "qa": {
-     "items": []
-    },
-    "_meta": {
-     "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
-     "fetched_at": "2026-11-30T11:36:11+08:00",
-     "errors": {}
-    },
-    "_extras": {
-     "announcements": {
-      "fetched_at": "2026-11-30T15:11:18+08:00",
-      "error": null
-     },
-     "qa": {
-      "fetched_at": null,
-      "error": "Unsupported 互动易需要巨潮 orgId"
      }
     }
    }
