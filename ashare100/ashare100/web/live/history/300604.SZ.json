@@ -4,8 +4,8 @@
  "exited_on": "2026-12-01",
  "exited_vs": "2026-11-30 收盘",
  "last_rank": 100,
- "now_rank": 104,
- "now_total_mv": 148249000000.0,
+ "now_rank": 97,
+ "now_total_mv": 156062000000.0,
  "profile_status": "auto_profile",
  "market": {
   "price": 238.56,
@@ -499,5 +499,5 @@
    }
   }
  },
- "now_at": "2026-12-01"
+ "now_at": "2026-12-02"
 }

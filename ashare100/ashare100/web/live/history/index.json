@@ -59,16 +59,16 @@
   "last_rank": 100,
   "profile_status": "verified_snapshot"
  },
- "300604.SZ": {
-  "name": "长川科技",
-  "exited_on": "2026-12-01",
-  "last_rank": 100,
-  "profile_status": "auto_profile"
- },
  "300033.SZ": {
   "name": "同花顺",
   "exited_on": "2026-12-01",
   "last_rank": 98,
+  "profile_status": "verified_snapshot"
+ },
+ "600016.SH": {
+  "name": "民生银行",
+  "exited_on": "2026-12-02",
+  "last_rank": 99,
   "profile_status": "verified_snapshot"
  }
 }
