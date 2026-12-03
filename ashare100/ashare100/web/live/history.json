@@ -954,5 +954,17 @@
     "base_label": "2026-12-02 12:05",
     "entered": [],
     "exited": []
+  },
+  {
+    "snapshot": "snapshots/20261203T030102Z.json",
+    "quote_date": "2026-12-03",
+    "slot": "intraday",
+    "base_label": "2026-12-02 收盘",
+    "entered": [
+      "300033.SZ"
+    ],
+    "exited": [
+      "600989.SH"
+    ]
   }
 ]

@@ -1,23 +1,23 @@
 {
  "code": "600989.SH",
  "name": "宝丰能源",
- "exited_on": "2026-11-27",
- "exited_vs": "2026-11-26 收盘",
- "last_rank": 94,
- "now_rank": 100,
- "now_total_mv": 152241000000.0,
+ "exited_on": "2026-12-03",
+ "exited_vs": "2026-12-02 收盘",
+ "last_rank": 100,
+ "now_rank": 101,
+ "now_total_mv": 152534000000.0,
  "profile_status": "verified_snapshot",
  "market": {
-  "price": 19.8,
-  "change_pct": 2.75,
-  "amount": 769520000.0,
-  "turnover_rate": 0.53,
-  "pe_ttm": 8.69,
-  "pb": 2.56,
-  "total_mv": 145201000000.0,
-  "float_mv": 145201000000.0,
-  "quote_at": "20261126161443",
-  "as_of_date": "2026-11-26"
+  "price": 20.74,
+  "change_pct": -0.1,
+  "amount": 644580000.0,
+  "turnover_rate": 0.42,
+  "pe_ttm": 9.1,
+  "pb": 2.68,
+  "total_mv": 152094000000.0,
+  "float_mv": 152094000000.0,
+  "quote_at": "20261202151102",
+  "as_of_date": "2026-12-02"
  },
  "profile": {
   "identity": {
@@ -630,5 +630,5 @@
    "count_12m": null
   }
  },
- "now_at": "2026-12-01"
+ "now_at": "2026-12-03"
 }

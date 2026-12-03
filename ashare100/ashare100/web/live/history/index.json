@@ -59,16 +59,16 @@
   "last_rank": 100,
   "profile_status": "verified_snapshot"
  },
- "300033.SZ": {
-  "name": "同花顺",
-  "exited_on": "2026-12-01",
-  "last_rank": 98,
-  "profile_status": "verified_snapshot"
- },
  "600016.SH": {
   "name": "民生银行",
   "exited_on": "2026-12-02",
   "last_rank": 99,
+  "profile_status": "verified_snapshot"
+ },
+ "600989.SH": {
+  "name": "宝丰能源",
+  "exited_on": "2026-12-03",
+  "last_rank": 100,
   "profile_status": "verified_snapshot"
  }
 }
