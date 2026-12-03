@@ -974,5 +974,17 @@
     "base_label": "2026-12-03 11:00",
     "entered": [],
     "exited": []
+  },
+  {
+    "snapshot": "snapshots/20261203T071106Z.json",
+    "quote_date": "2026-12-03",
+    "slot": "close",
+    "base_label": "2026-12-03 11:36",
+    "entered": [
+      "600989.SH"
+    ],
+    "exited": [
+      "300274.SZ"
+    ]
   }
 ]

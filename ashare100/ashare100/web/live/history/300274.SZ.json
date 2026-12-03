@@ -1,37 +1,23 @@
 {
  "code": "300274.SZ",
  "name": "阳光电源",
- "exited_on": "2026-10-26",
- "exited_vs": "2026-10-21 收盘（静态基准）",
- "last_rank": 97,
- "now_rank": 92,
- "now_total_mv": 156673000000.0,
+ "exited_on": "2026-12-03",
+ "exited_vs": "2026-12-02 收盘",
+ "last_rank": 99,
+ "now_rank": 101,
+ "now_total_mv": 152153000000.0,
  "profile_status": "verified_snapshot",
  "market": {
-  "as_of_date": "2026-10-22",
-  "price": 70.51,
-  "change_pct": -2.48,
-  "total_mv": 146182137506.24,
-  "float_mv": 111931780697.11,
-  "total_shares": 2073211424,
-  "float_shares": 1587459661,
-  "pe_ttm": 13.31,
-  "pe_static": 10.86,
-  "pb": 2.92,
-  "ps_ttm": 1.91,
-  "turnover_rate": 2.49,
-  "amount": 2810835895.0,
-  "high_52w": 208.56,
-  "low_52w": 70.4,
-  "ytd_return": -58.46,
-  "return_1y": -52.36,
-  "return_3y": 26.52,
-  "dividend_yield": 2.33,
-  "index_members": [
-   "沪深300",
-   "中证A500",
-   "创业板指"
-  ]
+  "price": 74.27,
+  "change_pct": -0.99,
+  "amount": 3843270000.0,
+  "turnover_rate": 3.23,
+  "pe_ttm": 18.83,
+  "pb": 3.11,
+  "total_mv": 153977000000.0,
+  "float_mv": 117901000000.0,
+  "quote_at": "20261202151115",
+  "as_of_date": "2026-12-02"
  },
  "profile": {
   "identity": {
@@ -654,6 +640,5 @@
    "count_12m": null
   }
  },
- "now_at": "2026-11-03",
- "exited_range": "2026-10-22 至 2026-10-26 之间"
+ "now_at": "2026-12-03"
 }
