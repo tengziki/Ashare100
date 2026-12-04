@@ -1024,5 +1024,13 @@
       "300408.SZ",
       "300604.SZ"
     ]
+  },
+  {
+    "snapshot": "snapshots/20261204T155321Z.json",
+    "quote_date": "2026-12-04",
+    "slot": "close",
+    "base_label": "2026-12-04 收盘",
+    "entered": [],
+    "exited": []
   }
 ]
