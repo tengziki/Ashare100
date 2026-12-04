@@ -59,16 +59,22 @@
   "last_rank": 100,
   "profile_status": "verified_snapshot"
  },
- "600016.SH": {
-  "name": "民生银行",
-  "exited_on": "2026-12-02",
-  "last_rank": 99,
-  "profile_status": "verified_snapshot"
- },
  "300274.SZ": {
   "name": "阳光电源",
   "exited_on": "2026-12-03",
   "last_rank": 99,
   "profile_status": "verified_snapshot"
+ },
+ "300408.SZ": {
+  "name": "三环集团",
+  "exited_on": "2026-12-04",
+  "last_rank": 96,
+  "profile_status": "verified_snapshot"
+ },
+ "300604.SZ": {
+  "name": "长川科技",
+  "exited_on": "2026-12-04",
+  "last_rank": 99,
+  "profile_status": "auto_profile"
  }
 }

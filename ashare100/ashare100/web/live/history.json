@@ -1010,5 +1010,19 @@
     "base_label": "2026-12-04 11:36",
     "entered": [],
     "exited": []
+  },
+  {
+    "snapshot": "snapshots/20261204T071105Z.json",
+    "quote_date": "2026-12-04",
+    "slot": "close",
+    "base_label": "2026-12-04 12:05",
+    "entered": [
+      "600016.SH",
+      "300124.SZ"
+    ],
+    "exited": [
+      "300408.SZ",
+      "300604.SZ"
+    ]
   }
 ]

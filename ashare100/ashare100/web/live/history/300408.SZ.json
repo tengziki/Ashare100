@@ -1,23 +1,23 @@
 {
  "code": "300408.SZ",
  "name": "三环集团",
- "exited_on": "2026-11-13",
- "exited_vs": "2026-11-12 收盘",
- "last_rank": 94,
- "now_rank": 95,
- "now_total_mv": 160916000000.0,
+ "exited_on": "2026-12-04",
+ "exited_vs": "2026-12-03 收盘",
+ "last_rank": 96,
+ "now_rank": 101,
+ "now_total_mv": 148376000000.0,
  "profile_status": "verified_snapshot",
  "market": {
-  "price": 78.21,
-  "change_pct": -2.49,
-  "amount": 4092150000.0,
-  "turnover_rate": 2.71,
-  "pe_ttm": 34.51,
-  "pb": 5.29,
-  "total_mv": 156163000000.0,
-  "float_mv": 146237000000.0,
-  "quote_at": "20261112161442",
-  "as_of_date": "2026-11-12"
+  "price": 79.32,
+  "change_pct": -1.9,
+  "amount": 3391620000.0,
+  "turnover_rate": 2.27,
+  "pe_ttm": 35.0,
+  "pb": 5.36,
+  "total_mv": 158380000000.0,
+  "float_mv": 148312000000.0,
+  "quote_at": "20261203161457",
+  "as_of_date": "2026-12-03"
  },
  "profile": {
   "identity": {
@@ -628,5 +628,5 @@
    "count_12m": null
   }
  },
- "now_at": "2026-12-01"
+ "now_at": "2026-12-04"
 }
