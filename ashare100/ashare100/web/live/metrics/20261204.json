@@ -1,8 +1,8 @@
 {
  "meta": {
   "quote_date": "2026-12-04",
-  "generated_at": "2026-12-04T15:15:05+08:00",
-  "snapshot_generated_at": "2026-12-04T15:11:05+08:00",
+  "generated_at": "2026-12-04T23:58:52+08:00",
+  "snapshot_generated_at": "2026-12-04T23:53:21+08:00",
   "sources": {
    "kline": "腾讯前复权日 K",
    "dividends": "东方财富数据中心分红明细"
@@ -248,7 +248,7 @@
    "return_1y": -23.91,
    "return_3y": 15.06,
    "high_52w": 111.462,
-   "low_52w": 72.2,
+   "low_52w": 72.02,
    "dividend_yield": 0.5,
    "dps_fiscal_year": 2025,
    "dps_pretax": 0.358
@@ -341,17 +341,6 @@
    "dps_fiscal_year": 2025,
    "dps_pretax": 1.9293
   },
-  "601166.SH": {
-   "price": 19.5,
-   "ytd_return": -2.47,
-   "return_1y": -1.54,
-   "return_3y": 71.9,
-   "high_52w": 20.65,
-   "low_52w": 16.44,
-   "dividend_yield": 5.47,
-   "dps_fiscal_year": 2025,
-   "dps_pretax": 1.066
-  },
   "688347.SH": {
    "price": 208.0,
    "ytd_return": 92.82,
@@ -362,6 +351,17 @@
    "dividend_yield": 0.0,
    "dps_fiscal_year": 2025,
    "dps_pretax": 0.0
+  },
+  "601166.SH": {
+   "price": 19.5,
+   "ytd_return": -2.47,
+   "return_1y": -1.54,
+   "return_3y": 71.9,
+   "high_52w": 20.65,
+   "low_52w": 16.44,
+   "dividend_yield": 5.47,
+   "dps_fiscal_year": 2025,
+   "dps_pretax": 1.066
   },
   "002371.SZ": {
    "price": 548.87,
