@@ -1046,5 +1046,17 @@
       "002384.SZ",
       "300124.SZ"
     ]
+  },
+  {
+    "snapshot": "snapshots/20261207T071106Z.json",
+    "quote_date": "2026-12-07",
+    "slot": "close",
+    "base_label": "2026-12-07 11:35",
+    "entered": [
+      "300124.SZ"
+    ],
+    "exited": [
+      "300394.SZ"
+    ]
   }
 ]
