@@ -3,7 +3,7 @@
   "report_date": "2026-06-30",
   "definition": "基金、QFII、社保、券商、保险、信托合计，剔除单家持股 ≥5% 的机构",
   "source": "东方财富数据中心 · 主力持仓",
-  "generated_at": "2026-12-04T23:57:19+08:00",
+  "generated_at": "2026-12-07T11:39:04+08:00",
   "count": 97
  },
  "companies": {
@@ -38,6 +38,10 @@
    "ratio": 6.05,
    "excluded": []
   },
+  "000776.SZ": {
+   "ratio": 7.82,
+   "excluded": []
+  },
   "000858.SZ": {
    "ratio": 6.49,
    "excluded": []
@@ -62,10 +66,6 @@
   },
   "002379.SZ": {
    "ratio": 1.15,
-   "excluded": []
-  },
-  "002384.SZ": {
-   "ratio": 20.16,
    "excluded": []
   },
   "002415.SZ": {
@@ -104,10 +104,6 @@
    "ratio": 11.31,
    "excluded": []
   },
-  "300124.SZ": {
-   "ratio": 9.08,
-   "excluded": []
-  },
   "300308.SZ": {
    "ratio": 19.8,
    "excluded": []
@@ -118,6 +114,10 @@
   },
   "300502.SZ": {
    "ratio": 26.85,
+   "excluded": []
+  },
+  "300604.SZ": {
+   "ratio": 25.1,
    "excluded": []
   },
   "300750.SZ": {
