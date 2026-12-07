@@ -1,23 +1,23 @@
 {
  "code": "002384.SZ",
  "name": "东山精密",
- "exited_on": "2026-11-17",
- "exited_vs": "2026-11-16 收盘",
- "last_rank": 97,
- "now_rank": 99,
- "now_total_mv": 141840000000.0,
+ "exited_on": "2026-12-07",
+ "exited_vs": "2026-12-04 收盘",
+ "last_rank": 93,
+ "now_rank": 101,
+ "now_total_mv": 146376000000.0,
  "profile_status": "verified_snapshot",
  "market": {
-  "price": 75.93,
-  "change_pct": -10.0,
-  "amount": 10984240000.0,
-  "turnover_rate": 10.1,
-  "pe_ttm": 27.1,
-  "pb": 5.61,
-  "total_mv": 147714000000.0,
-  "float_mv": 105263000000.00002,
-  "quote_at": "20261116161445",
-  "as_of_date": "2026-11-16"
+  "price": 80.58,
+  "change_pct": -9.55,
+  "amount": 15396110000.0,
+  "turnover_rate": 12.85,
+  "pe_ttm": 28.78,
+  "pb": 5.96,
+  "total_mv": 156890000000.0,
+  "float_mv": 111709999999.99998,
+  "quote_at": "20261204161457",
+  "as_of_date": "2026-12-04"
  },
  "profile": {
   "identity": {
@@ -640,5 +640,5 @@
    "count_12m": null
   }
  },
- "now_at": "2026-11-25"
+ "now_at": "2026-12-07"
 }

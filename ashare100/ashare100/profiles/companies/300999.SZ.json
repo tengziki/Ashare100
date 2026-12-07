@@ -225,9 +225,9 @@
    }
   ],
   "top10_date": "2026-09-30",
-  "holder_num": 102539.0,
-  "holder_num_change_pct": -1.49,
-  "holder_num_date": "2026-11-20",
+  "holder_num": 102391.0,
+  "holder_num_change_pct": -0.14,
+  "holder_num_date": "2026-11-30",
   "inst_hold_ratio": null,
   "northbound_ratio": 0.19,
   "executives": [
@@ -293,7 +293,7 @@
     "ex_date": "2026-05-26"
    }
   ],
-  "consecutive_years": 5,
+  "consecutive_years": 6,
   "cum_dividend_5y": 3285484470.8199997,
   "cum_netprofit_5y": 15645426000.0,
   "payout_5y": 21.0,
@@ -355,7 +355,7 @@
  },
  "_meta": {
   "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
-  "fetched_at": "2026-11-27T11:36:47+08:00",
+  "fetched_at": "2026-12-07T11:36:35+08:00",
   "errors": {}
  }
 }

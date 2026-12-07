@@ -53,12 +53,6 @@
   "last_rank": 100,
   "profile_status": "auto_profile"
  },
- "000776.SZ": {
-  "name": "广发证券",
-  "exited_on": "2026-11-30",
-  "last_rank": 100,
-  "profile_status": "verified_snapshot"
- },
  "300274.SZ": {
   "name": "阳光电源",
   "exited_on": "2026-12-03",
@@ -71,10 +65,16 @@
   "last_rank": 96,
   "profile_status": "verified_snapshot"
  },
- "300604.SZ": {
-  "name": "长川科技",
-  "exited_on": "2026-12-04",
+ "002384.SZ": {
+  "name": "东山精密",
+  "exited_on": "2026-12-07",
+  "last_rank": 93,
+  "profile_status": "verified_snapshot"
+ },
+ "300124.SZ": {
+  "name": "汇川技术",
+  "exited_on": "2026-12-07",
   "last_rank": 99,
-  "profile_status": "auto_profile"
+  "profile_status": "verified_snapshot"
  }
 }
