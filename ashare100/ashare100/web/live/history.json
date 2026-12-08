@@ -1066,5 +1066,17 @@
     "base_label": "2026-12-07 收盘",
     "entered": [],
     "exited": []
+  },
+  {
+    "snapshot": "snapshots/20261208T033602Z.json",
+    "quote_date": "2026-12-08",
+    "slot": "noon",
+    "base_label": "2026-12-07 收盘",
+    "entered": [
+      "300394.SZ"
+    ],
+    "exited": [
+      "300124.SZ"
+    ]
   }
 ]

@@ -1,23 +1,23 @@
 {
  "code": "300124.SZ",
  "name": "汇川技术",
- "exited_on": "2026-12-07",
- "exited_vs": "2026-12-04 收盘",
- "last_rank": 99,
- "now_rank": 100,
- "now_total_mv": 146200000000.0,
+ "exited_on": "2026-12-08",
+ "exited_vs": "2026-12-07 收盘",
+ "last_rank": 100,
+ "now_rank": 101,
+ "now_total_mv": 148885000000.0,
  "profile_status": "verified_snapshot",
  "market": {
-  "price": 55.05,
-  "change_pct": 0.77,
-  "amount": 1605210000.0,
-  "turnover_rate": 1.21,
-  "pe_ttm": 28.75,
-  "pb": 3.88,
-  "total_mv": 149319000000.0,
-  "float_mv": 132951000000.0,
-  "quote_at": "20261204161436",
-  "as_of_date": "2026-12-04"
+  "price": 53.9,
+  "change_pct": -2.09,
+  "amount": 1318130000.0,
+  "turnover_rate": 1.01,
+  "pe_ttm": 28.15,
+  "pb": 3.8,
+  "total_mv": 146200000000.0,
+  "float_mv": 130173000000.0,
+  "quote_at": "20261207161445",
+  "as_of_date": "2026-12-07"
  },
  "profile": {
   "identity": {
@@ -522,5 +522,5 @@
    ]
   }
  },
- "now_at": "2026-12-07"
+ "now_at": "2026-12-08"
 }
