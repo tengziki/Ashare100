@@ -29,12 +29,6 @@
   "last_rank": 100,
   "profile_status": "verified_snapshot"
  },
- "688795.SH": {
-  "name": "摩尔线程-U",
-  "exited_on": "2026-11-19",
-  "last_rank": 89,
-  "profile_status": "verified_snapshot"
- },
  "002050.SZ": {
   "name": "三花智控",
   "exited_on": "2026-11-25",
@@ -71,10 +65,16 @@
   "last_rank": 93,
   "profile_status": "verified_snapshot"
  },
- "300124.SZ": {
-  "name": "汇川技术",
-  "exited_on": "2026-12-08",
-  "last_rank": 100,
+ "300394.SZ": {
+  "name": "天孚通信",
+  "exited_on": "2026-12-09",
+  "last_rank": 95,
+  "profile_status": "verified_snapshot"
+ },
+ "302132.SZ": {
+  "name": "中航成飞",
+  "exited_on": "2026-12-09",
+  "last_rank": 98,
   "profile_status": "verified_snapshot"
  }
 }

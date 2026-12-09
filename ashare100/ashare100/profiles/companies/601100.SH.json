@@ -1,0 +1,377 @@
+{
+ "identity": {
+  "code": "601100",
+  "exchange": "SH",
+  "board": "主板",
+  "name_full": "江苏恒立液压股份有限公司",
+  "name_abbr": "恒立液压",
+  "aliases": [],
+  "name_en": "Jiangsu Hengli Hydraulic CO.,Ltd.",
+  "former_names": [
+   "恒立油缸"
+  ],
+  "industry_sw1": "机械设备",
+  "industry_sw2": "工程机械",
+  "list_date": "2011-10-28",
+  "found_date": "2005-06-02",
+  "province": "江苏",
+  "city": null,
+  "website": "www.henglihydraulic.com",
+  "chairman": "汪立平",
+  "employees": 8403,
+  "business_summary": "从事高压油缸、液压件、液压系统、高压柱塞泵及马达、高压液压阀、特种设备制造、精密…",
+  "profile": "江苏恒立液压股份有限公司是上交所上市公司(股票代码601100),总部位于中国常州,恒立液压经过30多年的专注与创新,从液压油缸制造发展成为集液压元件、精密铸件、液压系统等产业于一体的大型综合性企业。在中国、德国、美国、日本、墨西哥分别建有7个液压研发中心与12个生产制造基地。技术水平和生产规模已跻身于世界液压领域前列,为全球2000多家客户提供服务,主要市场涵盖30多个国家和地区,产品遍及工程机械、农业机械、工业工程、海洋工程、能源科技、隧道工程等众多行业。恒立将不断提升核心竞争优势,通过技术创新重塑中国制造。并健全、完善全球化供应链体系和销售服务体系,致力于为客户提供高效的液压技术解决方案和产品,为社会的可持续发展、绿色城市的建设和建设美好的未来做出更多贡献。",
+  "st_status": null,
+  "audit_opinion": null
+ },
+ "financials": {
+  "unit": "CNY",
+  "annual": [
+   {
+    "fiscal_year": 2021,
+    "report_date": "2021-12-31",
+    "revenue": 9309218099.0,
+    "revenue_yoy": 18.51,
+    "net_profit": 2693599998.0,
+    "net_profit_yoy": 19.51,
+    "net_profit_deducted": 2557500490.0,
+    "gross_margin": 44.01,
+    "net_margin": 28.99,
+    "eps": 2.06,
+    "bvps": 7.04,
+    "roe": 32.83,
+    "roa": 23.52,
+    "debt_ratio": 25.08,
+    "total_liab": 3092775476.0,
+    "total_assets": 12331640654,
+    "ocf_to_np": null,
+    "ocf": 2795650375.6
+   },
+   {
+    "fiscal_year": 2022,
+    "report_date": "2022-12-31",
+    "revenue": 8196713892.0,
+    "revenue_yoy": -11.95,
+    "net_profit": 2342722203.0,
+    "net_profit_yoy": -13.03,
+    "net_profit_deducted": 2230790815.0,
+    "gross_margin": 40.55,
+    "net_margin": 28.66,
+    "eps": 1.79,
+    "bvps": 9.42,
+    "roe": 22.6,
+    "roa": 16.46,
+    "debt_ratio": 21.75,
+    "total_liab": 3523139977.0,
+    "total_assets": 16198344722,
+    "ocf_to_np": null,
+    "ocf": 2063626782.41
+   },
+   {
+    "fiscal_year": 2023,
+    "report_date": "2023-12-31",
+    "revenue": 8984640413.0,
+    "revenue_yoy": 9.61,
+    "net_profit": 2498729074.0,
+    "net_profit_yoy": 6.66,
+    "net_profit_deducted": 2446533498.0,
+    "gross_margin": 41.74,
+    "net_margin": 27.87,
+    "eps": 1.86,
+    "bvps": 10.73,
+    "roe": 18.69,
+    "roa": 14.69,
+    "debt_ratio": 19.29,
+    "total_liab": 3452554861.0,
+    "total_assets": 17898158948,
+    "ocf_to_np": null,
+    "ocf": 2677147056.36
+   },
+   {
+    "fiscal_year": 2024,
+    "report_date": "2024-12-31",
+    "revenue": 9389689160.0,
+    "revenue_yoy": 4.51,
+    "net_profit": 2508706743.0,
+    "net_profit_yoy": 0.4,
+    "net_profit_deducted": 2284927896.0,
+    "gross_margin": 42.83,
+    "net_margin": 26.76,
+    "eps": 1.87,
+    "bvps": 11.76,
+    "roe": 16.81,
+    "roa": 13.39,
+    "debt_ratio": 19.4,
+    "total_liab": 3810271531.0,
+    "total_assets": 19640574902,
+    "ocf_to_np": null,
+    "ocf": 2478974863.3
+   },
+   {
+    "fiscal_year": 2025,
+    "report_date": "2025-12-31",
+    "revenue": 10941028859.0,
+    "revenue_yoy": 16.52,
+    "net_profit": 2734121067.0,
+    "net_profit_yoy": 8.99,
+    "net_profit_deducted": 2495371027.0,
+    "gross_margin": 41.58,
+    "net_margin": 25.04,
+    "eps": 2.04,
+    "bvps": 12.89,
+    "roe": 16.63,
+    "roa": 13.26,
+    "debt_ratio": 19.99,
+    "total_liab": 4332970537.0,
+    "total_assets": 21675690530,
+    "ocf_to_np": null,
+    "ocf": 1810946160.52
+   }
+  ],
+  "latest": {
+   "report_period": "2026-09-30",
+   "report_type": "2026年三季报",
+   "revenue": 10232639504.0,
+   "revenue_yoy": 31.36,
+   "net_profit": 2153630442.0,
+   "net_profit_yoy": 3.2,
+   "net_profit_deducted": 2154835285.0,
+   "gross_margin": 39.58,
+   "net_margin": 21.08,
+   "eps": 1.61,
+   "roe": 12.08,
+   "debt_ratio": 24.97,
+   "ocf": 1937944359.04
+  },
+  "derived": {
+   "revenue_cagr_3y": 10.1,
+   "net_profit_cagr_3y": 5.28,
+   "receivables_to_revenue": null,
+   "goodwill_to_equity": null
+  }
+ },
+ "shareholders": {
+  "controller": "汪立平,汪奇,钱佩新",
+  "controlling_shareholder": null,
+  "controlling_ratio": null,
+  "top10": [
+   {
+    "rank": 1,
+    "name": "江苏恒立控股集团有限公司",
+    "hold_num": 495474869.0,
+    "hold_ratio": 36.95,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 2,
+    "name": "申诺科技(香港)有限公司",
+    "hold_num": 189095744.0,
+    "hold_ratio": 14.1,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 3,
+    "name": "香港中央结算有限公司",
+    "hold_num": 179629022.0,
+    "hold_ratio": 13.4,
+    "hold_num_change": 7616502.0
+   },
+   {
+    "rank": 4,
+    "name": "宁波恒屹投资有限公司",
+    "hold_num": 178186340.0,
+    "hold_ratio": 13.29,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 5,
+    "name": "阿布达比投资局-自有资金",
+    "hold_num": 16207103.0,
+    "hold_ratio": 1.21,
+    "hold_num_change": 5969009.0
+   },
+   {
+    "rank": 6,
+    "name": "兴业银行股份有限公司-华夏中证机器人交易型开放式指数证券投资基金",
+    "hold_num": 9619515.0,
+    "hold_ratio": 0.72,
+    "hold_num_change": 1648902.0
+   },
+   {
+    "rank": 7,
+    "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+    "hold_num": 4597168.0,
+    "hold_ratio": 0.34,
+    "hold_num_change": -23681.0
+   },
+   {
+    "rank": 8,
+    "name": "GICPRIVATE LIMITED",
+    "hold_num": 3588564.0,
+    "hold_ratio": 0.27,
+    "hold_num_change": -2168049.0
+   },
+   {
+    "rank": 9,
+    "name": "全国社保基金六零二组合",
+    "hold_num": 3557467.0,
+    "hold_ratio": 0.27,
+    "hold_num_change": -2023102.0
+   },
+   {
+    "rank": 10,
+    "name": "国泰海通证券股份有限公司-天弘中证机器人交易型开放式指数证券投资基金",
+    "hold_num": 3341356.0,
+    "hold_ratio": 0.25,
+    "hold_num_change": null
+   }
+  ],
+  "top10_date": "2026-09-30",
+  "holder_num": 32710.0,
+  "holder_num_change_pct": -5.66,
+  "holder_num_date": "2026-09-30",
+  "inst_hold_ratio": null,
+  "northbound_ratio": 13.4,
+  "executives": [
+   {
+    "name": "汪立平",
+    "title": "董事长",
+    "pay": null
+   },
+   {
+    "name": "邱永宁",
+    "title": "总经理",
+    "pay": null
+   },
+   {
+    "name": "张小芳",
+    "title": "董事会秘书",
+    "pay": null
+   }
+  ],
+  "pledge_ratio_total": null,
+  "unlock_12m": []
+ },
+ "dividends": {
+  "annual": [
+   {
+    "fiscal_year": 2021,
+    "dps_pretax": 0.73,
+    "total_amount": 952912800.0,
+    "payout_ratio": 35.38,
+    "dividend_yield": null,
+    "ex_date": "2022-06-09"
+   },
+   {
+    "fiscal_year": 2022,
+    "dps_pretax": 0.62,
+    "total_amount": 831309015.04,
+    "payout_ratio": 35.48,
+    "dividend_yield": null,
+    "ex_date": "2023-06-20"
+   },
+   {
+    "fiscal_year": 2023,
+    "dps_pretax": 0.7,
+    "total_amount": 938574694.4,
+    "payout_ratio": 37.56,
+    "dividend_yield": null,
+    "ex_date": "2024-06-28"
+   },
+   {
+    "fiscal_year": 2024,
+    "dps_pretax": 0.7,
+    "total_amount": 938574694.4,
+    "payout_ratio": 37.41,
+    "dividend_yield": null,
+    "ex_date": "2025-06-27"
+   },
+   {
+    "fiscal_year": 2025,
+    "dps_pretax": 0.86,
+    "total_amount": 1153106053.12,
+    "payout_ratio": 42.17,
+    "dividend_yield": null,
+    "ex_date": "2026-07-10"
+   }
+  ],
+  "consecutive_years": 6,
+  "cum_dividend_5y": 4814477256.96,
+  "cum_netprofit_5y": 12777879085.0,
+  "payout_5y": 37.68,
+  "buyback_3y": null
+ },
+ "peers": {
+  "peer_codes": [],
+  "segments": [
+   {
+    "name": "液压油缸",
+    "revenue": 5254207454.25,
+    "ratio": 48.02,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "液压泵阀及马达",
+    "revenue": 4325501731.11,
+    "ratio": 39.53,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "配件及铸件",
+    "revenue": 891317581.62,
+    "ratio": 8.15,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "液压系统",
+    "revenue": 385439097.97,
+    "ratio": 3.52,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "其他(补充)",
+    "revenue": 84562994.03,
+    "ratio": 0.77,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "国内销售",
+    "revenue": 8750191650.15,
+    "ratio": 79.98,
+    "type": "region",
+    "period": "2025年报"
+   },
+   {
+    "name": "国外销售",
+    "revenue": 2106274214.8,
+    "ratio": 19.25,
+    "type": "region",
+    "period": "2025年报"
+   },
+   {
+    "name": "其他(补充)",
+    "revenue": 84562994.03,
+    "ratio": 0.77,
+    "type": "region",
+    "period": "2025年报"
+   }
+  ]
+ },
+ "announcements": {
+  "items": [],
+  "count_12m": null
+ },
+ "qa": {
+  "items": []
+ },
+ "_meta": {
+  "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
+  "fetched_at": "2026-12-09T11:36:22+08:00",
+  "errors": {}
+ }
+}

@@ -791,5 +791,12 @@
   "bytes": 7304,
   "via": "google-s2",
   "px": 64
+ },
+ "601100.SH": {
+  "file": "601100.SH.png",
+  "source": "https://sns.sseinfo.com/resources/images/avatar/company/601100.png",
+  "bytes": 6365,
+  "via": "sse-e-avatar",
+  "px": 78
  }
 }
