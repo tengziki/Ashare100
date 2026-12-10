@@ -1,0 +1,368 @@
+{
+ "identity": {
+  "code": "688082",
+  "exchange": "SH",
+  "board": "科创板",
+  "name_full": "盛美半导体设备(上海)股份有限公司",
+  "name_abbr": "盛美上海",
+  "aliases": [],
+  "name_en": "ACM Research (Shanghai), Inc.",
+  "former_names": [],
+  "industry_sw1": "电子",
+  "industry_sw2": "半导体",
+  "list_date": "2021-11-18",
+  "found_date": "2005-05-17",
+  "province": "上海",
+  "city": null,
+  "website": "www.acmrcsh.com.cn",
+  "chairman": "HUI WANG",
+  "employees": 2485,
+  "business_summary": "半导体器件专用设备制造",
+  "profile": "盛美半导体设备(上海)股份有限公司(以下简称“盛美上海”)成立于2005年,是上海市政府科教兴市项目重点引进的集成电路装备企业,是具备世界先进技术的半导体设备制造商。盛美上海集研发、设计、制造、销售于一体,为全球客户提供高端半导体设备。主要产品有单晶圆及槽式湿法清洗设备、电镀设备、无应力抛光设备、立式炉管设备、前道涂胶显影设备及PECVD设备等。盛美上海坚持差异化竞争和创新的发展战略,通过自主研发的单片兆声波清洗技术、单片槽式组合清洗技术、电镀技术、无应力抛光技术和立式炉管技术等,向全球晶圆制造、先进封装及其他客户提供定制化的设备及工艺解决方案,有效提升客户的生产效率、提升产品良率并降低生产成本。公司具有高新技术企业资质,连续多年被评为“中国半导体设备五强企业”,先后承担多个国家科技重大专项项目的主要课题的研发。盛美上海立足自主创新,通过多年的技术研发和工艺积累,成功研发出全球首创的SAPS/TEBO兆声波清洗技术和Tahoe单片槽式组合清洗技术,应用于28nm及以下技术节点的晶圆清洗领域。SAPS和TEBO解决了兆声波清洗技术在单片清洗设备上应用的两大难题;Tahoe单片槽式组合清洗设备相比现有单片清洗设备大幅减少了硫酸的使用量,在帮助客户降低生产成本的同时,满足了节能减排的要求。盛美上海凭借先进的技术和丰富的产品线,已发展成为中国大陆少数具有一定国际竞争力的半导体专用设备提供商,产品得到众多国内外主流半导体厂商的认可,并取得良好的市场口碑。",
+  "st_status": null,
+  "audit_opinion": null
+ },
+ "financials": {
+  "unit": "CNY",
+  "annual": [
+   {
+    "fiscal_year": 2021,
+    "report_date": "2021-12-31",
+    "revenue": 1620869142.0,
+    "revenue_yoy": 60.88,
+    "net_profit": 266248157.0,
+    "net_profit_yoy": 35.31,
+    "net_profit_deducted": 194734275.0,
+    "gross_margin": 42.53,
+    "net_margin": 16.43,
+    "eps": 0.68,
+    "bvps": 11.11,
+    "roe": 18.09,
+    "roa": 6.51,
+    "debt_ratio": 24.02,
+    "total_liab": 1522452307.0,
+    "total_assets": 6338269388,
+    "ocf_to_np": null,
+    "ocf": -189182778.11
+   },
+   {
+    "fiscal_year": 2022,
+    "report_date": "2022-12-31",
+    "revenue": 2873045516.0,
+    "revenue_yoy": 77.25,
+    "net_profit": 668486950.0,
+    "net_profit_yoy": 151.08,
+    "net_profit_deducted": 689892830.0,
+    "gross_margin": 48.9,
+    "net_margin": 23.27,
+    "eps": 1.54,
+    "bvps": 12.74,
+    "roe": 12.98,
+    "roa": 9.21,
+    "debt_ratio": 32.43,
+    "total_liab": 2651530765.0,
+    "total_assets": 8176166405,
+    "ocf_to_np": null,
+    "ocf": -268715774.96
+   },
+   {
+    "fiscal_year": 2023,
+    "report_date": "2023-12-31",
+    "revenue": 3888342742.0,
+    "revenue_yoy": 35.34,
+    "net_profit": 910521979.0,
+    "net_profit_yoy": 36.21,
+    "net_profit_deducted": 867679683.0,
+    "gross_margin": 50.69,
+    "net_margin": 23.42,
+    "eps": 2.09,
+    "bvps": 14.82,
+    "roe": 15.19,
+    "roa": 10.16,
+    "debt_ratio": 33.79,
+    "total_liab": 3295532014.0,
+    "total_assets": 9752980213,
+    "ocf_to_np": null,
+    "ocf": -426963656.49
+   },
+   {
+    "fiscal_year": 2024,
+    "report_date": "2024-12-31",
+    "revenue": 5617740376.0,
+    "revenue_yoy": 44.48,
+    "net_profit": 1153188090.0,
+    "net_profit_yoy": 26.65,
+    "net_profit_deducted": 1108846723.0,
+    "gross_margin": 48.86,
+    "net_margin": 20.53,
+    "eps": 2.64,
+    "bvps": 17.47,
+    "roe": 16.65,
+    "roa": 10.54,
+    "debt_ratio": 36.8,
+    "total_liab": 4462816629.0,
+    "total_assets": 12127219101,
+    "ocf_to_np": null,
+    "ocf": 1216142991.74
+   },
+   {
+    "fiscal_year": 2025,
+    "report_date": "2025-12-31",
+    "revenue": 6786170248.0,
+    "revenue_yoy": 20.8,
+    "net_profit": 1395929467.0,
+    "net_profit_yoy": 21.05,
+    "net_profit_deducted": 1219908049.0,
+    "gross_margin": 48.32,
+    "net_margin": 20.56,
+    "eps": 3.1,
+    "bvps": 28.05,
+    "roe": 14.82,
+    "roa": 9.0,
+    "debt_ratio": 28.71,
+    "total_liab": 5424049182.0,
+    "total_assets": 18892543302,
+    "ocf_to_np": null,
+    "ocf": 238842882.82
+   }
+  ],
+  "latest": {
+   "report_period": "2026-09-30",
+   "report_type": "2026年三季报",
+   "revenue": 5742028626.0,
+   "revenue_yoy": 11.57,
+   "net_profit": 1070487679.0,
+   "net_profit_yoy": -15.45,
+   "net_profit_deducted": 874604713.0,
+   "gross_margin": 45.83,
+   "net_margin": 18.64,
+   "eps": 2.23,
+   "roe": 7.63,
+   "debt_ratio": 30.8,
+   "ocf": -270385549.15
+  },
+  "derived": {
+   "revenue_cagr_3y": 33.18,
+   "net_profit_cagr_3y": 27.82,
+   "receivables_to_revenue": null,
+   "goodwill_to_equity": null
+  }
+ },
+ "shareholders": {
+  "controller": "HUI WANG",
+  "controlling_shareholder": null,
+  "controlling_ratio": null,
+  "top10": [
+   {
+    "rank": 1,
+    "name": "ACM RESEARCH, INC.",
+    "hold_num": 352890660.0,
+    "hold_ratio": 72.72,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 2,
+    "name": "上海浦东新兴产业投资有限公司",
+    "hold_num": 12506694.0,
+    "hold_ratio": 2.58,
+    "hold_num_change": -476128.0
+   },
+   {
+    "rank": 3,
+    "name": "中国农业银行股份有限公司-东方人工智能主题混合型证券投资基金",
+    "hold_num": 7989730.0,
+    "hold_ratio": 1.65,
+    "hold_num_change": 2404620.0
+   },
+   {
+    "rank": 4,
+    "name": "长江证券股份有限公司-华夏上证科创板半导体材料设备主题交易型开放式指数证券投资基金",
+    "hold_num": 7619032.0,
+    "hold_ratio": 1.57,
+    "hold_num_change": 4673522.0
+   },
+   {
+    "rank": 5,
+    "name": "香港中央结算有限公司",
+    "hold_num": 5389672.0,
+    "hold_ratio": 1.11,
+    "hold_num_change": 341411.0
+   },
+   {
+    "rank": 6,
+    "name": "招商银行股份有限公司-华夏上证科创板50成份交易型开放式指数证券投资基金",
+    "hold_num": 4913677.0,
+    "hold_ratio": 1.01,
+    "hold_num_change": 2271846.0
+   },
+   {
+    "rank": 7,
+    "name": "中国建设银行股份有限公司-银华集成电路混合型证券投资基金",
+    "hold_num": 4397275.0,
+    "hold_ratio": 0.91,
+    "hold_num_change": 2344691.0
+   },
+   {
+    "rank": 8,
+    "name": "广发证券股份有限公司-国泰中证半导体材料设备主题交易型开放式指数证券投资基金",
+    "hold_num": 3669268.0,
+    "hold_ratio": 0.76,
+    "hold_num_change": 951209.0
+   },
+   {
+    "rank": 9,
+    "name": "中信证券股份有限公司-嘉实上证科创板芯片交易型开放式指数证券投资基金",
+    "hold_num": 2397244.0,
+    "hold_ratio": 0.49,
+    "hold_num_change": 212833.0
+   },
+   {
+    "rank": 10,
+    "name": "中国工商银行股份有限公司-易方达上证科创板50成份交易型开放式指数证券投资基金",
+    "hold_num": 2227177.0,
+    "hold_ratio": 0.46,
+    "hold_num_change": 615612.0
+   }
+  ],
+  "top10_date": "2026-09-30",
+  "holder_num": 21608.0,
+  "holder_num_change_pct": -10.96,
+  "holder_num_date": "2026-09-30",
+  "inst_hold_ratio": null,
+  "northbound_ratio": 1.11,
+  "executives": [
+   {
+    "name": "HUI WANG",
+    "title": "董事长",
+    "pay": null
+   },
+   {
+    "name": "王坚",
+    "title": "总经理",
+    "pay": null
+   },
+   {
+    "name": "罗明珠",
+    "title": "董事会秘书",
+    "pay": null
+   }
+  ],
+  "pledge_ratio_total": null,
+  "unlock_12m": []
+ },
+ "dividends": {
+  "annual": [
+   {
+    "fiscal_year": 2021,
+    "dps_pretax": null,
+    "total_amount": null,
+    "payout_ratio": null,
+    "dividend_yield": null,
+    "ex_date": null
+   },
+   {
+    "fiscal_year": 2022,
+    "dps_pretax": 0.372,
+    "total_amount": 161283241.2,
+    "payout_ratio": 24.13,
+    "dividend_yield": null,
+    "ex_date": "2023-07-21"
+   },
+   {
+    "fiscal_year": 2023,
+    "dps_pretax": 0.6264,
+    "total_amount": 273189145.72,
+    "payout_ratio": 30.0,
+    "dividend_yield": null,
+    "ex_date": "2024-07-19"
+   },
+   {
+    "fiscal_year": 2024,
+    "dps_pretax": 0.6539,
+    "total_amount": 288542656.19,
+    "payout_ratio": 25.02,
+    "dividend_yield": null,
+    "ex_date": "2025-08-01"
+   },
+   {
+    "fiscal_year": 2025,
+    "dps_pretax": 0.6202,
+    "total_amount": 299287162.65,
+    "payout_ratio": 21.44,
+    "dividend_yield": null,
+    "ex_date": "2026-07-31"
+   }
+  ],
+  "consecutive_years": 4,
+  "cum_dividend_5y": null,
+  "cum_netprofit_5y": 4394374643.0,
+  "payout_5y": null,
+  "buyback_3y": null
+ },
+ "peers": {
+  "peer_codes": [],
+  "segments": [
+   {
+    "name": "半导体清洗设备",
+    "revenue": 4505919919.89,
+    "ratio": 66.4,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "其他半导体设备(电镀、立式炉管、无应力抛铜等设备)",
+    "revenue": 1660968995.68,
+    "ratio": 24.48,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "先进封装湿法设备",
+    "revenue": 336761408.47,
+    "ratio": 4.96,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "其他(补充)",
+    "revenue": 282519923.72,
+    "ratio": 4.16,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "中国大陆",
+    "revenue": 6474382572.64,
+    "ratio": 95.41,
+    "type": "region",
+    "period": "2025年报"
+   },
+   {
+    "name": "其他(补充)",
+    "revenue": 282519923.72,
+    "ratio": 4.16,
+    "type": "region",
+    "period": "2025年报"
+   },
+   {
+    "name": "中国大陆外",
+    "revenue": 29267751.4,
+    "ratio": 0.43,
+    "type": "region",
+    "period": "2025年报"
+   }
+  ]
+ },
+ "announcements": {
+  "items": [],
+  "count_12m": null
+ },
+ "qa": {
+  "items": []
+ },
+ "_meta": {
+  "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
+  "fetched_at": "2026-12-10T11:36:17+08:00",
+  "errors": {}
+ }
+}
