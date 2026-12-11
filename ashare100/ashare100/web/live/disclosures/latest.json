@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T15:11:40+08:00",
+  "generated_at": "2026-12-12T04:02:32+08:00",
   "member_count": 100,
   "announcements_fresh": 100,
   "problems": 0,
@@ -134,7 +134,7 @@
     ],
     "count_12m": 141
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -205,11 +205,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1398"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601939.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "建设银行关于赎回境外二级资本债券的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721295.PDF"
+     },
      {
       "title": "建设银行2026年半年度A股分红派息实施公告",
       "date": "2026-12-08",
@@ -323,17 +329,11 @@
       "date": "2026-08-29",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531679.PDF"
-     },
-     {
-      "title": "建设银行2026年半年度报告",
-      "date": "2026-08-29",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531678.PDF"
      }
     ],
-    "count_12m": 85
+    "count_12m": 86
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -380,7 +380,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1939"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688825.SH": {
    "announcements": {
@@ -508,7 +508,7 @@
     ],
     "count_12m": 73
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -579,7 +579,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=343138"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601288.SH": {
    "announcements": {
@@ -707,7 +707,7 @@
     ],
     "count_12m": 113
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -738,7 +738,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1288"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600941.SH": {
    "announcements": {
@@ -866,9 +866,17 @@
     ],
     "count_12m": 68
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
+     {
+      "question": "公司能否好好无套路营销，每次营销都是免费升级，过一两年开始增加收费，纯粹忽悠消费者，能否引起重视？",
+      "answer": null,
+      "ask_date": "2026-12-11",
+      "answer_date": null,
+      "source": "sse_e",
+      "url": "https://sns.sseinfo.com/company.do?uid=236809"
+     },
      {
       "question": "董秘您好，请问董事长陈忠岳、总经理何飚的毕业院校，公司是否有向其母校进行过捐赠、设立奖助学金等公益支持？如有，能否简单介绍相关情况？",
       "answer": null,
@@ -897,7 +905,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=236809"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601988.SH": {
    "announcements": {
@@ -1025,9 +1033,17 @@
     ],
     "count_12m": 114
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
+     {
+      "question": "公司能否考虑进行股份回购并注销？",
+      "answer": null,
+      "ask_date": "2026-12-11",
+      "answer_date": null,
+      "source": "sse_e",
+      "url": "https://sns.sseinfo.com/company.do?uid=1988"
+     },
      {
       "question": "近日美国对中国的三大运营商采取相应的打压措施，请问公司在美业务量占比是多少？倘若美国对中国银行业也采取同样的打压措施，对公司的影响有多大？",
       "answer": null,
@@ -1064,7 +1080,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1988"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601857.SH": {
    "announcements": {
@@ -1192,9 +1208,17 @@
     ],
     "count_12m": 87
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
+     {
+      "question": "公司是否能进行股份回购注销，回报投资者？",
+      "answer": null,
+      "ask_date": "2026-12-11",
+      "answer_date": null,
+      "source": "sse_e",
+      "url": "https://sns.sseinfo.com/company.do?uid=1857"
+     },
      {
       "question": "员工队伍的稳定与职业发展通道，在大型石油石化企业的安全生产与业务转型中具有不可替代的作用。公司2024—2025年年报显示，员工人数微降0.98%，人均营收下降1.54%。请问在员工总量基本稳定的情况下，勘探开发、炼化销售与新能源等板块之间的人员配置是否会调整？技能操作人员的职级晋升和技能等级认定体系如何运行？",
       "answer": null,
@@ -1239,11 +1263,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1857"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600519.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "贵州茅台2026年中期权益分派实施公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720858.PDF"
+     },
      {
       "title": "贵州茅台第五届董事会2026年度第八次会议决议公告",
       "date": "2026-11-28",
@@ -1357,17 +1387,11 @@
       "date": "2026-06-12",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-06-12/1225366262.PDF"
-     },
-     {
-      "title": "贵州茅台董事、高级管理人员考核和薪酬管理办法",
-      "date": "2026-06-12",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-06-12/1225366261.PDF"
      }
     ],
     "count_12m": 74
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -1438,11 +1462,23 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=519"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600938.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "中国海洋石油有限公司关于实际控制人增持公司股份计划实施完毕暨增持结果的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721843.PDF"
+     },
+     {
+      "title": "北京市金杜律师事务所关于中国海洋石油有限公司实际控制人增持公司股份之法律意见书",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721823.PDF"
+     },
      {
       "title": "中国海洋石油有限公司2026年第八次董事会决议公告",
       "date": "2026-12-03",
@@ -1550,23 +1586,11 @@
       "date": "2026-08-27",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225512987.PDF"
-     },
-     {
-      "title": "中国海洋石油有限公司关于召开2026年半年度业绩说明会的公告",
-      "date": "2026-08-19",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-08-19/1225479245.PDF"
-     },
-     {
-      "title": "中国海洋石油有限公司关于募集资金专户销户完成的公告",
-      "date": "2026-07-29",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-07-29/1225445155.PDF"
      }
     ],
-    "count_12m": 64
+    "count_12m": 66
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -1637,7 +1661,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=247563"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601088.SH": {
    "announcements": {
@@ -1765,7 +1789,7 @@
     ],
     "count_12m": 240
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -1836,7 +1860,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1088"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600036.SH": {
    "announcements": {
@@ -1964,7 +1988,7 @@
     ],
     "count_12m": 97
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -2035,7 +2059,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=36"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688981.SH": {
    "announcements": {
@@ -2163,7 +2187,7 @@
     ],
     "count_12m": 177
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -2234,7 +2258,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=173884"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601628.SH": {
    "announcements": {
@@ -2362,7 +2386,7 @@
     ],
     "count_12m": 92
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -2425,7 +2449,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1628"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601318.SH": {
    "announcements": {
@@ -2553,7 +2577,7 @@
     ],
     "count_12m": 101
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -2624,11 +2648,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1318"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "300750.SZ": {
    "announcements": {
     "items": [
+     {
+      "title": "关于控股股东无偿捐赠部分公司股份的公告",
+      "date": "2026-12-11",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225722915.PDF"
+     },
      {
       "title": "H股公告（截至2026年11月30日止股份发行人的证券变动月报表）",
       "date": "2026-12-02",
@@ -2742,17 +2772,11 @@
       "date": "2026-11-02",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-11-02/1225654264.PDF"
-     },
-     {
-      "title": "H股公告（翌日披露报表）",
-      "date": "2026-10-29",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225644965.PDF"
      }
     ],
-    "count_12m": 215
+    "count_12m": 216
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -2823,7 +2847,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300750&orgId=GD165627"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601328.SH": {
    "announcements": {
@@ -2951,7 +2975,7 @@
     ],
     "count_12m": 107
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -2982,7 +3006,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1328"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600900.SH": {
    "announcements": {
@@ -3108,9 +3132,9 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225494048.PDF"
      }
     ],
-    "count_12m": 93
+    "count_12m": 92
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -3181,7 +3205,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=900"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601138.SH": {
    "announcements": {
@@ -3309,7 +3333,7 @@
     ],
     "count_12m": 101
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -3380,11 +3404,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=119303"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "000333.SZ": {
    "announcements": {
     "items": [
+     {
+      "title": "关于回购股份注销完成暨股份变动公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721056.PDF"
+     },
      {
       "title": "北京市嘉源律师事务所关于美的集团股份有限公司第九期股票期权激励计划行权价格调整的法律意见书",
       "date": "2026-12-02",
@@ -3498,17 +3528,11 @@
       "date": "2026-10-14",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603534.PDF"
-     },
-     {
-      "title": "北京市嘉源律师事务所关于美的集团2026年第一次临时股东会的法律意见书",
-      "date": "2026-10-14",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603533.PDF"
      }
     ],
-    "count_12m": 141
+    "count_12m": 142
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -3579,7 +3603,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000333&orgId=9900005965"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601658.SH": {
    "announcements": {
@@ -3707,17 +3731,23 @@
     ],
     "count_12m": 96
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [],
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=152148"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600028.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "中国石化H股公告-翌日披露表格",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721589.PDF"
+     },
      {
       "title": "中国石化H股公告-翌日披露表格",
       "date": "2026-12-11",
@@ -3831,17 +3861,11 @@
       "date": "2026-10-15",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604736.PDF"
-     },
-     {
-      "title": "中国石化H股公告-翌日披露表格",
-      "date": "2026-09-29",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225585081.PDF"
      }
     ],
     "count_12m": 193
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -3896,7 +3920,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=28"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "002594.SZ": {
    "announcements": {
@@ -4024,7 +4048,7 @@
     ],
     "count_12m": 108
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -4095,7 +4119,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002594&orgId=gshk0001211"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601899.SH": {
    "announcements": {
@@ -4223,7 +4247,7 @@
     ],
     "count_12m": 153
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -4294,7 +4318,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1899"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688256.SH": {
    "announcements": {
@@ -4422,7 +4446,7 @@
     ],
     "count_12m": 96
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -4493,7 +4517,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=173882"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601728.SH": {
    "announcements": {
@@ -4621,7 +4645,7 @@
     ],
     "count_12m": 82
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -4644,7 +4668,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=219949"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601998.SH": {
    "announcements": {
@@ -4772,7 +4796,7 @@
     ],
     "count_12m": 124
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -4803,11 +4827,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1998"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "300308.SZ": {
    "announcements": {
     "items": [
+     {
+      "title": "H股公告（翌日披露报表）",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721299.PDF"
+     },
      {
       "title": "H股公告（翌日披露报表）",
       "date": "2026-12-11",
@@ -4921,17 +4951,11 @@
       "date": "2026-11-24",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225685032.PDF"
-     },
-     {
-      "title": "关于收到董事长提议回购公司股份的公告",
-      "date": "2026-11-18",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-11-18/1225678038.PDF"
      }
     ],
-    "count_12m": 230
+    "count_12m": 231
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -5002,7 +5026,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300308&orgId=9900022016"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688041.SH": {
    "announcements": {
@@ -5130,7 +5154,7 @@
     ],
     "count_12m": 113
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -5201,7 +5225,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=257283"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688235.SH": {
    "announcements": {
@@ -5329,7 +5353,7 @@
     ],
     "count_12m": 116
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -5352,7 +5376,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=235008"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "603259.SH": {
    "announcements": {
@@ -5480,7 +5504,7 @@
     ],
     "count_12m": 144
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -5551,7 +5575,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=121066"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601166.SH": {
    "announcements": {
@@ -5679,9 +5703,17 @@
     ],
     "count_12m": 80
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
+     {
+      "question": "请问贵公司中期分红方案难产，是不是意味着分红下降，甚至取消中期分红？",
+      "answer": null,
+      "ask_date": "2026-12-11",
+      "answer_date": null,
+      "source": "sse_e",
+      "url": "https://sns.sseinfo.com/company.do?uid=1166"
+     },
      {
       "question": "请问2026中期有分红计划吗，大概多久落地",
       "answer": "尊敬的投资者，您好！今年5月，我行股东会已经审议批准中期分红计划，确定将继续实施中期分红，并授权董事会按照不高于归属于普通股股东的净利润三分之一的比例决定2026年度中期分红方案。如有最新进展，我行将及时公告。谢谢！",
@@ -5737,20 +5769,12 @@
       "answer_date": "2026-11-19",
       "source": "sse_e",
       "url": "https://sns.sseinfo.com/company.do?uid=1166"
-     },
-     {
-      "question": "别的银行都创新高啦，咱阿兴啥时候也创下新高啊",
-      "answer": null,
-      "ask_date": "2026-11-13",
-      "answer_date": null,
-      "source": "sse_e",
-      "url": "https://sns.sseinfo.com/company.do?uid=1166"
      }
     ],
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1166"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688347.SH": {
    "announcements": {
@@ -5878,7 +5902,7 @@
     ],
     "count_12m": 230
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -5949,7 +5973,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=275778"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600030.SH": {
    "announcements": {
@@ -6077,7 +6101,7 @@
     ],
     "count_12m": 172
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -6148,7 +6172,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=30"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "002371.SZ": {
    "announcements": {
@@ -6276,7 +6300,7 @@
     ],
     "count_12m": 126
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -6347,7 +6371,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002371&orgId=9900006137"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "002475.SZ": {
    "announcements": {
@@ -6475,7 +6499,7 @@
     ],
     "count_12m": 204
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -6546,7 +6570,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002475&orgId=9900014448"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600000.SH": {
    "announcements": {
@@ -6674,7 +6698,7 @@
     ],
     "count_12m": 86
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -6713,11 +6737,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=65"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600276.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "恒瑞医药关于获得药物临床试验批准通知书的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720373.PDF"
+     },
      {
       "title": "恒瑞医药关于获得药物临床试验批准通知书的公告",
       "date": "2026-12-09",
@@ -6831,17 +6861,11 @@
       "date": "2026-11-26",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225687751.PDF"
-     },
-     {
-      "title": "H股公告-翌日披露报表",
-      "date": "2026-11-25",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-11-25/1225686201.PDF"
      }
     ],
-    "count_12m": 320
+    "count_12m": 318
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -6912,11 +6936,29 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=276"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601319.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "中国人保2026年第三次临时股东会会议资料",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721086.PDF"
+     },
+     {
+      "title": "中国人保关于召开2026年第三次临时股东会的通知",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721077.PDF"
+     },
+     {
+      "title": "中国人保第五届董事会第二十四次会议决议公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721075.PDF"
+     },
      {
       "title": "中国人保关于向特定对象发行A股股票申请获得中国证券监督管理委员会同意注册批复的公告",
       "date": "2026-12-10",
@@ -7018,29 +7060,11 @@
       "date": "2026-10-15",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225605577.PDF"
-     },
-     {
-      "title": "中国人保关于回复发行股票申请文件审核问询函的提示性公告",
-      "date": "2026-10-15",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225605576.PDF"
-     },
-     {
-      "title": "安永华明会计师事务所（特殊普通合伙）专项说明",
-      "date": "2026-10-15",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225605575.PDF"
-     },
-     {
-      "title": "关于中国人民保险集团股份有限公司向特定对象发行股票申请文件的审核问询函的回复报告",
-      "date": "2026-10-15",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225605574.PDF"
      }
     ],
-    "count_12m": 119
+    "count_12m": 122
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -7095,11 +7119,35 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=129048"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "002415.SZ": {
    "announcements": {
     "items": [
+     {
+      "title": "关于终止分拆所属子公司杭州海康机器人股份有限公司至深圳证券交易所创业板上市的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722929.PDF"
+     },
+     {
+      "title": "关于公司控股股东一致行动人非公开发行可交换公司债券获得深圳证券交易所无异议函的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722928.PDF"
+     },
+     {
+      "title": "关于召开2026年第二次临时股东会的通知",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722927.PDF"
+     },
+     {
+      "title": "第六届董事会第十二次会议决议公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722926.PDF"
+     },
      {
       "title": "关于为子公司提供担保的进展公告",
       "date": "2026-11-04",
@@ -7195,35 +7243,11 @@
       "date": "2026-10-17",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225607869.PDF"
-     },
-     {
-      "title": "董事会提名委员会工作细则（2026年10月）",
-      "date": "2026-10-17",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225607868.PDF"
-     },
-     {
-      "title": "董事、高级管理人员所持本公司股份及其变动管理制度（2026年10月）",
-      "date": "2026-10-17",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225607867.PDF"
-     },
-     {
-      "title": "关于修订《公司章程》及部分治理制度的公告",
-      "date": "2026-10-17",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225607866.PDF"
-     },
-     {
-      "title": "关于聘任证券事务代表的公告",
-      "date": "2026-10-17",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225607865.PDF"
      }
     ],
-    "count_12m": 82
+    "count_12m": 86
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -7294,7 +7318,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002415&orgId=9900012688"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601601.SH": {
    "announcements": {
@@ -7422,14 +7446,14 @@
     ],
     "count_12m": 105
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
       "question": "相关负责人好，想问下公司2026年权益投资情况如何？具体有哪些重点布局？如何展望2027年权益投资市场？2027年在权益投资上有何计划，将重点布局哪些方向？",
-      "answer": null,
+      "answer": "公司基于资产负债管理框架，在以偿付能力约束为核心的风险偏好体系下，合理配置权益仓位，2026年前三季度投资业绩保持韧性，非年化的净投资收益率和总投资收益率分别为2.4%、2.5%。 从宏观基本面来看，公司对中国经济的长期向好充满信心。随着中国科技转型的推进以及在稳增长方面政策的持续发力，宏观经济长期向好的基本面没有改变。而资本市场作为经济的“晴雨表”及长期健康发展的基础，仍然相当稳固，具备慢牛和长牛的基础，对险资进行中长期权益投资提供良好的宏观环境和广阔的配置空间。 面对资本市场波动，公司持续加强市场研判，坚守战略资产配置定力，执行有纪律且灵活的战术资产配置策略。权益投资方面，公司坚持股息价值策略，以股息价值类资产作为核心底仓，保持长期持仓稳定，为获取较为稳定的净投资收益、保持良好的长期综合投资回报提供支撑。同时，通过“核心+卫星”策略，在“卫星”策略配置中重点关注自身现金流稳定、具备竞争壁垒和优秀管理团队的上市公司，发挥内部和委外投资能力，把握板块轮动机会，以期获得更好的投资收益表现。",
       "ask_date": "2026-12-09",
-      "answer_date": null,
+      "answer_date": "2026-12-11",
       "source": "sse_e",
       "url": "https://sns.sseinfo.com/company.do?uid=1601"
      },
@@ -7493,7 +7517,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1601"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "000858.SZ": {
    "announcements": {
@@ -7619,9 +7643,9 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-08-04/1225454939.PDF"
      }
     ],
-    "count_12m": 94
+    "count_12m": 93
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -7692,7 +7716,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000858&orgId=gssz0000858"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688836.SH": {
    "announcements": {
@@ -7820,9 +7844,17 @@
     ],
     "count_12m": 26
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
+     {
+      "question": "公司是否有AI大模型相关产品？",
+      "answer": null,
+      "ask_date": "2026-12-11",
+      "answer_date": null,
+      "source": "sse_e",
+      "url": "https://sns.sseinfo.com/company.do?uid=343142"
+     },
      {
       "question": "请问公司截止到11月30日的股东户数是多少？谢谢",
       "answer": null,
@@ -7878,20 +7910,12 @@
       "answer_date": null,
       "source": "sse_e",
       "url": "https://sns.sseinfo.com/company.do?uid=343142"
-     },
-     {
-      "question": "关注到王兴兴先生在2026世界物理AI大会上的演讲中提及‘物理AI临界点一两年’及‘数学已被AI做完’。请公司确认：上述表述是否代表公司对技术进展的官方判断？公司是否在定期报告或公告中披露过支撑该判断的具体依据？",
-      "answer": null,
-      "ask_date": "2026-11-16",
-      "answer_date": null,
-      "source": "sse_e",
-      "url": "https://sns.sseinfo.com/company.do?uid=343142"
      }
     ],
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=343142"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "300059.SZ": {
    "announcements": {
@@ -8019,7 +8043,7 @@
     ],
     "count_12m": 104
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -8090,7 +8114,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300059&orgId=9900010488"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601225.SH": {
    "announcements": {
@@ -8218,7 +8242,7 @@
     ],
     "count_12m": 65
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -8273,7 +8297,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=15299"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688820.SH": {
    "announcements": {
@@ -8401,9 +8425,17 @@
     ],
     "count_12m": 71
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
+     {
+      "question": "公司是否会用超募资金进行股份回购？",
+      "answer": null,
+      "ask_date": "2026-12-11",
+      "answer_date": null,
+      "source": "sse_e",
+      "url": "https://sns.sseinfo.com/company.do?uid=333130"
+     },
      {
       "question": "公司核心竞争力和长电科技比如何？是否比长电科技厉害？",
       "answer": null,
@@ -8432,7 +8464,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=333130"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600150.SH": {
    "announcements": {
@@ -8560,7 +8592,7 @@
     ],
     "count_12m": 89
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -8631,7 +8663,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=150"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601211.SH": {
    "announcements": {
@@ -8757,9 +8789,9 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-10/1225599145.PDF"
      }
     ],
-    "count_12m": 123
+    "count_12m": 122
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -8830,7 +8862,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=44072"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "603993.SH": {
    "announcements": {
@@ -8958,7 +8990,7 @@
     ],
     "count_12m": 114
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -9029,11 +9061,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=3993"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601919.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "中远海控H股公告：翌日披露报表",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721332.PDF"
+     },
      {
       "title": "中远海控关于租入四艘3000TEU型集装箱船的公告",
       "date": "2026-12-11",
@@ -9147,17 +9185,11 @@
       "date": "2026-11-24",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-11-24/1225683967.PDF"
-     },
-     {
-      "title": "中远海控H股公告：翌日披露报表",
-      "date": "2026-11-21",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-11-21/1225681649.PDF"
      }
     ],
     "count_12m": 187
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -9196,11 +9228,23 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1919"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601816.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "京沪高速铁路股份有限公司关于总审计师离任的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720177.PDF"
+     },
+     {
+      "title": "京沪高速铁路股份有限公司关于董事会秘书离任的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720173.PDF"
+     },
      {
       "title": "京沪高速铁路股份有限公司2026年中期权益分派实施公告",
       "date": "2026-11-27",
@@ -9308,23 +9352,11 @@
       "date": "2026-08-31",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534672.PDF"
-     },
-     {
-      "title": "京沪高速铁路股份有限公司关于规范与关联方资金往来的管理制度",
-      "date": "2026-08-31",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534660.PDF"
-     },
-     {
-      "title": "京沪高速铁路股份有限公司年报信息披露重大差错责任追究制度",
-      "date": "2026-08-31",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-08-31/1225534631.PDF"
      }
     ],
-    "count_12m": 79
+    "count_12m": 81
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -9395,11 +9427,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=155463"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "002714.SZ": {
    "announcements": {
     "items": [
+     {
+      "title": "H股公告（翌日披露报表）",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721854.PDF"
+     },
      {
       "title": "H股公告（翌日披露报表）",
       "date": "2026-12-11",
@@ -9513,17 +9551,11 @@
       "date": "2026-12-04",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-04/1225706694.PDF"
-     },
-     {
-      "title": "H股公告（翌日披露报表）",
-      "date": "2026-12-03",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225703961.PDF"
      }
     ],
-    "count_12m": 196
+    "count_12m": 197
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -9594,7 +9626,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002714&orgId=9900022995"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600919.SH": {
    "announcements": {
@@ -9722,7 +9754,7 @@
     ],
     "count_12m": 67
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -9793,11 +9825,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=74475"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "300502.SZ": {
    "announcements": {
     "items": [
+     {
+      "title": "关于公司控股股东、实际控制人部分股份质押的公告",
+      "date": "2026-12-11",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225721692.PDF"
+     },
      {
       "title": "信息披露事务管理制度",
       "date": "2026-12-11",
@@ -9911,17 +9949,11 @@
       "date": "2026-12-11",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225717890.PDF"
-     },
-     {
-      "title": "关于召开2026年第四次临时股东会的通知",
-      "date": "2026-12-11",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225717889.PDF"
      }
     ],
-    "count_12m": 144
+    "count_12m": 145
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -9992,7 +10024,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300502&orgId=9900026455"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688012.SH": {
    "announcements": {
@@ -10120,7 +10152,7 @@
     ],
     "count_12m": 222
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -10159,11 +10191,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=145565"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "003816.SZ": {
    "announcements": {
     "items": [
+     {
+      "title": "关于提前赎回“广核转债”的第八次提示性公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720005.PDF"
+     },
      {
       "title": "关于提前赎回“广核转债”的第七次提示性公告",
       "date": "2026-12-11",
@@ -10277,17 +10315,11 @@
       "date": "2026-12-03",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-03/1225703951.PDF"
-     },
-     {
-      "title": "关于公司2026年度第三期及第四期超短期融资券到期兑付的公告",
-      "date": "2026-12-02",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225700500.PDF"
      }
     ],
-    "count_12m": 180
+    "count_12m": 181
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -10358,7 +10390,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=003816&orgId=9900027002"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "000001.SZ": {
    "announcements": {
@@ -10486,7 +10518,7 @@
     ],
     "count_12m": 73
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -10557,7 +10589,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000001&orgId=gssz0000001"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "002142.SZ": {
    "announcements": {
@@ -10685,7 +10717,7 @@
     ],
     "count_12m": 91
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -10756,7 +10788,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002142&orgId=9900003281"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "300760.SZ": {
    "announcements": {
@@ -10884,9 +10916,17 @@
     ],
     "count_12m": 85
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
+     {
+      "question": "贵公司武汉第二全球研发基地（武汉迈瑞）最近因为考勤问题违裁员被闹上法庭，近期劳动纠纷二审出来了，法院判定：1.武汉迈瑞系违法解除，需要赔偿违法解除赔偿金2N；2.公司管理存在问题；3.公司规章制度合规性存在问题。请问贵公司:以上罚款是否对公司经营产生影响？公司以后如何改善管理以及如何处理劳工关系？公司规章制度的不合规性是否对港股IPO存在影响？违法解除的司法判决是否会对贵公司ESG报告产生影响？",
+      "answer": null,
+      "ask_date": "2026-12-11",
+      "answer_date": null,
+      "source": "irm",
+      "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300760&orgId=9900035304"
+     },
      {
       "question": "迈瑞港股上市申请又要到期了，公司会不会再次提交申请书",
       "answer": "您好，谢谢关注。根据香港联交所的相关要求，公司已于2026年5月11日向香港联交所更新了本次发行申请及部分公司信息和财务数据等，并于同日在香港联交所网站刊登了相关更新文件。公司本次发行并上市尚需取得中国证监会、香港证监会和香港联交所等相关政府机关、监管机构、证券交易所的批准、核准或备案，一切关于上市的进展信息，请以公司后续发布的公告为准。谢谢。",
@@ -10942,20 +10982,12 @@
       "answer_date": "2026-11-17",
       "source": "irm",
       "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300760&orgId=9900035304"
-     },
-     {
-      "question": "董秘您好！请问公司研发活动是否属于《科技伦理审查办法（试行）》规定的审查范围？是否设有科技伦理（审查）委员会？如已设立，恳请说明其组成结构与委员人数；如未设立，主要出于什么原因？感谢回复！",
-      "answer": null,
-      "ask_date": "2026-11-16",
-      "answer_date": null,
-      "source": "irm",
-      "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300760&orgId=9900035304"
      }
     ],
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300760&orgId=9900035304"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "000651.SZ": {
    "announcements": {
@@ -11083,7 +11115,7 @@
     ],
     "count_12m": 91
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -11154,7 +11186,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000651&orgId=gssz0000651"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600690.SH": {
    "announcements": {
@@ -11282,7 +11314,7 @@
     ],
     "count_12m": 119
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -11353,11 +11385,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=690"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600887.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "内蒙古伊利实业集团股份有限公司关于股东股份解除质押公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225719897.PDF"
+     },
      {
       "title": "内蒙古伊利实业集团股份有限公司关于调整2026年中期利润分配现金分红总额的公告",
       "date": "2026-12-10",
@@ -11471,17 +11509,11 @@
       "date": "2026-10-24",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225618134.PDF"
-     },
-     {
-      "title": "内蒙古伊利实业集团股份有限公司关于召开2026年第三季度业绩说明会的公告",
-      "date": "2026-10-23",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615375.PDF"
      }
     ],
     "count_12m": 132
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -11552,7 +11584,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=887"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600309.SH": {
    "announcements": {
@@ -11680,7 +11712,7 @@
     ],
     "count_12m": 104
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -11751,7 +11783,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=309"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "603288.SH": {
    "announcements": {
@@ -11879,7 +11911,7 @@
     ],
     "count_12m": 146
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -11950,7 +11982,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=15546"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600025.SH": {
    "announcements": {
@@ -12076,9 +12108,9 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-26/1225621861.PDF"
      }
     ],
-    "count_12m": 104
+    "count_12m": 103
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -12109,7 +12141,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=109578"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601869.SH": {
    "announcements": {
@@ -12237,7 +12269,7 @@
     ],
     "count_12m": 100
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -12284,7 +12316,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=125388"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601995.SH": {
    "announcements": {
@@ -12410,9 +12442,9 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225627354.PDF"
      }
     ],
-    "count_12m": 211
+    "count_12m": 210
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -12483,7 +12515,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=183297"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601985.SH": {
    "announcements": {
@@ -12611,7 +12643,7 @@
     ],
     "count_12m": 123
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -12682,7 +12714,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=42817"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600406.SH": {
    "announcements": {
@@ -12810,7 +12842,7 @@
     ],
     "count_12m": 143
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -12881,7 +12913,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=406"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "603268.SH": {
    "announcements": {
@@ -13009,14 +13041,14 @@
     ],
     "count_12m": 210
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
       "question": "请问公司截止2026年11月30日的股东户数是多少？谢谢",
-      "answer": null,
+      "answer": "尊敬的投资者，您好！ 截至2026年11月30日，公司在册股东户数为23747户。 感谢您的关注！",
       "ask_date": "2026-12-03",
-      "answer_date": null,
+      "answer_date": "2026-12-11",
       "source": "sse_e",
       "url": "https://sns.sseinfo.com/company.do?uid=33154"
      },
@@ -13080,7 +13112,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=33154"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601766.SH": {
    "announcements": {
@@ -13208,7 +13240,7 @@
     ],
     "count_12m": 101
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -13247,7 +13279,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1766"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601668.SH": {
    "announcements": {
@@ -13375,7 +13407,7 @@
     ],
     "count_12m": 126
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -13446,11 +13478,35 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1668"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688072.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "关于回购股份事项前十大股东和前十大无限售条件股东持股情况的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722200.PDF"
+     },
+     {
+      "title": "华泰联合证券有限责任公司关于拓荆科技股份有限公司发行股份及支付现金购买资产并募集配套资金之标的资产过户情况之独立财务顾问核查意见",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722198.PDF"
+     },
+     {
+      "title": "关于发行股份及支付现金购买资产并募集配套资金之标的资产过户完成的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722195.PDF"
+     },
+     {
+      "title": "北京市中伦律师事务所关于拓荆科技股份有限公司发行股份及支付现金购买资产并募集配套资金标的资产过户情况之法律意见书",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722191.PDF"
+     },
      {
       "title": "关于中证中小投资者服务中心有限责任公司公开征集投票权的公告",
       "date": "2026-12-09",
@@ -13546,35 +13602,11 @@
       "date": "2026-12-08",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712474.PDF"
-     },
-     {
-      "title": "独立董事候选人声明与承诺 - 张卫",
-      "date": "2026-12-08",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712473.PDF"
-     },
-     {
-      "title": "关于董事会换届选举的公告",
-      "date": "2026-12-08",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712471.PDF"
-     },
-     {
-      "title": "拓荆科技股份有限公司章程",
-      "date": "2026-12-08",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712469.PDF"
-     },
-     {
-      "title": "2022年限制性股票激励计划第四个归属期符合归属条件的公告",
-      "date": "2026-12-08",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712468.PDF"
      }
     ],
-    "count_12m": 266
+    "count_12m": 270
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -13589,7 +13621,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=247110"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600809.SH": {
    "announcements": {
@@ -13717,7 +13749,7 @@
     ],
     "count_12m": 60
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -13740,7 +13772,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=809"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601818.SH": {
    "announcements": {
@@ -13868,7 +13900,7 @@
     ],
     "count_12m": 101
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -13891,7 +13923,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1818"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688801.SH": {
    "announcements": {
@@ -14019,7 +14051,7 @@
     ],
     "count_12m": 30
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -14090,7 +14122,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=353147"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601898.SH": {
    "announcements": {
@@ -14218,7 +14250,7 @@
     ],
     "count_12m": 79
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -14289,7 +14321,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1898"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688802.SH": {
    "announcements": {
@@ -14415,9 +14447,9 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225621372.PDF"
      }
     ],
-    "count_12m": 126
+    "count_12m": 123
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -14488,11 +14520,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=323111"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600930.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "华电新能源集团股份有限公司关于完成2026年面向专业投资者公开发行可续期公司债券（第二期）发行的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720934.PDF"
+     },
      {
       "title": "华电新能源集团股份有限公司2026年第二次临时股东会会议材料",
       "date": "2026-12-07",
@@ -14606,17 +14644,11 @@
       "date": "2026-10-17",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225608293.PDF"
-     },
-     {
-      "title": "华电新能源集团股份有限公司关于聘任副总经理的公告",
-      "date": "2026-10-17",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225608269.PDF"
      }
     ],
-    "count_12m": 116
+    "count_12m": 117
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -14687,7 +14719,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=313093"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688008.SH": {
    "announcements": {
@@ -14813,9 +14845,9 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225643371.PDF"
      }
     ],
-    "count_12m": 161
+    "count_12m": 151
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -14886,11 +14918,23 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=145146"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600188.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "兖矿能源集团股份有限公司关于控股股东增持计划实施结果的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721649.PDF"
+     },
+     {
+      "title": "北京市君合律师事务所关于山东能源集团有限公司增持兖矿能源集团股份有限公司股份的专项核查意见",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225721634.PDF"
+     },
      {
       "title": "月报表",
       "date": "2026-12-03",
@@ -14998,23 +15042,11 @@
       "date": "2026-10-08",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-08/1225595310.PDF"
-     },
-     {
-      "title": "兖矿能源集团股份有限公司关于年度预计担保的进展公告",
-      "date": "2026-09-30",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225588326.PDF"
-     },
-     {
-      "title": "兖矿能源集团股份有限公司关于控股股东增持计划期间过半的进展公告",
-      "date": "2026-09-29",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225585144.PDF"
      }
     ],
-    "count_12m": 193
+    "count_12m": 194
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -15085,7 +15117,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=188"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600031.SH": {
    "announcements": {
@@ -15213,7 +15245,7 @@
     ],
     "count_12m": 126
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -15284,11 +15316,29 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=31"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "002352.SZ": {
    "announcements": {
     "items": [
+     {
+      "title": "公司章程（2026年12月)",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722180.PDF"
+     },
+     {
+      "title": "上海澄明则正律师事务所关于顺丰控股股份有限公司2026年第一次临时股东会的法律意见书",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722179.PDF"
+     },
+     {
+      "title": "2026年第一次临时股东会决议公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722178.PDF"
+     },
      {
       "title": "H股公告-截至2026年11月30日止月份之股份发行人的证券变动月报表",
       "date": "2026-12-03",
@@ -15390,29 +15440,11 @@
       "date": "2026-10-30",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645733.PDF"
-     },
-     {
-      "title": "2026年三季度报告",
-      "date": "2026-10-30",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645731.PDF"
-     },
-     {
-      "title": "关于董事会秘书、联席公司秘书辞任暨授权代表变更的公告",
-      "date": "2026-10-30",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645730.PDF"
-     },
-     {
-      "title": "关于收购资产暨关联交易的公告",
-      "date": "2026-10-30",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645729.PDF"
      }
     ],
-    "count_12m": 208
+    "count_12m": 210
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -15483,7 +15515,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002352&orgId=9900010448"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "002379.SZ": {
    "announcements": {
@@ -15609,9 +15641,9 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615133.PDF"
      }
     ],
-    "count_12m": 171
+    "count_12m": 166
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -15682,7 +15714,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002379&orgId=9900011448"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601009.SH": {
    "announcements": {
@@ -15810,7 +15842,7 @@
     ],
     "count_12m": 88
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -15825,7 +15857,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1009"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601066.SH": {
    "announcements": {
@@ -15953,7 +15985,7 @@
     ],
     "count_12m": 110
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -15992,7 +16024,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=123807"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "688795.SH": {
    "announcements": {
@@ -16120,7 +16152,7 @@
     ],
     "count_12m": 127
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -16191,11 +16223,23 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=323108"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601336.SH": {
    "announcements": {
     "items": [
+     {
+      "title": "新华保险关于变更证券事务代表的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720953.PDF"
+     },
+     {
+      "title": "新华保险第九届董事会第十五次会议决议公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225720939.PDF"
+     },
      {
       "title": "新华保险关于高级管理人员任职资格获核准的公告",
       "date": "2026-12-11",
@@ -16303,23 +16347,11 @@
       "date": "2026-10-10",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-10/1225598615.PDF"
-     },
-     {
-      "title": "新华保险H股公告",
-      "date": "2026-10-01",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-10-01/1225589969.PDF"
-     },
-     {
-      "title": "新华保险2026年第一次临时股东会会议材料",
-      "date": "2026-09-29",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225584659.PDF"
      }
     ],
-    "count_12m": 90
+    "count_12m": 92
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -16390,11 +16422,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1336"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "000725.SZ": {
    "announcements": {
     "items": [
+     {
+      "title": "关于股东股权无偿划转完成过户登记的公告",
+      "date": "2026-12-12",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-12/1225722060.PDF"
+     },
      {
       "title": "关于回购股份注销完成暨股份变动的公告",
       "date": "2026-12-09",
@@ -16508,17 +16546,11 @@
       "date": "2026-10-08",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-10-08/1225589983.PDF"
-     },
-     {
-      "title": "关于京东方科技集团股份有限公司2026年第一次临时股东会的法律意见书",
-      "date": "2026-09-18",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-09-18/1225569811.PDF"
      }
     ],
-    "count_12m": 157
+    "count_12m": 158
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -16589,7 +16621,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000725&orgId=gssz0000725"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "000338.SZ": {
    "announcements": {
@@ -16717,7 +16749,7 @@
     ],
     "count_12m": 120
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -16788,7 +16820,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000338&orgId=9900002961"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600183.SH": {
    "announcements": {
@@ -16916,7 +16948,7 @@
     ],
     "count_12m": 117
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -16987,7 +17019,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=183"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600989.SH": {
    "announcements": {
@@ -17115,7 +17147,7 @@
     ],
     "count_12m": 90
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -17186,7 +17218,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=139997"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "603986.SH": {
    "announcements": {
@@ -17314,7 +17346,7 @@
     ],
     "count_12m": 185
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -17385,7 +17417,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=76578"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "601688.SH": {
    "announcements": {
@@ -17511,9 +17543,9 @@
       "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225531508.PDF"
      }
     ],
-    "count_12m": 122
+    "count_12m": 121
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -17584,7 +17616,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1688"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "600016.SH": {
    "announcements": {
@@ -17712,7 +17744,7 @@
     ],
     "count_12m": 71
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -17743,7 +17775,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=16"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "002916.SZ": {
    "announcements": {
@@ -17871,14 +17903,14 @@
     ],
     "count_12m": 146
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
       "question": "董秘，您好！近期PCB上游原材料如电子布等价格波动上行，想了解一下公司PCB业务原材料成本传导机制是怎样的？公司是否会根据原材料价格、市场供需等情况动态调整产品售价？",
-      "answer": null,
+      "answer": "尊敬的投资者，您好。公司遵循产业链共赢的定价策略，重视长期的稳健运营。公司产品定价综合考量原材料、工艺难度、市场需求等因素。公司持续关注国际市场大宗商品价格变化以及上游原材料价格变化情况，并与供应商及客户保持积极沟通。感谢您的关注！",
       "ask_date": "2026-12-10",
-      "answer_date": null,
+      "answer_date": "2026-12-11",
       "source": "irm",
       "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002916&orgId=9900022488"
      },
@@ -17942,7 +17974,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002916&orgId=9900022488"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "002463.SZ": {
    "announcements": {
@@ -18070,7 +18102,7 @@
     ],
     "count_12m": 124
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -18141,7 +18173,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002463&orgId=9900013929"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "300124.SZ": {
    "announcements": {
@@ -18269,7 +18301,7 @@
     ],
     "count_12m": 164
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -18340,7 +18372,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300124&orgId=9900012527"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "000776.SZ": {
    "announcements": {
@@ -18468,7 +18500,7 @@
     ],
     "count_12m": 303
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -18499,7 +18531,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000776&orgId=gssz0000776"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "300033.SZ": {
    "announcements": {
@@ -18627,7 +18659,7 @@
     ],
     "count_12m": 53
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -18698,7 +18730,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300033&orgId=9900008416"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   },
   "300394.SZ": {
    "announcements": {
@@ -18826,7 +18858,7 @@
     ],
     "count_12m": 166
    },
-   "announcements_at": "2026-12-11T15:11:40+08:00",
+   "announcements_at": "2026-12-12T04:02:32+08:00",
    "qa": {
     "items": [
      {
@@ -18897,7 +18929,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300394&orgId=9900023911"
    },
-   "qa_at": "2026-12-11T15:11:40+08:00"
+   "qa_at": "2026-12-12T04:02:32+08:00"
   }
  }
 }
