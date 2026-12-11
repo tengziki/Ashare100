@@ -1,7 +1,7 @@
 {
  "meta": {
   "quote_date": "2026-12-11",
-  "generated_at": "2026-12-11T15:15:30+08:00",
+  "generated_at": "2026-12-12T04:05:46+08:00",
   "snapshot_generated_at": "2026-12-11T15:11:13+08:00",
   "sources": {
    "kline": "腾讯前复权日 K",
@@ -93,11 +93,22 @@
    "ytd_return": 14.29,
    "return_1y": 13.38,
    "return_3y": -0.17,
-   "high_52w": 1542.0,
+   "high_52w": 1550.0,
    "low_52w": 1151.01,
    "dividend_yield": 3.37,
    "dps_fiscal_year": 2025,
    "dps_pretax": 51.9812
+  },
+  "600938.SH": {
+   "price": 28.82,
+   "ytd_return": -0.24,
+   "return_1y": 7.07,
+   "return_3y": 82.06,
+   "high_52w": 43.248,
+   "low_52w": 25.108,
+   "dividend_yield": 3.97,
+   "dps_fiscal_year": 2025,
+   "dps_pretax": 1.1449
   },
   "601088.SH": {
    "price": 50.44,
@@ -380,7 +391,7 @@
    "return_1y": -22.63,
    "return_3y": 46.61,
    "high_52w": 81.532,
-   "low_52w": 43.45,
+   "low_52w": 43.33,
    "dividend_yield": 0.67,
    "dps_fiscal_year": 2025,
    "dps_pretax": 0.299
@@ -478,7 +489,7 @@
    "ytd_return": 44.45,
    "return_1y": 41.33,
    "return_3y": 83.51,
-   "high_52w": 29.4,
+   "high_52w": 29.64,
    "low_52w": 19.673,
    "dividend_yield": 3.22,
    "dps_fiscal_year": 2025,
@@ -1099,17 +1110,6 @@
    "dividend_yield": 0.89,
    "dps_fiscal_year": 2025,
    "dps_pretax": 1.2
-  },
-  "600938.SH": {
-   "price": 28.82,
-   "ytd_return": -0.24,
-   "return_1y": 7.07,
-   "return_3y": 82.06,
-   "high_52w": 43.248,
-   "low_52w": 25.108,
-   "dividend_yield": 3.97,
-   "dps_fiscal_year": 2025,
-   "dps_pretax": 1.1449
   }
  },
  "errors": {}
