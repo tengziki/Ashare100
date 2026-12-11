@@ -1,23 +1,23 @@
 {
  "code": "300604.SZ",
  "name": "长川科技",
- "exited_on": "2026-12-04",
- "exited_vs": "2026-12-03 收盘",
- "last_rank": 99,
- "now_rank": 97,
- "now_total_mv": 149048000000.0,
+ "exited_on": "2026-12-11",
+ "exited_vs": "2026-12-10 收盘",
+ "last_rank": 96,
+ "now_rank": 101,
+ "now_total_mv": 146199000000.0,
  "profile_status": "auto_profile",
  "market": {
-  "price": 235.97,
-  "change_pct": -2.23,
-  "amount": 4428750000.0,
-  "turnover_rate": 3.77,
-  "pe_ttm": 68.65,
-  "pb": 16.23,
-  "total_mv": 153129000000.0,
-  "float_mv": 116283999999.99998,
-  "quote_at": "20261203161442",
-  "as_of_date": "2026-12-03"
+  "price": 235.8,
+  "change_pct": 0.34,
+  "amount": 7944770000.0,
+  "turnover_rate": 6.64,
+  "pe_ttm": 68.6,
+  "pb": 16.21,
+  "total_mv": 153019000000.0,
+  "float_mv": 116200000000.0,
+  "quote_at": "20261210151030",
+  "as_of_date": "2026-12-10"
  },
  "profile": {
   "identity": {
@@ -499,5 +499,5 @@
    }
   }
  },
- "now_at": "2026-12-07"
+ "now_at": "2026-12-11"
 }
