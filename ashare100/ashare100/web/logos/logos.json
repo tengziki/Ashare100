@@ -805,5 +805,12 @@
   "bytes": 2760,
   "via": "sse-e-avatar",
   "px": 78
+ },
+ "000568.SZ": {
+  "file": "000568.SZ.png",
+  "source": "https://www.google.com/s2/favicons?domain=www.lzlj.com&sz=128",
+  "bytes": 7813,
+  "via": "google-s2",
+  "px": 58
  }
 }

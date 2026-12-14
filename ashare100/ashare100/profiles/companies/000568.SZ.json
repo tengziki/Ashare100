@@ -1,0 +1,356 @@
+{
+ "identity": {
+  "code": "000568",
+  "exchange": "SZ",
+  "board": "主板",
+  "name_full": "泸州老窖股份有限公司",
+  "name_abbr": "泸州老窖",
+  "aliases": [],
+  "name_en": "Luzhou Laojiao CO.,LTD",
+  "former_names": [
+   "川老窖A→泸州老窖→G老窖"
+  ],
+  "industry_sw1": "食品饮料",
+  "industry_sw2": "白酒Ⅱ",
+  "list_date": "1994-05-09",
+  "found_date": "1995-05-03",
+  "province": "四川",
+  "city": null,
+  "website": "www.lzlj.com",
+  "chairman": "刘淼",
+  "employees": 3912,
+  "business_summary": "酒类产品的生产、销售",
+  "profile": "泸州老窖股份有限公司,四川省泸州市,“酒以城名,城以酒兴”,泸州老窖在这里诞生并发展壮大。泸州老窖已成为实力强劲的国有大型骨干企业、全国知名企业、中国500强企业。泸州老窖是浓香技艺的开创者、浓香标准的制定者和浓香品牌的塑造者,被誉为“浓香鼻祖”。建国以后,在明清36家酿酒作坊基础上,成立了“四川省泸州市曲酒厂”;1994年“四川省泸州市曲酒厂”改制上市,正式更名为“泸州老窖股份有限公司”,成为全国酿酒行业中率先实行股份制的企业,也是深交所第一家白酒上市企业。",
+  "st_status": null,
+  "audit_opinion": null
+ },
+ "financials": {
+  "unit": "CNY",
+  "annual": [
+   {
+    "fiscal_year": 2021,
+    "report_date": "2021-12-31",
+    "revenue": 20642261724.0,
+    "revenue_yoy": 23.96,
+    "net_profit": 7955554352.0,
+    "net_profit_yoy": 32.47,
+    "net_profit_deducted": 7884384056.0,
+    "gross_margin": 85.7,
+    "net_margin": 38.45,
+    "eps": 5.43,
+    "bvps": 19.14,
+    "roe": 31.15,
+    "roa": 20.29,
+    "debt_ratio": 34.89,
+    "total_liab": 15074520883.0,
+    "total_assets": 43205849478,
+    "ocf_to_np": null,
+    "ocf": 7698648104.51
+   },
+   {
+    "fiscal_year": 2022,
+    "report_date": "2022-12-31",
+    "revenue": 25123563272.0,
+    "revenue_yoy": 21.71,
+    "net_profit": 10365383282.0,
+    "net_profit_yoy": 30.29,
+    "net_profit_deducted": 10321481237.0,
+    "gross_margin": 86.59,
+    "net_margin": 41.44,
+    "eps": 7.06,
+    "bvps": 23.24,
+    "roe": 33.32,
+    "roa": 22.01,
+    "debt_ratio": 33.19,
+    "total_liab": 17056686418.0,
+    "total_assets": 51391040729,
+    "ocf_to_np": null,
+    "ocf": 8262648269.72
+   },
+   {
+    "fiscal_year": 2023,
+    "report_date": "2023-12-31",
+    "revenue": 30233301388.0,
+    "revenue_yoy": 20.34,
+    "net_profit": 13246394701.0,
+    "net_profit_yoy": 27.79,
+    "net_profit_deducted": 13150392807.0,
+    "gross_margin": 88.3,
+    "net_margin": 43.95,
+    "eps": 9.02,
+    "bvps": 28.12,
+    "roe": 35.07,
+    "roa": 23.18,
+    "debt_ratio": 34.38,
+    "total_liab": 21762747472.0,
+    "total_assets": 63300603467,
+    "ocf_to_np": null,
+    "ocf": 10648364935.46
+   },
+   {
+    "fiscal_year": 2024,
+    "report_date": "2024-12-31",
+    "revenue": 31196248208.0,
+    "revenue_yoy": 3.19,
+    "net_profit": 13472986476.0,
+    "net_profit_yoy": 1.71,
+    "net_profit_deducted": 13399514669.0,
+    "gross_margin": 87.54,
+    "net_margin": 43.27,
+    "eps": 9.18,
+    "bvps": 32.19,
+    "roe": 30.44,
+    "roa": 20.51,
+    "debt_ratio": 30.48,
+    "total_liab": 20826588929.0,
+    "total_assets": 68328703835,
+    "ocf_to_np": null,
+    "ocf": 19181768363.65
+   },
+   {
+    "fiscal_year": 2025,
+    "report_date": "2025-12-31",
+    "revenue": 25731010647.0,
+    "revenue_yoy": -17.52,
+    "net_profit": 10830713936.0,
+    "net_profit_yoy": -19.61,
+    "net_profit_deducted": 10760038788.0,
+    "gross_margin": 86.62,
+    "net_margin": 42.21,
+    "eps": 7.36,
+    "bvps": 33.82,
+    "roe": 22.66,
+    "roa": 16.31,
+    "debt_ratio": 23.0,
+    "total_liab": 14900912471.0,
+    "total_assets": 64786575961,
+    "ocf_to_np": null,
+    "ocf": 7123218677.88
+   }
+  ],
+  "latest": {
+   "report_period": "2026-09-30",
+   "report_type": "2026年三季报",
+   "revenue": 14667616563.0,
+   "revenue_yoy": -36.58,
+   "net_profit": 5671059242.0,
+   "net_profit_yoy": -47.31,
+   "net_profit_deducted": 5620637939.0,
+   "gross_margin": 83.64,
+   "net_margin": 39.0,
+   "eps": 3.85,
+   "roe": 11.63,
+   "debt_ratio": 20.44,
+   "ocf": 4445413276.27
+  },
+  "derived": {
+   "revenue_cagr_3y": 0.8,
+   "net_profit_cagr_3y": 1.47,
+   "receivables_to_revenue": null,
+   "goodwill_to_equity": null
+  }
+ },
+ "shareholders": {
+  "controller": "泸州市国有资产监督管理委员会",
+  "controlling_shareholder": null,
+  "controlling_ratio": null,
+  "top10": [
+   {
+    "rank": 1,
+    "name": "泸州老窖集团有限责任公司",
+    "hold_num": 383433639.0,
+    "hold_ratio": 26.05,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 2,
+    "name": "泸州市兴泸投资集团有限公司",
+    "hold_num": 365971142.0,
+    "hold_ratio": 24.86,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 3,
+    "name": "中国银行股份有限公司-招商中证白酒指数分级证券投资基金",
+    "hold_num": 71148032.0,
+    "hold_ratio": 4.83,
+    "hold_num_change": 10440877.0
+   },
+   {
+    "rank": 4,
+    "name": "中国证券金融股份有限公司",
+    "hold_num": 22224821.0,
+    "hold_ratio": 1.51,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 5,
+    "name": "香港中央结算有限公司",
+    "hold_num": 21710584.0,
+    "hold_ratio": 1.48,
+    "hold_num_change": -10757261.0
+   },
+   {
+    "rank": 6,
+    "name": "中国建设银行股份有限公司-鹏华中证酒交易型开放式指数证券投资基金",
+    "hold_num": 21225108.0,
+    "hold_ratio": 1.44,
+    "hold_num_change": -881897.0
+   },
+   {
+    "rank": 7,
+    "name": "瑞众人寿保险有限责任公司-自有资金",
+    "hold_num": 20049840.0,
+    "hold_ratio": 1.36,
+    "hold_num_change": 3661676.0
+   },
+   {
+    "rank": 8,
+    "name": "国丰兴华(北京)私募基金管理有限公司-国丰兴华鸿鹄志远三期私募证券投资基金1号",
+    "hold_num": 18166400.0,
+    "hold_ratio": 1.23,
+    "hold_num_change": -705562.0
+   },
+   {
+    "rank": 9,
+    "name": "中国银行股份有限公司-易方达蓝筹精选混合型证券投资基金",
+    "hold_num": 12000112.0,
+    "hold_ratio": 0.82,
+    "hold_num_change": -180000.0
+   },
+   {
+    "rank": 10,
+    "name": "中国工商银行股份有限公司-中证主要消费交易型开放式指数证券投资基金",
+    "hold_num": 9861848.0,
+    "hold_ratio": 0.67,
+    "hold_num_change": null
+   }
+  ],
+  "top10_date": "2026-09-30",
+  "holder_num": 202684.0,
+  "holder_num_change_pct": 6.82,
+  "holder_num_date": "2026-09-30",
+  "inst_hold_ratio": null,
+  "northbound_ratio": 1.48,
+  "executives": [
+   {
+    "name": "刘淼",
+    "title": "董事长",
+    "pay": null
+   },
+   {
+    "name": "林锋",
+    "title": "总经理",
+    "pay": null
+   },
+   {
+    "name": "李勇",
+    "title": "董事会秘书",
+    "pay": null
+   }
+  ],
+  "pledge_ratio_total": null,
+  "unlock_12m": []
+ },
+ "dividends": {
+  "annual": [
+   {
+    "fiscal_year": 2021,
+    "dps_pretax": 3.244,
+    "total_amount": 4773919306.54,
+    "payout_ratio": 60.01,
+    "dividend_yield": null,
+    "ex_date": "2022-08-26"
+   },
+   {
+    "fiscal_year": 2022,
+    "dps_pretax": 4.225,
+    "total_amount": 6219148324.02,
+    "payout_ratio": 60.0,
+    "dividend_yield": null,
+    "ex_date": "2023-08-28"
+   },
+   {
+    "fiscal_year": 2023,
+    "dps_pretax": 5.4001,
+    "total_amount": 7948733929.59,
+    "payout_ratio": 60.01,
+    "dividend_yield": null,
+    "ex_date": "2024-08-23"
+   },
+   {
+    "fiscal_year": 2024,
+    "dps_pretax": 5.95,
+    "total_amount": 8758111442.85,
+    "payout_ratio": 65.0,
+    "dividend_yield": null,
+    "ex_date": "2025-08-08"
+   },
+   {
+    "fiscal_year": 2025,
+    "dps_pretax": 5.7751,
+    "total_amount": 8500464783.85,
+    "payout_ratio": 78.48,
+    "dividend_yield": null,
+    "ex_date": "2026-08-28"
+   }
+  ],
+  "consecutive_years": 5,
+  "cum_dividend_5y": 36200377786.85,
+  "cum_netprofit_5y": 55871032747.0,
+  "payout_5y": 64.79,
+  "buyback_3y": null
+ },
+ "peers": {
+  "peer_codes": [],
+  "segments": [
+   {
+    "name": "中高档酒类",
+    "revenue": 22967954695.59,
+    "ratio": 89.26,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "其他酒类",
+    "revenue": 2637587357.62,
+    "ratio": 10.25,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "其他收入",
+    "revenue": 125468594.11,
+    "ratio": 0.49,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "境内",
+    "revenue": 25534165136.8,
+    "ratio": 99.23,
+    "type": "region",
+    "period": "2025年报"
+   },
+   {
+    "name": "境外",
+    "revenue": 196845510.52,
+    "ratio": 0.77,
+    "type": "region",
+    "period": "2025年报"
+   }
+  ]
+ },
+ "announcements": {
+  "items": [],
+  "count_12m": null
+ },
+ "qa": {
+  "items": []
+ },
+ "_meta": {
+  "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
+  "fetched_at": "2026-12-14T11:37:16+08:00",
+  "errors": {}
+ }
+}
