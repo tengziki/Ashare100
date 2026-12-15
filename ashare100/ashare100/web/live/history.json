@@ -1188,5 +1188,13 @@
     "exited": [
       "300033.SZ"
     ]
+  },
+  {
+    "snapshot": "snapshots/20261215T033620Z.json",
+    "quote_date": "2026-12-15",
+    "slot": "noon",
+    "base_label": "2026-12-15 11:31",
+    "entered": [],
+    "exited": []
   }
 ]
