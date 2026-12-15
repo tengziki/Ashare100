@@ -1,23 +1,23 @@
 {
  "code": "300033.SZ",
  "name": "同花顺",
- "exited_on": "2026-12-01",
- "exited_vs": "2026-11-30 收盘",
- "last_rank": 98,
- "now_rank": 100,
- "now_total_mv": 152560000000.0,
+ "exited_on": "2026-12-15",
+ "exited_vs": "2026-12-14 收盘",
+ "last_rank": 100,
+ "now_rank": 101,
+ "now_total_mv": 148774000000.0,
  "profile_status": "verified_snapshot",
  "market": {
-  "price": 209.0,
-  "change_pct": -0.9,
-  "amount": 3826050000.0,
-  "turnover_rate": 4.22,
-  "pe_ttm": 38.98,
-  "pb": 18.3,
-  "total_mv": 157302000000.0,
-  "float_mv": 91628000000.0,
-  "quote_at": "20261130161436",
-  "as_of_date": "2026-11-30"
+  "price": 198.33,
+  "change_pct": 0.74,
+  "amount": 928720000.0,
+  "turnover_rate": 1.07,
+  "pe_ttm": 36.99,
+  "pb": 17.36,
+  "total_mv": 149271000000.0,
+  "float_mv": 86950000000.0,
+  "quote_at": "20261214151015",
+  "as_of_date": "2026-12-14"
  },
  "profile": {
   "identity": {
@@ -633,5 +633,5 @@
    "count_12m": null
   }
  },
- "now_at": "2026-12-03"
+ "now_at": "2026-12-15"
 }

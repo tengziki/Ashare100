@@ -35,12 +35,6 @@
   "last_rank": 99,
   "profile_status": "auto_profile"
  },
- "600660.SH": {
-  "name": "福耀玻璃",
-  "exited_on": "2026-11-27",
-  "last_rank": 96,
-  "profile_status": "verified_snapshot"
- },
  "600050.SH": {
   "name": "中国联通",
   "exited_on": "2026-11-27",
@@ -76,5 +70,11 @@
   "exited_on": "2026-12-11",
   "last_rank": 96,
   "profile_status": "auto_profile"
+ },
+ "300033.SZ": {
+  "name": "同花顺",
+  "exited_on": "2026-12-15",
+  "last_rank": 100,
+  "profile_status": "verified_snapshot"
  }
 }
