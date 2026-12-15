@@ -1,7 +1,7 @@
 {
  "meta": {
   "quote_date": "2026-12-15",
-  "generated_at": "2026-12-15T15:14:56+08:00",
+  "generated_at": "2026-12-16T07:48:00+08:00",
   "snapshot_generated_at": "2026-12-15T15:11:06+08:00",
   "sources": {
    "kline": "腾讯前复权日 K",
@@ -93,7 +93,7 @@
    "ytd_return": 13.03,
    "return_1y": 10.99,
    "return_3y": 2.24,
-   "high_52w": 1550.0,
+   "high_52w": 1558.73,
    "low_52w": 1151.01,
    "dividend_yield": 3.41,
    "dps_fiscal_year": 2025,
@@ -214,7 +214,7 @@
    "ytd_return": 28.04,
    "return_1y": 24.25,
    "return_3y": 141.68,
-   "high_52w": 95.505,
+   "high_52w": 96.6,
    "low_52w": 67.563,
    "dividend_yield": 4.54,
    "dps_fiscal_year": 2025,
@@ -533,7 +533,7 @@
    "ytd_return": 8.72,
    "return_1y": 9.6,
    "return_3y": 21.93,
-   "high_52w": 5.41,
+   "high_52w": 5.45,
    "low_52w": 4.256,
    "dividend_yield": 2.48,
    "dps_fiscal_year": 2025,
@@ -673,11 +673,11 @@
   },
   "600887.SH": {
    "price": 34.86,
-   "ytd_return": 25.85,
-   "return_1y": 26.99,
-   "return_3y": 60.57,
-   "high_52w": 35.14,
-   "low_52w": 23.76,
+   "ytd_return": 27.79,
+   "return_1y": 28.97,
+   "return_3y": 63.74,
+   "high_52w": 35.01,
+   "low_52w": 23.34,
    "dividend_yield": 3.96,
    "dps_fiscal_year": 2025,
    "dps_pretax": 1.38
@@ -698,7 +698,7 @@
    "ytd_return": 32.39,
    "return_1y": 28.49,
    "return_3y": 47.15,
-   "high_52w": 11.92,
+   "high_52w": 11.94,
    "low_52w": 8.645,
    "dividend_yield": 1.74,
    "dps_fiscal_year": 2025,
@@ -775,7 +775,7 @@
    "ytd_return": 4.7,
    "return_1y": 5.34,
    "return_3y": 57.53,
-   "high_52w": 6.95,
+   "high_52w": 6.97,
    "low_52w": 4.89,
    "dividend_yield": 3.33,
    "dps_fiscal_year": 2025,
@@ -979,17 +979,6 @@
    "dps_fiscal_year": 2025,
    "dps_pretax": 0.056
   },
-  "300394.SZ": {
-   "price": 143.81,
-   "ytd_return": -0.15,
-   "return_1y": -3.31,
-   "return_3y": 334.96,
-   "high_52w": 374.0,
-   "low_52w": 99.9,
-   "dividend_yield": 0.83,
-   "dps_fiscal_year": 2025,
-   "dps_pretax": 1.2
-  },
   "603986.SH": {
    "price": 221.32,
    "ytd_return": 3.66,
@@ -1110,6 +1099,17 @@
    "dividend_yield": 3.66,
    "dps_fiscal_year": 2025,
    "dps_pretax": 2.1
+  },
+  "300394.SZ": {
+   "price": 143.81,
+   "ytd_return": -0.15,
+   "return_1y": -3.31,
+   "return_3y": 334.96,
+   "high_52w": 374.0,
+   "low_52w": 99.9,
+   "dividend_yield": 0.83,
+   "dps_fiscal_year": 2025,
+   "dps_pretax": 1.2
   }
  },
  "errors": {}
