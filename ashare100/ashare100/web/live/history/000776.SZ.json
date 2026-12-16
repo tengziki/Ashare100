@@ -1,23 +1,23 @@
 {
  "code": "000776.SZ",
  "name": "广发证券",
- "exited_on": "2026-11-30",
- "exited_vs": "2026-11-27 收盘",
- "last_rank": 100,
- "now_rank": 99,
- "now_total_mv": 147107000000.0,
+ "exited_on": "2026-12-16",
+ "exited_vs": "2026-12-15 收盘",
+ "last_rank": 99,
+ "now_rank": 101,
+ "now_total_mv": 149455000000.0,
  "profile_status": "verified_snapshot",
  "market": {
-  "price": 19.29,
-  "change_pct": 6.87,
-  "amount": 1657200000.0,
-  "turnover_rate": 1.5,
-  "pe_ttm": 8.03,
-  "pb": 1.07,
-  "total_mv": 150941000000.0,
-  "float_mv": 113889000000.00002,
-  "quote_at": "20261127161500",
-  "as_of_date": "2026-11-27"
+  "price": 19.2,
+  "change_pct": -0.36,
+  "amount": 657320000.0,
+  "turnover_rate": 0.58,
+  "pe_ttm": 7.99,
+  "pb": 1.06,
+  "total_mv": 150237000000.0,
+  "float_mv": 113358000000.0,
+  "quote_at": "20261215151003",
+  "as_of_date": "2026-12-15"
  },
  "profile": {
   "identity": {
@@ -574,5 +574,5 @@
    ]
   }
  },
- "now_at": "2026-12-07"
+ "now_at": "2026-12-16"
 }
