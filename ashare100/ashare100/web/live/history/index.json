@@ -53,12 +53,6 @@
   "last_rank": 96,
   "profile_status": "verified_snapshot"
  },
- "002384.SZ": {
-  "name": "东山精密",
-  "exited_on": "2026-12-07",
-  "last_rank": 93,
-  "profile_status": "verified_snapshot"
- },
  "302132.SZ": {
   "name": "中航成飞",
   "exited_on": "2026-12-09",
@@ -81,6 +75,12 @@
   "name": "深南电路",
   "exited_on": "2026-12-16",
   "last_rank": 97,
+  "profile_status": "verified_snapshot"
+ },
+ "600660.SH": {
+  "name": "福耀玻璃",
+  "exited_on": "2026-12-16",
+  "last_rank": 100,
   "profile_status": "verified_snapshot"
  }
 }

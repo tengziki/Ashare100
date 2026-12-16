@@ -1,23 +1,23 @@
 {
  "code": "600660.SH",
  "name": "福耀玻璃",
- "exited_on": "2026-11-27",
- "exited_vs": "2026-11-26 收盘",
- "last_rank": 96,
- "now_rank": 100,
- "now_total_mv": 149121000000.0,
+ "exited_on": "2026-12-16",
+ "exited_vs": "2026-12-15 收盘",
+ "last_rank": 100,
+ "now_rank": 102,
+ "now_total_mv": 148025000000.0,
  "profile_status": "verified_snapshot",
  "market": {
-  "price": 54.83,
-  "change_pct": -1.7,
-  "amount": 761760000.0,
-  "turnover_rate": 0.69,
-  "pe_ttm": 17.33,
-  "pb": 3.82,
-  "total_mv": 143092000000.0,
-  "float_mv": 109824000000.0,
-  "quote_at": "20261126161441",
-  "as_of_date": "2026-11-26"
+  "price": 57.33,
+  "change_pct": 0.44,
+  "amount": 539790000.0,
+  "turnover_rate": 0.47,
+  "pe_ttm": 18.12,
+  "pb": 3.99,
+  "total_mv": 149617000000.0,
+  "float_mv": 114831000000.0,
+  "quote_at": "20261215151023",
+  "as_of_date": "2026-12-15"
  },
  "profile": {
   "identity": {
@@ -557,5 +557,5 @@
    ]
   }
  },
- "now_at": "2026-12-15"
+ "now_at": "2026-12-16"
 }
