@@ -363,15 +363,173 @@
   ]
  },
  "announcements": {
-  "items": [],
-  "count_12m": null
+  "items": [
+   {
+    "title": "江苏恒立液压股份有限公司关于2027年度日常关联交易预计的公告",
+    "date": "2026-11-07",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661048.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司关于召开2026年第三季度业绩说明会的公告",
+    "date": "2026-11-07",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661039.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司第六届董事会第七次会议决议公告",
+    "date": "2026-11-07",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661011.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司关于吸收合并全资子公司的公告",
+    "date": "2026-11-07",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225660977.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司第六届董事会第六次会议决议公告",
+    "date": "2026-10-27",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626065.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司2026年第三季度报告",
+    "date": "2026-10-27",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626053.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司未来三年（2027-2029）融资计划",
+    "date": "2026-10-27",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626038.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司关于控股股东部分股权质押的公告",
+    "date": "2026-10-23",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615554.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司2026年半年度权益分派实施公告",
+    "date": "2026-10-09",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225596547.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司关于召开2026年半年度业绩说明会的公告",
+    "date": "2026-08-25",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499629.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司关于增加2026年度日常关联交易预计额度的公告",
+    "date": "2026-08-25",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497765.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司关于使用部分闲置自有资金投资低风险理财产品的公告",
+    "date": "2026-08-25",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497763.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司关于2026年半年度募集资金存放与使用情况的专项报告",
+    "date": "2026-08-25",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497733.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司2026年半年度报告摘要",
+    "date": "2026-08-25",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497703.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司关于2026年中期利润分配预案的公告",
+    "date": "2026-08-25",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497689.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司关于对外担保额度预计的公告",
+    "date": "2026-08-25",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497658.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司第六届董事会第五次会议决议公告",
+    "date": "2026-08-25",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497634.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司2026年半年度报告",
+    "date": "2026-08-25",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497613.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司2025年年度权益分派实施公告",
+    "date": "2026-07-03",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-07-03/1225405168.PDF"
+   },
+   {
+    "title": "江苏恒立液压股份有限公司2025年年度股东会决议公告",
+    "date": "2026-05-23",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-05-23/1225325325.PDF"
+   }
+  ],
+  "count_12m": 57
  },
  "qa": {
-  "items": []
+  "items": [
+   {
+    "question": "当前的股东人数是多少",
+    "answer": null,
+    "ask_date": "2026-12-10",
+    "answer_date": null,
+    "source": "sse_e",
+    "url": "https://sns.sseinfo.com/company.do?uid=1100"
+   },
+   {
+    "question": "請問把带有时间和姓名的股票交易软件持仓截图和身份证一并扫描发送至公司邮箱，可以获知 非定期报告相关时点的股东人数吗？盼你们具体，明确答复。【比如截至到2026年11月20日贵公司的股东人数是多少?",
+    "answer": null,
+    "ask_date": "2026-11-27",
+    "answer_date": null,
+    "source": "sse_e",
+    "url": "https://sns.sseinfo.com/company.do?uid=1100"
+   },
+   {
+    "question": "董秘您好，公司一直重视人才队伍建设，想了解下董事长汪立平、总经理邱永宁的毕业院校情况；另外公司是否有和该高校开展产学研、校企合作的布局？",
+    "answer": null,
+    "ask_date": "2026-11-16",
+    "answer_date": null,
+    "source": "sse_e",
+    "url": "https://sns.sseinfo.com/company.do?uid=1100"
+   }
+  ],
+  "count_12m": null,
+  "url": "https://sns.sseinfo.com/company.do?uid=1100"
  },
  "_meta": {
   "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
   "fetched_at": "2026-12-15T11:31:46+08:00",
   "errors": {}
+ },
+ "_extras": {
+  "announcements": {
+   "fetched_at": "2026-12-16T10:55:09+08:00",
+   "error": null
+  },
+  "qa": {
+   "fetched_at": "2026-12-16T10:55:12+08:00",
+   "error": null
+  }
  }
 }

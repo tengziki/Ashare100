@@ -1,23 +1,23 @@
 {
  "code": "002916.SZ",
  "name": "深南电路",
- "exited_on": "2026-11-23",
- "exited_vs": "2026-11-20 收盘",
- "last_rank": 99,
- "now_rank": 98,
- "now_total_mv": 140511000000.0,
+ "exited_on": "2026-12-16",
+ "exited_vs": "2026-12-15 收盘",
+ "last_rank": 97,
+ "now_rank": 104,
+ "now_total_mv": 144945000000.0,
  "profile_status": "verified_snapshot",
  "market": {
-  "price": 210.0,
-  "change_pct": -0.59,
-  "amount": 4174080000.0,
-  "turnover_rate": 2.96,
-  "pe_ttm": 28.16,
-  "pb": 7.14,
-  "total_mv": 143038000000.0,
-  "float_mv": 139616000000.0,
-  "quote_at": "20261120161445",
-  "as_of_date": "2026-11-20"
+  "price": 221.27,
+  "change_pct": -0.68,
+  "amount": 2548930000.0,
+  "turnover_rate": 1.75,
+  "pe_ttm": 29.67,
+  "pb": 7.52,
+  "total_mv": 150715000000.0,
+  "float_mv": 147109000000.0,
+  "quote_at": "20261215151030",
+  "as_of_date": "2026-12-15"
  },
  "profile": {
   "identity": {
@@ -615,5 +615,5 @@
    "count_12m": null
   }
  },
- "now_at": "2026-11-26"
+ "now_at": "2026-12-16"
 }

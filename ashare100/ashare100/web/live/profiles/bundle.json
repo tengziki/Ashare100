@@ -1,10 +1,10 @@
 {
  "meta": {
-  "snapshot": "snapshots/20261215T071107Z.json",
-  "generated_at": "2026-12-15T15:11:07+08:00",
+  "snapshot": "snapshots/20261216T025512Z.json",
+  "generated_at": "2026-12-16T10:56:18+08:00",
   "baseline": "data.js",
   "verified_changed": 8,
-  "auto": 0,
+  "auto": 1,
   "missing": []
  },
  "profiles": {
@@ -1026,455 +1026,6 @@
     }
    }
   },
-  "601336.SH": {
-   "status": "verified_snapshot",
-   "profile": {
-    "identity": {
-     "code": "601336",
-     "exchange": "SH",
-     "board": "主板",
-     "name_full": "新华人寿保险股份有限公司",
-     "name_abbr": "新华保险",
-     "aliases": [],
-     "name_en": "New China Life Insurance Company Ltd.",
-     "former_names": [],
-     "industry_sw1": "非银金融",
-     "industry_sw2": "保险Ⅱ",
-     "list_date": "2011-12-16",
-     "province": "北京",
-     "city": null,
-     "website": "www.newchinalife.com",
-     "chairman": "杨玉成",
-     "employees": 27007,
-     "business_summary": "1996 年成立、总部位于北京的全国性大型寿险公司，2011 年 A+H 股同步上市，提供覆盖全生命周期的人身保险与财富规划产品，并布局养老与健康产业。",
-     "profile": "新华人寿保险股份有限公司(以下简称“新华保险”或“公司”)成立于1996年9月,总部位于北京市,是一家全国性的大型寿险企业。公司锚定“中国一流的以保险业务为核心的金融服务集团”发展愿景,为客户提供覆盖全生命周期的风险保障和财富规划的产品及服务,着力推动养老产业、健康产业发展,助力寿险主业发展。2011年,新华保险在上交所和联交所同步上市。新华保险坚定不移走内涵式、高质量发展道路,深入践行“以客户为中心”的经营管理理念,持续推进各领域专业化、市场化、体系化改革转型,紧抓行业新机遇新变化,与时俱进树立大保险观,围绕客户全生命周期需求打造多层次产品体系,构建涵盖医康养等十大领域的服务生态,打造一流的投资管理能力,全面提升公司核心竞争力,推动公司实现高质量、高水平和高能级发展。",
-     "st_status": null,
-     "audit_opinion": null,
-     "found_date": "1996-09-28"
-    },
-    "financials": {
-     "unit": "CNY",
-     "annual": [
-      {
-       "fiscal_year": 2021,
-       "report_date": "2021-12-31",
-       "revenue": 222380000000.0,
-       "revenue_yoy": 7.67,
-       "net_profit": 14947000000.0,
-       "net_profit_yoy": 4.57,
-       "net_profit_deducted": 14877000000.0,
-       "gross_margin": null,
-       "net_margin": 6.72,
-       "eps": 4.79,
-       "bvps": 34.77,
-       "roe": 14.22,
-       "roa": 1.4,
-       "debt_ratio": 90.38,
-       "total_liab": 1019207000000.0,
-       "total_assets": 1127690860810,
-       "ocf_to_np": null
-      },
-      {
-       "fiscal_year": 2022,
-       "report_date": "2022-12-31",
-       "revenue": 108048000000.0,
-       "revenue_yoy": -51.41,
-       "net_profit": 21500000000.0,
-       "net_profit_yoy": 43.84,
-       "net_profit_deducted": 9803000000.0,
-       "gross_margin": null,
-       "net_margin": 19.9,
-       "eps": 6.89,
-       "bvps": 32.98,
-       "roe": 9.29,
-       "roa": 1.84,
-       "debt_ratio": 91.93,
-       "total_liab": 1116940000000.0,
-       "total_assets": 1214989666050,
-       "ocf_to_np": null
-      },
-      {
-       "fiscal_year": 2023,
-       "report_date": "2023-12-31",
-       "revenue": 71547000000.0,
-       "revenue_yoy": -33.78,
-       "net_profit": 8712000000.0,
-       "net_profit_yoy": -59.48,
-       "net_profit_deducted": 8746000000.0,
-       "gross_margin": null,
-       "net_margin": 12.18,
-       "eps": 2.79,
-       "bvps": 33.68,
-       "roe": 7.94,
-       "roa": 0.67,
-       "debt_ratio": 92.51,
-       "total_liab": 1298165000000.0,
-       "total_assets": 1403269916766,
-       "ocf_to_np": null
-      },
-      {
-       "fiscal_year": 2024,
-       "report_date": "2024-12-31",
-       "revenue": 132555000000.0,
-       "revenue_yoy": 85.27,
-       "net_profit": 26229000000.0,
-       "net_profit_yoy": 201.07,
-       "net_profit_deducted": 26301000000.0,
-       "gross_margin": null,
-       "net_margin": 19.79,
-       "eps": 8.41,
-       "bvps": 30.85,
-       "roe": 25.88,
-       "roa": 1.69,
-       "debt_ratio": 94.31,
-       "total_liab": 1596028000000.0,
-       "total_assets": 1692321068816,
-       "ocf_to_np": null
-      },
-      {
-       "fiscal_year": 2025,
-       "report_date": "2025-12-31",
-       "revenue": 157745000000.0,
-       "revenue_yoy": 19.0,
-       "net_profit": 36284000000.0,
-       "net_profit_yoy": 38.34,
-       "net_profit_deducted": 33973000000.0,
-       "gross_margin": null,
-       "net_margin": 23.0,
-       "eps": 11.63,
-       "bvps": 35.75,
-       "roe": 34.69,
-       "roa": 2.02,
-       "debt_ratio": 94.13,
-       "total_liab": 1787906000000.0,
-       "total_assets": 1899400828641,
-       "ocf_to_np": null
-      }
-     ],
-     "latest": {
-      "report_period": "2026-06-30",
-      "report_type": "2026年中报",
-      "revenue": 83258000000.0,
-      "revenue_yoy": 18.87,
-      "net_profit": 22793000000.0,
-      "net_profit_yoy": 54.02,
-      "net_profit_deducted": 22829000000.0,
-      "gross_margin": null,
-      "net_margin": 27.38,
-      "eps": 7.31,
-      "roe": 18.87,
-      "debt_ratio": 93.69
-     },
-     "derived": {
-      "revenue_cagr_3y": 13.44,
-      "net_profit_cagr_3y": 19.06,
-      "receivables_to_revenue": null,
-      "goodwill_to_equity": null
-     }
-    },
-    "shareholders": {
-     "controller": null,
-     "controlling_shareholder": null,
-     "controlling_ratio": null,
-     "top10": [
-      {
-       "rank": 1,
-       "name": "中央汇金投资有限责任公司",
-       "hold_num": 977530534.0,
-       "hold_ratio": 31.34,
-       "hold_num_change": null
-      },
-      {
-       "rank": 2,
-       "name": "HKSCC Nominees Limited(香港中央结算(代理人)有限公司)",
-       "hold_num": 972913461.0,
-       "hold_ratio": 31.19,
-       "hold_num_change": 44100.0
-      },
-      {
-       "rank": 3,
-       "name": "中国宝武钢铁集团有限公司",
-       "hold_num": 377162581.0,
-       "hold_ratio": 12.09,
-       "hold_num_change": null
-      },
-      {
-       "rank": 4,
-       "name": "华宝投资有限公司",
-       "hold_num": 60503300.0,
-       "hold_ratio": 1.94,
-       "hold_num_change": null
-      },
-      {
-       "rank": 5,
-       "name": "香港中央结算有限公司",
-       "hold_num": 34106205.0,
-       "hold_ratio": 1.09,
-       "hold_num_change": 3005845.0
-      },
-      {
-       "rank": 6,
-       "name": "中央汇金资产管理有限责任公司",
-       "hold_num": 28249200.0,
-       "hold_ratio": 0.91,
-       "hold_num_change": null
-      },
-      {
-       "rank": 7,
-       "name": "嘉实基金-农业银行-嘉实中证金融资产管理计划",
-       "hold_num": 27986639.0,
-       "hold_ratio": 0.9,
-       "hold_num_change": -18991775.0
-      },
-      {
-       "rank": 8,
-       "name": "工银瑞信基金-农业银行-工银瑞信中证金融资产管理计划",
-       "hold_num": 19211037.0,
-       "hold_ratio": 0.62,
-       "hold_num_change": -24825464.0
-      },
-      {
-       "rank": 9,
-       "name": "全国社保基金一一四组合",
-       "hold_num": 13397496.0,
-       "hold_ratio": 0.43,
-       "hold_num_change": 3397496.0
-      },
-      {
-       "rank": 10,
-       "name": "邹刚",
-       "hold_num": 7500072.0,
-       "hold_ratio": 0.24,
-       "hold_num_change": null
-      }
-     ],
-     "top10_date": "2026-06-30",
-     "holder_num": 105540.0,
-     "holder_num_change_pct": 22.06,
-     "holder_num_date": "2026-06-30",
-     "inst_hold_ratio": null,
-     "northbound_ratio": 1.09,
-     "executives": [
-      {
-       "name": "杨玉成",
-       "title": "董事长",
-       "pay": null
-      },
-      {
-       "name": "龚兴峰",
-       "title": "总经理",
-       "pay": null
-      },
-      {
-       "name": "刘智勇",
-       "title": "董事会秘书",
-       "pay": null
-      }
-     ],
-     "pledge_ratio_total": null,
-     "unlock_12m": []
-    },
-    "dividends": {
-     "annual": [
-      {
-       "fiscal_year": 2021,
-       "dps_pretax": 1.44,
-       "total_amount": 4492147104.0,
-       "payout_ratio": 30.05,
-       "dividend_yield": null,
-       "ex_date": "2022-08-10"
-      },
-      {
-       "fiscal_year": 2022,
-       "dps_pretax": 1.08,
-       "total_amount": 3369110328.0,
-       "payout_ratio": 15.67,
-       "dividend_yield": null,
-       "ex_date": "2023-08-10"
-      },
-      {
-       "fiscal_year": 2023,
-       "dps_pretax": 0.85,
-       "total_amount": 2651614610.0,
-       "payout_ratio": 30.44,
-       "dividend_yield": null,
-       "ex_date": "2024-08-09"
-      },
-      {
-       "fiscal_year": 2024,
-       "dps_pretax": 2.53,
-       "total_amount": 7892452898.0,
-       "payout_ratio": 30.09,
-       "dividend_yield": null,
-       "ex_date": "2025-08-08"
-      },
-      {
-       "fiscal_year": 2025,
-       "dps_pretax": 2.73,
-       "total_amount": 8516362218.0,
-       "payout_ratio": 23.47,
-       "dividend_yield": null,
-       "ex_date": "2026-08-07"
-      }
-     ],
-     "consecutive_years": 5,
-     "cum_dividend_5y": 26921687158.0,
-     "cum_netprofit_5y": 107672000000.0,
-     "payout_5y": 25.0,
-     "buyback_3y": null
-    },
-    "peers": {
-     "peer_codes": [],
-     "segments": []
-    },
-    "announcements": {
-     "items": [
-      {
-       "title": "新华保险关于召开2026年第三季度业绩说明会的公告",
-       "date": "2026-10-23",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617277.PDF"
-      },
-      {
-       "title": "新华保险：2026年第一次临时股东会的法律意见书",
-       "date": "2026-10-23",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617276.PDF"
-      },
-      {
-       "title": "新华保险2026年第一次临时股东会决议公告",
-       "date": "2026-10-23",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617269.PDF"
-      },
-      {
-       "title": "新华保险H股公告",
-       "date": "2026-10-21",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225611887.PDF"
-      },
-      {
-       "title": "新华保险H股公告",
-       "date": "2026-10-17",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225609322.PDF"
-      },
-      {
-       "title": "新华保险关于董事任职资格获核准的公告",
-       "date": "2026-10-17",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225608055.PDF"
-      },
-      {
-       "title": "新华保险第九届董事会第十三次会议决议公告",
-       "date": "2026-10-10",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-10/1225598615.PDF"
-      },
-      {
-       "title": "新华保险H股公告",
-       "date": "2026-10-01",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-01/1225589969.PDF"
-      },
-      {
-       "title": "新华保险2026年第一次临时股东会会议材料",
-       "date": "2026-09-29",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225584659.PDF"
-      },
-      {
-       "title": "新华保险关于召开2026年第一次临时股东会的通知",
-       "date": "2026-09-29",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225584109.PDF"
-      },
-      {
-       "title": "新华保险第九届董事会第十二次会议决议公告",
-       "date": "2026-09-19",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-19/1225571751.PDF"
-      },
-      {
-       "title": "新华保险H股公告",
-       "date": "2026-09-05",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-05/1225549968.PDF"
-      },
-      {
-       "title": "新华保险H股公告",
-       "date": "2026-09-03",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-03/1225543605.PDF"
-      },
-      {
-       "title": "新华保险关于独立董事任职资格获核准的公告",
-       "date": "2026-08-29",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524777.PDF"
-      },
-      {
-       "title": "新华保险2026年半年度报告摘要",
-       "date": "2026-08-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225511838.PDF"
-      },
-      {
-       "title": "新华保险2026年度中期利润分配方案公告",
-       "date": "2026-08-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225511747.PDF"
-      },
-      {
-       "title": "新华保险第九届董事会第十一次会议决议公告",
-       "date": "2026-08-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225511740.PDF"
-      },
-      {
-       "title": "新华保险2026年半年度报告",
-       "date": "2026-08-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225511713.PDF"
-      },
-      {
-       "title": "新华保险关于召开2026年中期业绩发布会的公告",
-       "date": "2026-08-19",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-19/1225479091.PDF"
-      },
-      {
-       "title": "新华保险H股公告",
-       "date": "2026-08-15",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225473924.PDF"
-      }
-     ],
-     "count_12m": 93
-    },
-    "qa": {
-     "items": [],
-     "count_12m": null
-    },
-    "_extras": {
-     "announcements": {
-      "fetched_at": "2026-10-27T17:29:30+08:00",
-      "error": null
-     },
-     "qa": {
-      "fetched_at": "2026-10-27T17:30:01+08:00",
-      "error": null
-     }
-    },
-    "review": {
-     "reviewer": "Claude（代 tengziki 复核）",
-     "note": "对照巨潮 2025 年报摘要与 2026 半年报摘要：营收、归母净利、加权 ROE、EPS、每股净资产、总资产、2025 财年每股派息（中期 0.67+末期 2.06 元）、股东户数、前十大股东持股一致；机构持股留空；申万二级按东财三级分类映射（与已核实同行一致）；business_summary 依公司概况改写",
-     "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
-     "fetched_at": "2026-10-27T16:17:51+08:00",
-     "reviewed_at": "2026-10-27T17:36:08+08:00"
-    }
-   }
-  },
   "601009.SH": {
    "status": "verified_snapshot",
    "profile": {
@@ -1978,6 +1529,455 @@
      "sources": [
       "https://static.cninfo.com.cn/finalpage/2026-04-23/1225157431.PDF"
      ]
+    }
+   }
+  },
+  "601336.SH": {
+   "status": "verified_snapshot",
+   "profile": {
+    "identity": {
+     "code": "601336",
+     "exchange": "SH",
+     "board": "主板",
+     "name_full": "新华人寿保险股份有限公司",
+     "name_abbr": "新华保险",
+     "aliases": [],
+     "name_en": "New China Life Insurance Company Ltd.",
+     "former_names": [],
+     "industry_sw1": "非银金融",
+     "industry_sw2": "保险Ⅱ",
+     "list_date": "2011-12-16",
+     "province": "北京",
+     "city": null,
+     "website": "www.newchinalife.com",
+     "chairman": "杨玉成",
+     "employees": 27007,
+     "business_summary": "1996 年成立、总部位于北京的全国性大型寿险公司，2011 年 A+H 股同步上市，提供覆盖全生命周期的人身保险与财富规划产品，并布局养老与健康产业。",
+     "profile": "新华人寿保险股份有限公司(以下简称“新华保险”或“公司”)成立于1996年9月,总部位于北京市,是一家全国性的大型寿险企业。公司锚定“中国一流的以保险业务为核心的金融服务集团”发展愿景,为客户提供覆盖全生命周期的风险保障和财富规划的产品及服务,着力推动养老产业、健康产业发展,助力寿险主业发展。2011年,新华保险在上交所和联交所同步上市。新华保险坚定不移走内涵式、高质量发展道路,深入践行“以客户为中心”的经营管理理念,持续推进各领域专业化、市场化、体系化改革转型,紧抓行业新机遇新变化,与时俱进树立大保险观,围绕客户全生命周期需求打造多层次产品体系,构建涵盖医康养等十大领域的服务生态,打造一流的投资管理能力,全面提升公司核心竞争力,推动公司实现高质量、高水平和高能级发展。",
+     "st_status": null,
+     "audit_opinion": null,
+     "found_date": "1996-09-28"
+    },
+    "financials": {
+     "unit": "CNY",
+     "annual": [
+      {
+       "fiscal_year": 2021,
+       "report_date": "2021-12-31",
+       "revenue": 222380000000.0,
+       "revenue_yoy": 7.67,
+       "net_profit": 14947000000.0,
+       "net_profit_yoy": 4.57,
+       "net_profit_deducted": 14877000000.0,
+       "gross_margin": null,
+       "net_margin": 6.72,
+       "eps": 4.79,
+       "bvps": 34.77,
+       "roe": 14.22,
+       "roa": 1.4,
+       "debt_ratio": 90.38,
+       "total_liab": 1019207000000.0,
+       "total_assets": 1127690860810,
+       "ocf_to_np": null
+      },
+      {
+       "fiscal_year": 2022,
+       "report_date": "2022-12-31",
+       "revenue": 108048000000.0,
+       "revenue_yoy": -51.41,
+       "net_profit": 21500000000.0,
+       "net_profit_yoy": 43.84,
+       "net_profit_deducted": 9803000000.0,
+       "gross_margin": null,
+       "net_margin": 19.9,
+       "eps": 6.89,
+       "bvps": 32.98,
+       "roe": 9.29,
+       "roa": 1.84,
+       "debt_ratio": 91.93,
+       "total_liab": 1116940000000.0,
+       "total_assets": 1214989666050,
+       "ocf_to_np": null
+      },
+      {
+       "fiscal_year": 2023,
+       "report_date": "2023-12-31",
+       "revenue": 71547000000.0,
+       "revenue_yoy": -33.78,
+       "net_profit": 8712000000.0,
+       "net_profit_yoy": -59.48,
+       "net_profit_deducted": 8746000000.0,
+       "gross_margin": null,
+       "net_margin": 12.18,
+       "eps": 2.79,
+       "bvps": 33.68,
+       "roe": 7.94,
+       "roa": 0.67,
+       "debt_ratio": 92.51,
+       "total_liab": 1298165000000.0,
+       "total_assets": 1403269916766,
+       "ocf_to_np": null
+      },
+      {
+       "fiscal_year": 2024,
+       "report_date": "2024-12-31",
+       "revenue": 132555000000.0,
+       "revenue_yoy": 85.27,
+       "net_profit": 26229000000.0,
+       "net_profit_yoy": 201.07,
+       "net_profit_deducted": 26301000000.0,
+       "gross_margin": null,
+       "net_margin": 19.79,
+       "eps": 8.41,
+       "bvps": 30.85,
+       "roe": 25.88,
+       "roa": 1.69,
+       "debt_ratio": 94.31,
+       "total_liab": 1596028000000.0,
+       "total_assets": 1692321068816,
+       "ocf_to_np": null
+      },
+      {
+       "fiscal_year": 2025,
+       "report_date": "2025-12-31",
+       "revenue": 157745000000.0,
+       "revenue_yoy": 19.0,
+       "net_profit": 36284000000.0,
+       "net_profit_yoy": 38.34,
+       "net_profit_deducted": 33973000000.0,
+       "gross_margin": null,
+       "net_margin": 23.0,
+       "eps": 11.63,
+       "bvps": 35.75,
+       "roe": 34.69,
+       "roa": 2.02,
+       "debt_ratio": 94.13,
+       "total_liab": 1787906000000.0,
+       "total_assets": 1899400828641,
+       "ocf_to_np": null
+      }
+     ],
+     "latest": {
+      "report_period": "2026-06-30",
+      "report_type": "2026年中报",
+      "revenue": 83258000000.0,
+      "revenue_yoy": 18.87,
+      "net_profit": 22793000000.0,
+      "net_profit_yoy": 54.02,
+      "net_profit_deducted": 22829000000.0,
+      "gross_margin": null,
+      "net_margin": 27.38,
+      "eps": 7.31,
+      "roe": 18.87,
+      "debt_ratio": 93.69
+     },
+     "derived": {
+      "revenue_cagr_3y": 13.44,
+      "net_profit_cagr_3y": 19.06,
+      "receivables_to_revenue": null,
+      "goodwill_to_equity": null
+     }
+    },
+    "shareholders": {
+     "controller": null,
+     "controlling_shareholder": null,
+     "controlling_ratio": null,
+     "top10": [
+      {
+       "rank": 1,
+       "name": "中央汇金投资有限责任公司",
+       "hold_num": 977530534.0,
+       "hold_ratio": 31.34,
+       "hold_num_change": null
+      },
+      {
+       "rank": 2,
+       "name": "HKSCC Nominees Limited(香港中央结算(代理人)有限公司)",
+       "hold_num": 972913461.0,
+       "hold_ratio": 31.19,
+       "hold_num_change": 44100.0
+      },
+      {
+       "rank": 3,
+       "name": "中国宝武钢铁集团有限公司",
+       "hold_num": 377162581.0,
+       "hold_ratio": 12.09,
+       "hold_num_change": null
+      },
+      {
+       "rank": 4,
+       "name": "华宝投资有限公司",
+       "hold_num": 60503300.0,
+       "hold_ratio": 1.94,
+       "hold_num_change": null
+      },
+      {
+       "rank": 5,
+       "name": "香港中央结算有限公司",
+       "hold_num": 34106205.0,
+       "hold_ratio": 1.09,
+       "hold_num_change": 3005845.0
+      },
+      {
+       "rank": 6,
+       "name": "中央汇金资产管理有限责任公司",
+       "hold_num": 28249200.0,
+       "hold_ratio": 0.91,
+       "hold_num_change": null
+      },
+      {
+       "rank": 7,
+       "name": "嘉实基金-农业银行-嘉实中证金融资产管理计划",
+       "hold_num": 27986639.0,
+       "hold_ratio": 0.9,
+       "hold_num_change": -18991775.0
+      },
+      {
+       "rank": 8,
+       "name": "工银瑞信基金-农业银行-工银瑞信中证金融资产管理计划",
+       "hold_num": 19211037.0,
+       "hold_ratio": 0.62,
+       "hold_num_change": -24825464.0
+      },
+      {
+       "rank": 9,
+       "name": "全国社保基金一一四组合",
+       "hold_num": 13397496.0,
+       "hold_ratio": 0.43,
+       "hold_num_change": 3397496.0
+      },
+      {
+       "rank": 10,
+       "name": "邹刚",
+       "hold_num": 7500072.0,
+       "hold_ratio": 0.24,
+       "hold_num_change": null
+      }
+     ],
+     "top10_date": "2026-06-30",
+     "holder_num": 105540.0,
+     "holder_num_change_pct": 22.06,
+     "holder_num_date": "2026-06-30",
+     "inst_hold_ratio": null,
+     "northbound_ratio": 1.09,
+     "executives": [
+      {
+       "name": "杨玉成",
+       "title": "董事长",
+       "pay": null
+      },
+      {
+       "name": "龚兴峰",
+       "title": "总经理",
+       "pay": null
+      },
+      {
+       "name": "刘智勇",
+       "title": "董事会秘书",
+       "pay": null
+      }
+     ],
+     "pledge_ratio_total": null,
+     "unlock_12m": []
+    },
+    "dividends": {
+     "annual": [
+      {
+       "fiscal_year": 2021,
+       "dps_pretax": 1.44,
+       "total_amount": 4492147104.0,
+       "payout_ratio": 30.05,
+       "dividend_yield": null,
+       "ex_date": "2022-08-10"
+      },
+      {
+       "fiscal_year": 2022,
+       "dps_pretax": 1.08,
+       "total_amount": 3369110328.0,
+       "payout_ratio": 15.67,
+       "dividend_yield": null,
+       "ex_date": "2023-08-10"
+      },
+      {
+       "fiscal_year": 2023,
+       "dps_pretax": 0.85,
+       "total_amount": 2651614610.0,
+       "payout_ratio": 30.44,
+       "dividend_yield": null,
+       "ex_date": "2024-08-09"
+      },
+      {
+       "fiscal_year": 2024,
+       "dps_pretax": 2.53,
+       "total_amount": 7892452898.0,
+       "payout_ratio": 30.09,
+       "dividend_yield": null,
+       "ex_date": "2025-08-08"
+      },
+      {
+       "fiscal_year": 2025,
+       "dps_pretax": 2.73,
+       "total_amount": 8516362218.0,
+       "payout_ratio": 23.47,
+       "dividend_yield": null,
+       "ex_date": "2026-08-07"
+      }
+     ],
+     "consecutive_years": 5,
+     "cum_dividend_5y": 26921687158.0,
+     "cum_netprofit_5y": 107672000000.0,
+     "payout_5y": 25.0,
+     "buyback_3y": null
+    },
+    "peers": {
+     "peer_codes": [],
+     "segments": []
+    },
+    "announcements": {
+     "items": [
+      {
+       "title": "新华保险关于召开2026年第三季度业绩说明会的公告",
+       "date": "2026-10-23",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617277.PDF"
+      },
+      {
+       "title": "新华保险：2026年第一次临时股东会的法律意见书",
+       "date": "2026-10-23",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617276.PDF"
+      },
+      {
+       "title": "新华保险2026年第一次临时股东会决议公告",
+       "date": "2026-10-23",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617269.PDF"
+      },
+      {
+       "title": "新华保险H股公告",
+       "date": "2026-10-21",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-21/1225611887.PDF"
+      },
+      {
+       "title": "新华保险H股公告",
+       "date": "2026-10-17",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225609322.PDF"
+      },
+      {
+       "title": "新华保险关于董事任职资格获核准的公告",
+       "date": "2026-10-17",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-17/1225608055.PDF"
+      },
+      {
+       "title": "新华保险第九届董事会第十三次会议决议公告",
+       "date": "2026-10-10",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-10/1225598615.PDF"
+      },
+      {
+       "title": "新华保险H股公告",
+       "date": "2026-10-01",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-01/1225589969.PDF"
+      },
+      {
+       "title": "新华保险2026年第一次临时股东会会议材料",
+       "date": "2026-09-29",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225584659.PDF"
+      },
+      {
+       "title": "新华保险关于召开2026年第一次临时股东会的通知",
+       "date": "2026-09-29",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-29/1225584109.PDF"
+      },
+      {
+       "title": "新华保险第九届董事会第十二次会议决议公告",
+       "date": "2026-09-19",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-19/1225571751.PDF"
+      },
+      {
+       "title": "新华保险H股公告",
+       "date": "2026-09-05",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-05/1225549968.PDF"
+      },
+      {
+       "title": "新华保险H股公告",
+       "date": "2026-09-03",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-03/1225543605.PDF"
+      },
+      {
+       "title": "新华保险关于独立董事任职资格获核准的公告",
+       "date": "2026-08-29",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225524777.PDF"
+      },
+      {
+       "title": "新华保险2026年半年度报告摘要",
+       "date": "2026-08-27",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225511838.PDF"
+      },
+      {
+       "title": "新华保险2026年度中期利润分配方案公告",
+       "date": "2026-08-27",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225511747.PDF"
+      },
+      {
+       "title": "新华保险第九届董事会第十一次会议决议公告",
+       "date": "2026-08-27",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225511740.PDF"
+      },
+      {
+       "title": "新华保险2026年半年度报告",
+       "date": "2026-08-27",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-27/1225511713.PDF"
+      },
+      {
+       "title": "新华保险关于召开2026年中期业绩发布会的公告",
+       "date": "2026-08-19",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-19/1225479091.PDF"
+      },
+      {
+       "title": "新华保险H股公告",
+       "date": "2026-08-15",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-15/1225473924.PDF"
+      }
+     ],
+     "count_12m": 93
+    },
+    "qa": {
+     "items": [],
+     "count_12m": null
+    },
+    "_extras": {
+     "announcements": {
+      "fetched_at": "2026-10-27T17:29:30+08:00",
+      "error": null
+     },
+     "qa": {
+      "fetched_at": "2026-10-27T17:30:01+08:00",
+      "error": null
+     }
+    },
+    "review": {
+     "reviewer": "Claude（代 tengziki 复核）",
+     "note": "对照巨潮 2025 年报摘要与 2026 半年报摘要：营收、归母净利、加权 ROE、EPS、每股净资产、总资产、2025 财年每股派息（中期 0.67+末期 2.06 元）、股东户数、前十大股东持股一致；机构持股留空；申万二级按东财三级分类映射（与已核实同行一致）；business_summary 依公司概况改写",
+     "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
+     "fetched_at": "2026-10-27T16:17:51+08:00",
+     "reviewed_at": "2026-10-27T17:36:08+08:00"
     }
    }
   },
@@ -2958,6 +2958,544 @@
      },
      "qa": {
       "fetched_at": "2026-10-27T17:23:25+08:00",
+      "error": null
+     }
+    }
+   }
+  },
+  "601100.SH": {
+   "status": "auto_profile",
+   "profile": {
+    "identity": {
+     "code": "601100",
+     "exchange": "SH",
+     "board": "主板",
+     "name_full": "江苏恒立液压股份有限公司",
+     "name_abbr": "恒立液压",
+     "aliases": [],
+     "name_en": "Jiangsu Hengli Hydraulic CO.,Ltd.",
+     "former_names": [
+      "恒立油缸"
+     ],
+     "industry_sw1": "机械设备",
+     "industry_sw2": "工程机械",
+     "list_date": "2011-10-28",
+     "found_date": "2005-06-02",
+     "province": "江苏",
+     "city": null,
+     "website": "www.henglihydraulic.com",
+     "chairman": "汪立平",
+     "employees": 8403,
+     "business_summary": "从事高压油缸、液压件、液压系统、高压柱塞泵及马达、高压液压阀、特种设备制造、精密…",
+     "profile": "江苏恒立液压股份有限公司是上交所上市公司(股票代码601100),总部位于中国常州,恒立液压经过30多年的专注与创新,从液压油缸制造发展成为集液压元件、精密铸件、液压系统等产业于一体的大型综合性企业。在中国、德国、美国、日本、墨西哥分别建有7个液压研发中心与12个生产制造基地。技术水平和生产规模已跻身于世界液压领域前列,为全球2000多家客户提供服务,主要市场涵盖30多个国家和地区,产品遍及工程机械、农业机械、工业工程、海洋工程、能源科技、隧道工程等众多行业。恒立将不断提升核心竞争优势,通过技术创新重塑中国制造。并健全、完善全球化供应链体系和销售服务体系,致力于为客户提供高效的液压技术解决方案和产品,为社会的可持续发展、绿色城市的建设和建设美好的未来做出更多贡献。",
+     "st_status": null,
+     "audit_opinion": null
+    },
+    "financials": {
+     "unit": "CNY",
+     "annual": [
+      {
+       "fiscal_year": 2021,
+       "report_date": "2021-12-31",
+       "revenue": 9309218099.0,
+       "revenue_yoy": 18.51,
+       "net_profit": 2693599998.0,
+       "net_profit_yoy": 19.51,
+       "net_profit_deducted": 2557500490.0,
+       "gross_margin": 44.01,
+       "net_margin": 28.99,
+       "eps": 2.06,
+       "bvps": 7.04,
+       "roe": 32.83,
+       "roa": 23.52,
+       "debt_ratio": 25.08,
+       "total_liab": 3092775476.0,
+       "total_assets": 12331640654,
+       "ocf_to_np": null,
+       "ocf": 2795650375.6
+      },
+      {
+       "fiscal_year": 2022,
+       "report_date": "2022-12-31",
+       "revenue": 8196713892.0,
+       "revenue_yoy": -11.95,
+       "net_profit": 2342722203.0,
+       "net_profit_yoy": -13.03,
+       "net_profit_deducted": 2230790815.0,
+       "gross_margin": 40.55,
+       "net_margin": 28.66,
+       "eps": 1.79,
+       "bvps": 9.42,
+       "roe": 22.6,
+       "roa": 16.46,
+       "debt_ratio": 21.75,
+       "total_liab": 3523139977.0,
+       "total_assets": 16198344722,
+       "ocf_to_np": null,
+       "ocf": 2063626782.41
+      },
+      {
+       "fiscal_year": 2023,
+       "report_date": "2023-12-31",
+       "revenue": 8984640413.0,
+       "revenue_yoy": 9.61,
+       "net_profit": 2498729074.0,
+       "net_profit_yoy": 6.66,
+       "net_profit_deducted": 2446533498.0,
+       "gross_margin": 41.74,
+       "net_margin": 27.87,
+       "eps": 1.86,
+       "bvps": 10.73,
+       "roe": 18.69,
+       "roa": 14.69,
+       "debt_ratio": 19.29,
+       "total_liab": 3452554861.0,
+       "total_assets": 17898158948,
+       "ocf_to_np": null,
+       "ocf": 2677147056.36
+      },
+      {
+       "fiscal_year": 2024,
+       "report_date": "2024-12-31",
+       "revenue": 9389689160.0,
+       "revenue_yoy": 4.51,
+       "net_profit": 2508706743.0,
+       "net_profit_yoy": 0.4,
+       "net_profit_deducted": 2284927896.0,
+       "gross_margin": 42.83,
+       "net_margin": 26.76,
+       "eps": 1.87,
+       "bvps": 11.76,
+       "roe": 16.81,
+       "roa": 13.39,
+       "debt_ratio": 19.4,
+       "total_liab": 3810271531.0,
+       "total_assets": 19640574902,
+       "ocf_to_np": null,
+       "ocf": 2478974863.3
+      },
+      {
+       "fiscal_year": 2025,
+       "report_date": "2025-12-31",
+       "revenue": 10941028859.0,
+       "revenue_yoy": 16.52,
+       "net_profit": 2734121067.0,
+       "net_profit_yoy": 8.99,
+       "net_profit_deducted": 2495371027.0,
+       "gross_margin": 41.58,
+       "net_margin": 25.04,
+       "eps": 2.04,
+       "bvps": 12.89,
+       "roe": 16.63,
+       "roa": 13.26,
+       "debt_ratio": 19.99,
+       "total_liab": 4332970537.0,
+       "total_assets": 21675690530,
+       "ocf_to_np": null,
+       "ocf": 1810946160.52
+      }
+     ],
+     "latest": {
+      "report_period": "2026-09-30",
+      "report_type": "2026年三季报",
+      "revenue": 10232639504.0,
+      "revenue_yoy": 31.36,
+      "net_profit": 2153630442.0,
+      "net_profit_yoy": 3.2,
+      "net_profit_deducted": 2154835285.0,
+      "gross_margin": 39.58,
+      "net_margin": 21.08,
+      "eps": 1.61,
+      "roe": 12.08,
+      "debt_ratio": 24.97,
+      "ocf": 1937944359.04
+     },
+     "derived": {
+      "revenue_cagr_3y": 10.1,
+      "net_profit_cagr_3y": 5.28,
+      "receivables_to_revenue": null,
+      "goodwill_to_equity": null
+     }
+    },
+    "shareholders": {
+     "controller": "汪立平,汪奇,钱佩新",
+     "controlling_shareholder": null,
+     "controlling_ratio": null,
+     "top10": [
+      {
+       "rank": 1,
+       "name": "江苏恒立控股集团有限公司",
+       "hold_num": 495474869.0,
+       "hold_ratio": 36.95,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 2,
+       "name": "申诺科技(香港)有限公司",
+       "hold_num": 189095744.0,
+       "hold_ratio": 14.1,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 3,
+       "name": "香港中央结算有限公司",
+       "hold_num": 179629022.0,
+       "hold_ratio": 13.4,
+       "hold_num_change": 7616502.0
+      },
+      {
+       "rank": 4,
+       "name": "宁波恒屹投资有限公司",
+       "hold_num": 178186340.0,
+       "hold_ratio": 13.29,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 5,
+       "name": "阿布达比投资局-自有资金",
+       "hold_num": 16207103.0,
+       "hold_ratio": 1.21,
+       "hold_num_change": 5969009.0
+      },
+      {
+       "rank": 6,
+       "name": "兴业银行股份有限公司-华夏中证机器人交易型开放式指数证券投资基金",
+       "hold_num": 9619515.0,
+       "hold_ratio": 0.72,
+       "hold_num_change": 1648902.0
+      },
+      {
+       "rank": 7,
+       "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+       "hold_num": 4597168.0,
+       "hold_ratio": 0.34,
+       "hold_num_change": -23681.0
+      },
+      {
+       "rank": 8,
+       "name": "GICPRIVATE LIMITED",
+       "hold_num": 3588564.0,
+       "hold_ratio": 0.27,
+       "hold_num_change": -2168049.0
+      },
+      {
+       "rank": 9,
+       "name": "全国社保基金六零二组合",
+       "hold_num": 3557467.0,
+       "hold_ratio": 0.27,
+       "hold_num_change": -2023102.0
+      },
+      {
+       "rank": 10,
+       "name": "国泰海通证券股份有限公司-天弘中证机器人交易型开放式指数证券投资基金",
+       "hold_num": 3341356.0,
+       "hold_ratio": 0.25,
+       "hold_num_change": null
+      }
+     ],
+     "top10_date": "2026-09-30",
+     "holder_num": 32710.0,
+     "holder_num_change_pct": -5.66,
+     "holder_num_date": "2026-09-30",
+     "inst_hold_ratio": null,
+     "northbound_ratio": 13.4,
+     "executives": [
+      {
+       "name": "汪立平",
+       "title": "董事长",
+       "pay": null
+      },
+      {
+       "name": "邱永宁",
+       "title": "总经理",
+       "pay": null
+      },
+      {
+       "name": "张小芳",
+       "title": "董事会秘书",
+       "pay": null
+      }
+     ],
+     "pledge_ratio_total": null,
+     "unlock_12m": []
+    },
+    "dividends": {
+     "annual": [
+      {
+       "fiscal_year": 2021,
+       "dps_pretax": 0.73,
+       "total_amount": 952912800.0,
+       "payout_ratio": 35.38,
+       "dividend_yield": null,
+       "ex_date": "2022-06-09"
+      },
+      {
+       "fiscal_year": 2022,
+       "dps_pretax": 0.62,
+       "total_amount": 831309015.04,
+       "payout_ratio": 35.48,
+       "dividend_yield": null,
+       "ex_date": "2023-06-20"
+      },
+      {
+       "fiscal_year": 2023,
+       "dps_pretax": 0.7,
+       "total_amount": 938574694.4,
+       "payout_ratio": 37.56,
+       "dividend_yield": null,
+       "ex_date": "2024-06-28"
+      },
+      {
+       "fiscal_year": 2024,
+       "dps_pretax": 0.7,
+       "total_amount": 938574694.4,
+       "payout_ratio": 37.41,
+       "dividend_yield": null,
+       "ex_date": "2025-06-27"
+      },
+      {
+       "fiscal_year": 2025,
+       "dps_pretax": 0.86,
+       "total_amount": 1153106053.12,
+       "payout_ratio": 42.17,
+       "dividend_yield": null,
+       "ex_date": "2026-07-10"
+      }
+     ],
+     "consecutive_years": 6,
+     "cum_dividend_5y": 4814477256.96,
+     "cum_netprofit_5y": 12777879085.0,
+     "payout_5y": 37.68,
+     "buyback_3y": null
+    },
+    "peers": {
+     "peer_codes": [],
+     "segments": [
+      {
+       "name": "液压油缸",
+       "revenue": 5254207454.25,
+       "ratio": 48.02,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "液压泵阀及马达",
+       "revenue": 4325501731.11,
+       "ratio": 39.53,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "配件及铸件",
+       "revenue": 891317581.62,
+       "ratio": 8.15,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "液压系统",
+       "revenue": 385439097.97,
+       "ratio": 3.52,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "其他(补充)",
+       "revenue": 84562994.03,
+       "ratio": 0.77,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "国内销售",
+       "revenue": 8750191650.15,
+       "ratio": 79.98,
+       "type": "region",
+       "period": "2025年报"
+      },
+      {
+       "name": "国外销售",
+       "revenue": 2106274214.8,
+       "ratio": 19.25,
+       "type": "region",
+       "period": "2025年报"
+      },
+      {
+       "name": "其他(补充)",
+       "revenue": 84562994.03,
+       "ratio": 0.77,
+       "type": "region",
+       "period": "2025年报"
+      }
+     ]
+    },
+    "announcements": {
+     "items": [
+      {
+       "title": "江苏恒立液压股份有限公司关于2027年度日常关联交易预计的公告",
+       "date": "2026-11-07",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661048.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司关于召开2026年第三季度业绩说明会的公告",
+       "date": "2026-11-07",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661039.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司第六届董事会第七次会议决议公告",
+       "date": "2026-11-07",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661011.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司关于吸收合并全资子公司的公告",
+       "date": "2026-11-07",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225660977.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司第六届董事会第六次会议决议公告",
+       "date": "2026-10-27",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626065.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司2026年第三季度报告",
+       "date": "2026-10-27",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626053.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司未来三年（2027-2029）融资计划",
+       "date": "2026-10-27",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626038.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司关于控股股东部分股权质押的公告",
+       "date": "2026-10-23",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615554.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司2026年半年度权益分派实施公告",
+       "date": "2026-10-09",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225596547.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司关于召开2026年半年度业绩说明会的公告",
+       "date": "2026-08-25",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499629.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司关于增加2026年度日常关联交易预计额度的公告",
+       "date": "2026-08-25",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497765.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司关于使用部分闲置自有资金投资低风险理财产品的公告",
+       "date": "2026-08-25",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497763.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司关于2026年半年度募集资金存放与使用情况的专项报告",
+       "date": "2026-08-25",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497733.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司2026年半年度报告摘要",
+       "date": "2026-08-25",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497703.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司关于2026年中期利润分配预案的公告",
+       "date": "2026-08-25",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497689.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司关于对外担保额度预计的公告",
+       "date": "2026-08-25",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497658.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司第六届董事会第五次会议决议公告",
+       "date": "2026-08-25",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497634.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司2026年半年度报告",
+       "date": "2026-08-25",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497613.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司2025年年度权益分派实施公告",
+       "date": "2026-07-03",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-07-03/1225405168.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司2025年年度股东会决议公告",
+       "date": "2026-05-23",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-05-23/1225325325.PDF"
+      }
+     ],
+     "count_12m": 57
+    },
+    "qa": {
+     "items": [
+      {
+       "question": "当前的股东人数是多少",
+       "answer": null,
+       "ask_date": "2026-12-10",
+       "answer_date": null,
+       "source": "sse_e",
+       "url": "https://sns.sseinfo.com/company.do?uid=1100"
+      },
+      {
+       "question": "請問把带有时间和姓名的股票交易软件持仓截图和身份证一并扫描发送至公司邮箱，可以获知 非定期报告相关时点的股东人数吗？盼你们具体，明确答复。【比如截至到2026年11月20日贵公司的股东人数是多少?",
+       "answer": null,
+       "ask_date": "2026-11-27",
+       "answer_date": null,
+       "source": "sse_e",
+       "url": "https://sns.sseinfo.com/company.do?uid=1100"
+      },
+      {
+       "question": "董秘您好，公司一直重视人才队伍建设，想了解下董事长汪立平、总经理邱永宁的毕业院校情况；另外公司是否有和该高校开展产学研、校企合作的布局？",
+       "answer": null,
+       "ask_date": "2026-11-16",
+       "answer_date": null,
+       "source": "sse_e",
+       "url": "https://sns.sseinfo.com/company.do?uid=1100"
+      }
+     ],
+     "count_12m": null,
+     "url": "https://sns.sseinfo.com/company.do?uid=1100"
+    },
+    "_meta": {
+     "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
+     "fetched_at": "2026-12-15T11:31:46+08:00",
+     "errors": {}
+    },
+    "_extras": {
+     "announcements": {
+      "fetched_at": "2026-12-16T10:55:09+08:00",
+      "error": null
+     },
+     "qa": {
+      "fetched_at": "2026-12-16T10:55:12+08:00",
       "error": null
      }
     }
