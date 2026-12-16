@@ -1240,5 +1240,13 @@
     "exited": [
       "000776.SZ"
     ]
+  },
+  {
+    "snapshot": "snapshots/20261216T144807Z.json",
+    "quote_date": "2026-12-16",
+    "slot": "close",
+    "base_label": "2026-12-16 收盘",
+    "entered": [],
+    "exited": []
   }
 ]
