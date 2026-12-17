@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T15:11:51+08:00",
+  "generated_at": "2026-12-17T18:28:40+08:00",
   "member_count": 100,
   "announcements_fresh": 100,
   "problems": 75,
   "qa_unsupported": 0,
-  "snapshot": "snapshots/20261217T071108Z.json"
+  "snapshot": "snapshots/20261217T102747Z.json"
  },
  "companies": {
   "601398.SH": {
@@ -134,7 +134,7 @@
     ],
     "count_12m": 141
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -334,7 +334,7 @@
     ],
     "count_12m": 87
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -510,7 +510,7 @@
     ],
     "count_12m": 75
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -710,7 +710,7 @@
     ],
     "count_12m": 113
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -870,7 +870,7 @@
     ],
     "count_12m": 68
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -1054,7 +1054,7 @@
     ],
     "count_12m": 86
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -1238,7 +1238,7 @@
     ],
     "count_12m": 113
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -1414,7 +1414,7 @@
     ],
     "count_12m": 74
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -1614,7 +1614,7 @@
     ],
     "count_12m": 66
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -1814,7 +1814,7 @@
     ],
     "count_12m": 240
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -2014,7 +2014,7 @@
     ],
     "count_12m": 97
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -2214,7 +2214,7 @@
     ],
     "count_12m": 176
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -2414,7 +2414,7 @@
     ],
     "count_12m": 92
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -2606,7 +2606,7 @@
     ],
     "count_12m": 102
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -2806,7 +2806,7 @@
     ],
     "count_12m": 215
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -2877,7 +2877,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300750&orgId=GD165627"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "601138.SH": {
    "announcements": {
@@ -3005,7 +3005,7 @@
     ],
     "count_12m": 101
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -3205,7 +3205,7 @@
     ],
     "count_12m": 102
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -3365,7 +3365,7 @@
     ],
     "count_12m": 92
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -3565,7 +3565,7 @@
     ],
     "count_12m": 142
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -3636,7 +3636,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000333&orgId=9900005965"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "002594.SZ": {
    "announcements": {
@@ -3764,7 +3764,7 @@
     ],
     "count_12m": 109
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -3835,7 +3835,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002594&orgId=gshk0001211"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "600028.SH": {
    "announcements": {
@@ -3963,7 +3963,7 @@
     ],
     "count_12m": 193
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -4147,7 +4147,7 @@
     ],
     "count_12m": 152
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -4347,7 +4347,7 @@
     ],
     "count_12m": 96
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [],
     "count_12m": null,
@@ -4482,7 +4482,7 @@
     ],
     "count_12m": 83
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -4634,7 +4634,7 @@
     ],
     "count_12m": 93
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -4834,7 +4834,7 @@
     ],
     "count_12m": 233
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -4905,7 +4905,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300308&orgId=9900022016"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "601998.SH": {
    "announcements": {
@@ -5033,7 +5033,7 @@
     ],
     "count_12m": 126
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -5193,7 +5193,7 @@
     ],
     "count_12m": 143
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -5393,7 +5393,7 @@
     ],
     "count_12m": 115
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -5593,7 +5593,7 @@
     ],
     "count_12m": 112
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -5745,7 +5745,7 @@
     ],
     "count_12m": 80
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -5945,7 +5945,7 @@
     ],
     "count_12m": 127
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -6016,7 +6016,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002371&orgId=9900006137"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "600030.SH": {
    "announcements": {
@@ -6144,7 +6144,7 @@
     ],
     "count_12m": 171
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -6344,7 +6344,7 @@
     ],
     "count_12m": 205
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -6415,7 +6415,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002475&orgId=9900014448"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "688347.SH": {
    "announcements": {
@@ -6543,7 +6543,7 @@
     ],
     "count_12m": 230
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -6743,7 +6743,7 @@
     ],
     "count_12m": 87
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -6911,7 +6911,7 @@
     ],
     "count_12m": 86
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -6982,7 +6982,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002415&orgId=9900012688"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "601319.SH": {
    "announcements": {
@@ -7110,7 +7110,7 @@
     ],
     "count_12m": 122
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -7310,7 +7310,7 @@
     ],
     "count_12m": 105
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -7510,7 +7510,7 @@
     ],
     "count_12m": 47
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -7710,7 +7710,7 @@
     ],
     "count_12m": 315
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -7910,7 +7910,7 @@
     ],
     "count_12m": 93
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -7981,7 +7981,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000858&orgId=gssz0000858"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "601225.SH": {
    "announcements": {
@@ -8109,7 +8109,7 @@
     ],
     "count_12m": 65
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -8293,7 +8293,7 @@
     ],
     "count_12m": 97
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -8364,7 +8364,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300059&orgId=9900010488"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "300502.SZ": {
    "announcements": {
@@ -8492,7 +8492,7 @@
     ],
     "count_12m": 145
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -8563,7 +8563,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300502&orgId=9900026455"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "600150.SH": {
    "announcements": {
@@ -8691,7 +8691,7 @@
     ],
     "count_12m": 89
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -8891,7 +8891,7 @@
     ],
     "count_12m": 113
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -9091,7 +9091,7 @@
     ],
     "count_12m": 71
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -9259,7 +9259,7 @@
     ],
     "count_12m": 184
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -9435,7 +9435,7 @@
     ],
     "count_12m": 121
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -9635,7 +9635,7 @@
     ],
     "count_12m": 222
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -9811,7 +9811,7 @@
     ],
     "count_12m": 88
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -10011,7 +10011,7 @@
     ],
     "count_12m": 196
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -10082,7 +10082,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002714&orgId=9900022995"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "600919.SH": {
    "announcements": {
@@ -10210,7 +10210,7 @@
     ],
     "count_12m": 67
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -10410,7 +10410,7 @@
     ],
     "count_12m": 180
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -10481,7 +10481,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=003816&orgId=9900027002"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "000001.SZ": {
    "announcements": {
@@ -10609,7 +10609,7 @@
     ],
     "count_12m": 73
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -10680,7 +10680,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000001&orgId=gssz0000001"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "002142.SZ": {
    "announcements": {
@@ -10808,7 +10808,7 @@
     ],
     "count_12m": 91
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -10879,7 +10879,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002142&orgId=9900003281"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "300760.SZ": {
    "announcements": {
@@ -11007,7 +11007,7 @@
     ],
     "count_12m": 84
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -11078,7 +11078,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300760&orgId=9900035304"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "000651.SZ": {
    "announcements": {
@@ -11206,7 +11206,7 @@
     ],
     "count_12m": 91
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -11277,7 +11277,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000651&orgId=gssz0000651"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "600690.SH": {
    "announcements": {
@@ -11405,7 +11405,7 @@
     ],
     "count_12m": 119
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -11605,7 +11605,7 @@
     ],
     "count_12m": 105
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -11765,7 +11765,7 @@
     ],
     "count_12m": 99
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -11949,7 +11949,7 @@
     ],
     "count_12m": 110
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -12149,7 +12149,7 @@
     ],
     "count_12m": 133
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -12349,7 +12349,7 @@
     ],
     "count_12m": 146
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -12549,7 +12549,7 @@
     ],
     "count_12m": 210
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -12749,7 +12749,7 @@
     ],
     "count_12m": 124
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -12949,7 +12949,7 @@
     ],
     "count_12m": 123
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -13149,7 +13149,7 @@
     ],
     "count_12m": 113
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -13349,7 +13349,7 @@
     ],
     "count_12m": 101
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -13525,7 +13525,7 @@
     ],
     "count_12m": 101
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -13677,7 +13677,7 @@
     ],
     "count_12m": 80
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -13877,7 +13877,7 @@
     ],
     "count_12m": 212
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -14077,7 +14077,7 @@
     ],
     "count_12m": 151
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -14277,7 +14277,7 @@
     ],
     "count_12m": 194
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -14477,7 +14477,7 @@
     ],
     "count_12m": 60
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -14629,7 +14629,7 @@
     ],
     "count_12m": 30
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -14829,7 +14829,7 @@
     ],
     "count_12m": 271
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -14973,7 +14973,7 @@
     ],
     "count_12m": 118
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -15173,7 +15173,7 @@
     ],
     "count_12m": 209
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -15244,7 +15244,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002352&orgId=9900010448"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "300394.SZ": {
    "announcements": {
@@ -15372,7 +15372,7 @@
     ],
     "count_12m": 166
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -15443,7 +15443,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300394&orgId=9900023911"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "000338.SZ": {
    "announcements": {
@@ -15571,7 +15571,7 @@
     ],
     "count_12m": 120
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -15642,7 +15642,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000338&orgId=9900002961"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "688802.SH": {
    "announcements": {
@@ -15770,7 +15770,7 @@
     ],
     "count_12m": 122
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -15970,7 +15970,7 @@
     ],
     "count_12m": 110
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -16138,7 +16138,7 @@
     ],
     "count_12m": 91
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -16338,7 +16338,7 @@
     ],
     "count_12m": 166
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -16409,7 +16409,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002379&orgId=9900011448"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "600183.SH": {
    "announcements": {
@@ -16537,7 +16537,7 @@
     ],
     "count_12m": 119
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -16737,7 +16737,7 @@
     ],
     "count_12m": 126
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -16937,7 +16937,7 @@
     ],
     "count_12m": 87
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -17081,9 +17081,25 @@
     ],
     "count_12m": 125
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
+     {
+      "question": "董秘您好：公司前三季度业绩创新高，请问四季度相较前几季是否有明显大幅增长预期，是否会披露业绩预告？在AI服务器、高速交换机等高端PCB市场，224Gbps、1.6T产品推进情况如何？高阶板订单占比和毛利率后续还有提升空间吗？未来整体发展展望如何？",
+      "answer": "您好，公司整体产能持续保持高位运行，订单需求充沛，营收与盈利已连续多个季度创下历史新高，公司基本面持续向好，各项业务稳步推进，发展动能持续积蓄。在算力产品领域，公司围绕各类超节点架构，统筹推进计算、交换、互连方向核心技术攻关及产品落地，适配224Gbps传输速率的核心产品已实现小批量供货，并启动支持448Gbps传输速率的产品预研；在高速网络交换机方面，应用于1.6T交换机的产品已实现批量出货，并推进3.2T交换机配套的产品预研，谢谢！",
+      "ask_date": "2026-11-30",
+      "answer_date": "2026-12-17",
+      "source": "irm",
+      "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002463&orgId=9900013929"
+     },
+     {
+      "question": "你好，请问近期预计什么时候公布分红方案呀",
+      "answer": "您好，2026年10月15日收到公司控股股东关于实施未来三年分红的提议，建议公司在符合利润分配条件、未发生超出既定计划的重大投资或重大现金支出需求，且不影响公司持续经营和长期发展的前提下，针对2026会计年度实施的现金分红总额不低于人民币22亿元。如果公司2027及2028会计年度经营业绩持续增长，建议公司考虑以2026年度现金分红总额为基础，结合实际经营情况逐年适当提高2027及2028会计年度的年度现金分红总额，以与股东共享公司发展成果。详见公司于2026年10月16日发布的《公司关于控股股东提议未来三年分红相关事项的提示性公告》（公告编号：2026-074），具体的年度分红方案，请关注公司后续相关公告。",
+      "ask_date": "2026-11-30",
+      "answer_date": "2026-12-17",
+      "source": "irm",
+      "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002463&orgId=9900013929"
+     },
      {
       "question": "请问前三季度经营活动现金流与净利润之比约0.48，较往年下降，主要原因是应收账款增加，还是为客户战略备货？另外，半年报存货中产成品约31亿元，同比约翻倍，其中存放在客户仓库或寄售（VMI）的比例大约是多少？谢谢！",
       "answer": null,
@@ -17093,39 +17109,23 @@
       "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002463&orgId=9900013929"
      },
      {
-      "question": "董秘您好：公司前三季度业绩创新高，请问四季度相较前几季是否有明显大幅增长预期，是否会披露业绩预告？在AI服务器、高速交换机等高端PCB市场，224Gbps、1.6T产品推进情况如何？高阶板订单占比和毛利率后续还有提升空间吗？未来整体发展展望如何？",
-      "answer": null,
-      "ask_date": "2026-11-30",
-      "answer_date": null,
-      "source": "irm",
-      "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002463&orgId=9900013929"
-     },
-     {
-      "question": "你好，请问近期预计什么时候公布分红方案呀",
-      "answer": null,
-      "ask_date": "2026-11-30",
-      "answer_date": null,
-      "source": "irm",
-      "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002463&orgId=9900013929"
-     },
-     {
-      "question": "请问前三季度，交换机及配套路由、AI服务器和HPC、通用服务器三类产品分别约占营业收入多少？32层及以上产品约占PCB收入多少？给区间即可，谢谢！",
-      "answer": null,
-      "ask_date": "2026-11-29",
-      "answer_date": null,
-      "source": "irm",
-      "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002463&orgId=9900013929"
-     },
-     {
       "question": "招股书显示，32层及以上产品的单价2023年到2026年一季度从约4.7万元/平方米升到约6.6万元/平方米。请问这主要来自同类产品的价格调整，还是该层数档内更复杂产品的占比提高？谢谢！",
-      "answer": null,
+      "answer": "您好，价格上行主要与产品层数、所用材料等级、设计复杂度、制造工艺复杂度以及客户可靠性要求等相关。",
       "ask_date": "2026-11-29",
-      "answer_date": null,
+      "answer_date": "2026-12-17",
       "source": "irm",
       "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002463&orgId=9900013929"
      },
      {
       "question": "请问43亿元高端PCB项目目前是否已经试产？第一阶段预计何时达到设计产能？泰国基地的800G相关产品目前处在客户认证阶段还是批量供货阶段？谢谢！",
+      "answer": "您好，该项目已进入试产阶段。泰国基地的800G交换机相关产品已启动打样，正根据客户反馈持续有序推进。",
+      "ask_date": "2026-11-29",
+      "answer_date": "2026-12-17",
+      "source": "irm",
+      "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002463&orgId=9900013929"
+     },
+     {
+      "question": "请问前三季度，交换机及配套路由、AI服务器和HPC、通用服务器三类产品分别约占营业收入多少？32层及以上产品约占PCB收入多少？给区间即可，谢谢！",
       "answer": null,
       "ask_date": "2026-11-29",
       "answer_date": null,
@@ -17152,7 +17152,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002463&orgId=9900013929"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "603986.SH": {
    "announcements": {
@@ -17280,7 +17280,7 @@
     ],
     "count_12m": 187
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -17480,7 +17480,7 @@
     ],
     "count_12m": 159
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -17551,7 +17551,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000725&orgId=gssz0000725"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "002384.SZ": {
    "announcements": {
@@ -17679,7 +17679,7 @@
     ],
     "count_12m": 145
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -17750,7 +17750,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002384&orgId=9900011647"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "300124.SZ": {
    "announcements": {
@@ -17878,7 +17878,7 @@
     ],
     "count_12m": 165
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -17949,7 +17949,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300124&orgId=9900012527"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   },
   "600989.SH": {
    "announcements": {
@@ -18077,7 +18077,7 @@
     ],
     "count_12m": 90
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -18277,7 +18277,7 @@
     ],
     "count_12m": 119
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -18477,7 +18477,7 @@
     ],
     "count_12m": 58
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -18637,7 +18637,7 @@
     ],
     "count_12m": 71
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -18797,7 +18797,7 @@
     ],
     "count_12m": 124
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -18997,7 +18997,7 @@
     ],
     "count_12m": 149
    },
-   "announcements_at": "2026-12-17T15:11:51+08:00",
+   "announcements_at": "2026-12-17T18:28:40+08:00",
    "qa": {
     "items": [
      {
@@ -19068,7 +19068,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002050&orgId=gssz0002050"
    },
-   "qa_at": "2026-12-17T15:11:51+08:00"
+   "qa_at": "2026-12-17T18:28:40+08:00"
   }
  }
 }
