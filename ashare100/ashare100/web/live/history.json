@@ -1292,5 +1292,17 @@
     "exited": [
       "002050.SZ"
     ]
+  },
+  {
+    "snapshot": "snapshots/20261218T071143Z.json",
+    "quote_date": "2026-12-18",
+    "slot": "close",
+    "base_label": "2026-12-18 11:35",
+    "entered": [
+      "000776.SZ"
+    ],
+    "exited": [
+      "002916.SZ"
+    ]
   }
 ]
