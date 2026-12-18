@@ -65,12 +65,6 @@
   "last_rank": 100,
   "profile_status": "verified_snapshot"
  },
- "002916.SZ": {
-  "name": "深南电路",
-  "exited_on": "2026-12-16",
-  "last_rank": 97,
-  "profile_status": "verified_snapshot"
- },
  "600660.SH": {
   "name": "福耀玻璃",
   "exited_on": "2026-12-16",
@@ -82,5 +76,11 @@
   "exited_on": "2026-12-16",
   "last_rank": 99,
   "profile_status": "verified_snapshot"
+ },
+ "002050.SZ": {
+  "name": "三花智控",
+  "exited_on": "2026-12-18",
+  "last_rank": 100,
+  "profile_status": "auto_profile"
  }
 }
