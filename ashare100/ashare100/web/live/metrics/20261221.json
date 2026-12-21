@@ -1,7 +1,7 @@
 {
  "meta": {
   "quote_date": "2026-12-21",
-  "generated_at": "2026-12-21T19:11:21+08:00",
+  "generated_at": "2026-12-22T00:53:38+08:00",
   "snapshot_generated_at": "2026-12-21T19:06:49+08:00",
   "sources": {
    "kline": "腾讯前复权日 K",
@@ -489,7 +489,7 @@
    "ytd_return": 41.45,
    "return_1y": 38.19,
    "return_3y": 75.43,
-   "high_52w": 29.64,
+   "high_52w": 30.0,
    "low_52w": 19.673,
    "dividend_yield": 3.29,
    "dps_fiscal_year": 2025,
