@@ -823,5 +823,12 @@
    "official 16px"
   ],
   "website": "www.zte.com.cn"
+ },
+ "601229.SH": {
+  "file": "601229.SH.png",
+  "source": "https://sns.sseinfo.com/resources/images/avatar/company/601229.png",
+  "bytes": 5482,
+  "via": "sse-e-avatar",
+  "px": 78
  }
 }

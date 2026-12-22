@@ -59,22 +59,22 @@
   "last_rank": 96,
   "profile_status": "auto_profile"
  },
- "300033.SZ": {
-  "name": "同花顺",
-  "exited_on": "2026-12-15",
-  "last_rank": 100,
-  "profile_status": "verified_snapshot"
- },
  "002384.SZ": {
   "name": "东山精密",
   "exited_on": "2026-12-22",
   "last_rank": 97,
   "profile_status": "verified_snapshot"
  },
- "000776.SZ": {
-  "name": "广发证券",
+ "600183.SH": {
+  "name": "生益科技",
   "exited_on": "2026-12-22",
-  "last_rank": 100,
+  "last_rank": 91,
+  "profile_status": "verified_snapshot"
+ },
+ "002463.SZ": {
+  "name": "沪电股份",
+  "exited_on": "2026-12-22",
+  "last_rank": 94,
   "profile_status": "verified_snapshot"
  }
 }

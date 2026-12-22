@@ -1,23 +1,23 @@
 {
  "code": "600183.SH",
  "name": "生益科技",
- "exited_on": "2026-11-20",
- "exited_vs": "2026-11-19 收盘",
- "last_rank": 99,
- "now_rank": 95,
- "now_total_mv": 145522000000.0,
+ "exited_on": "2026-12-22",
+ "exited_vs": "2026-12-21 收盘",
+ "last_rank": 91,
+ "now_rank": 101,
+ "now_total_mv": 145497000000.0,
  "profile_status": "verified_snapshot",
  "market": {
-  "price": 60.29,
-  "change_pct": -1.0,
-  "amount": 3741720000.0,
-  "turnover_rate": 2.6,
-  "pe_ttm": 19.22,
-  "pb": 6.09,
-  "total_mv": 146445000000.0,
-  "float_mv": 145404000000.0,
-  "quote_at": "20261119161456",
-  "as_of_date": "2026-11-19"
+  "price": 65.25,
+  "change_pct": -0.28,
+  "amount": 2680890000.0,
+  "turnover_rate": 1.69,
+  "pe_ttm": 20.8,
+  "pb": 6.59,
+  "total_mv": 158492000000.0,
+  "float_mv": 157367000000.0,
+  "quote_at": "20261221161442",
+  "as_of_date": "2026-12-21"
  },
  "profile": {
   "identity": {
@@ -607,5 +607,5 @@
    "count_12m": null
   }
  },
- "now_at": "2026-11-23"
+ "now_at": "2026-12-22"
 }
