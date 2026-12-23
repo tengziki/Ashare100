@@ -5,9 +5,9 @@
    "schedule": "交易日 11:35 / 15:10",
    "warn_hours": 28,
    "stale_hours": 52,
-   "last_success": "2026-12-22T22:57:27+08:00",
-   "data_date": "2026-12-22",
-   "detail": "收盘确认 · 较2026-12-21 收盘新进 3、退出 3",
+   "last_success": "2026-12-23T11:37:30+08:00",
+   "data_date": "2026-12-23",
+   "detail": "盘中暂定 · 较2026-12-22 收盘新进 0、退出 0",
    "problems": []
   },
   "daily_metrics": {
@@ -25,8 +25,8 @@
    "schedule": "随榜单更新",
    "warn_hours": null,
    "stale_hours": null,
-   "last_success": "2026-12-22T22:57:27+08:00",
-   "data_date": "2026-12-22",
+   "last_success": "2026-12-23T11:37:30+08:00",
+   "data_date": "2026-12-23",
    "detail": "待补档 2 家",
    "problems": [
     "000063.SZ logo：无合格图片（google-s2 16px；duckduckgo 16px；official 16px；official 16px），页面用首字图标",
@@ -47,5 +47,5 @@
    ]
   }
  },
- "updated": "2026-12-22T23:55:56+08:00"
+ "updated": "2026-12-23T11:37:30+08:00"
 }
