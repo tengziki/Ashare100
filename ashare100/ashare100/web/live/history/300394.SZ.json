@@ -1,23 +1,23 @@
 {
  "code": "300394.SZ",
  "name": "天孚通信",
- "exited_on": "2026-12-11",
- "exited_vs": "2026-12-10 收盘",
- "last_rank": 100,
- "now_rank": 100,
- "now_total_mv": 146901000000.0,
+ "exited_on": "2026-12-24",
+ "exited_vs": "2026-12-23 收盘",
+ "last_rank": 99,
+ "now_rank": 102,
+ "now_total_mv": 139211000000.0,
  "profile_status": "verified_snapshot",
  "market": {
-  "price": 138.55,
-  "change_pct": 0.99,
-  "amount": 7056890000.0,
-  "turnover_rate": 4.65,
-  "pe_ttm": 57.35,
-  "pb": 22.97,
-  "total_mv": 151134000000.0,
-  "float_mv": 150796000000.0,
-  "quote_at": "20261210151100",
-  "as_of_date": "2026-12-10"
+  "price": 133.52,
+  "change_pct": -2.59,
+  "amount": 6096230000.0,
+  "turnover_rate": 4.14,
+  "pe_ttm": 55.21,
+  "pb": 22.63,
+  "total_mv": 145487000000.0,
+  "float_mv": 145162000000.0,
+  "quote_at": "20261223161451",
+  "as_of_date": "2026-12-23"
  },
  "profile": {
   "identity": {
@@ -628,5 +628,5 @@
    "count_12m": null
   }
  },
- "now_at": "2026-12-11"
+ "now_at": "2026-12-24"
 }

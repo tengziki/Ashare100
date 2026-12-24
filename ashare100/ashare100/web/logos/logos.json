@@ -830,5 +830,12 @@
   "bytes": 5482,
   "via": "sse-e-avatar",
   "px": 78
+ },
+ "600926.SH": {
+  "file": "600926.SH.png",
+  "source": "https://www.google.com/s2/favicons?domain=www.hzbank.com.cn&sz=128",
+  "bytes": 3321,
+  "via": "google-s2",
+  "px": 128
  }
 }

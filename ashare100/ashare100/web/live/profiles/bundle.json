@@ -1,7 +1,7 @@
 {
  "meta": {
-  "snapshot": "snapshots/20261223T145005Z.json",
-  "generated_at": "2026-12-23T22:50:31+08:00",
+  "snapshot": "snapshots/20261224T033606Z.json",
+  "generated_at": "2026-12-24T11:37:47+08:00",
   "baseline": "data.js",
   "verified_changed": 8,
   "auto": 2,
@@ -1026,6 +1026,512 @@
     }
    }
   },
+  "300124.SZ": {
+   "status": "verified_snapshot",
+   "profile": {
+    "identity": {
+     "code": "300124",
+     "exchange": "SZ",
+     "board": "创业板",
+     "name_full": "深圳市汇川技术股份有限公司",
+     "name_abbr": "汇川技术",
+     "aliases": [],
+     "name_en": "Shenzhen Inovance Technology Co., Ltd",
+     "former_names": [],
+     "industry_sw1": "机械设备",
+     "industry_sw2": "自动化设备",
+     "list_date": "2010-09-28",
+     "found_date": "2003-04-10",
+     "province": "广东",
+     "city": null,
+     "website": "www.inovance.com",
+     "chairman": "朱兴明",
+     "employees": 27292,
+     "business_summary": "工业自动控制系统装置制造",
+     "profile": "深圳市汇川技术股份有限公司(股票代码:SZ.300124)(以下简称“汇川技术”)成立于2003年,是一家全球领先、创新驱动的工业科技集团。汇川技术依托在自动化、数字化、智能化领域的深厚技术积淀,构建起工业自动化与数字化、新能源汽车动力系统、智能机器人、数字能源四大技术同源、协同发展的业务生态,致力于为全球客户提供智能、高效、绿色、安全的综合产品和解决方案。公司总部位于深圳,生产基地位于苏州、岳阳、南京、上海、济南、嘉兴、长春、匈牙利等地,并在全球30多个国家和地区设有常驻机构和服务中心。汇川技术聚焦工业领域的自动化、数字化、智能化,在\"数字层、边缘层、控制层、驱动层、执行层、传感层\"形成贯通式布局,持续为工业客户提供\"用得起、用得好、易部署、易升级\"的数自融合解决方案。",
+     "st_status": null,
+     "audit_opinion": "标准无保留意见"
+    },
+    "financials": {
+     "unit": "CNY",
+     "annual": [
+      {
+       "fiscal_year": 2021,
+       "report_date": "2021-12-31",
+       "revenue": 17943256595.0,
+       "revenue_yoy": 55.87,
+       "net_profit": 3573404586.0,
+       "net_profit_yoy": 70.15,
+       "net_profit_deducted": 2918331534.0,
+       "gross_margin": 35.82,
+       "net_margin": 20.51,
+       "eps": 1.37,
+       "bvps": 6.03,
+       "roe": 27.35,
+       "roa": 16.02,
+       "debt_ratio": 40.19,
+       "total_liab": 10973608555.0,
+       "total_assets": 27304325840,
+       "ocf_to_np": null,
+       "ocf": 1766024032.95
+      },
+      {
+       "fiscal_year": 2022,
+       "report_date": "2022-12-31",
+       "revenue": 23008312443.0,
+       "revenue_yoy": 28.23,
+       "net_profit": 4319762362.0,
+       "net_profit_yoy": 20.89,
+       "net_profit_deducted": 3389133196.0,
+       "gross_margin": 35.01,
+       "net_margin": 18.8,
+       "eps": 1.64,
+       "bvps": 7.45,
+       "roe": 24.31,
+       "roa": 13.0,
+       "debt_ratio": 48.71,
+       "total_liab": 19100064464.0,
+       "total_assets": 39211793192,
+       "ocf_to_np": null,
+       "ocf": 3200830470.94
+      },
+      {
+       "fiscal_year": 2023,
+       "report_date": "2023-12-31",
+       "revenue": 30419925398.0,
+       "revenue_yoy": 32.21,
+       "net_profit": 4741863347.0,
+       "net_profit_yoy": 9.77,
+       "net_profit_deducted": 4071177195.0,
+       "gross_margin": 32.34,
+       "net_margin": 15.7,
+       "eps": 1.78,
+       "bvps": 9.15,
+       "roe": 21.66,
+       "roa": 10.83,
+       "debt_ratio": 48.93,
+       "total_liab": 23956572496.0,
+       "total_assets": 48960908432,
+       "ocf_to_np": null,
+       "ocf": 3369915897.12
+      },
+      {
+       "fiscal_year": 2024,
+       "report_date": "2024-12-31",
+       "revenue": 37040952139.0,
+       "revenue_yoy": 21.77,
+       "net_profit": 4285493341.0,
+       "net_profit_yoy": -9.62,
+       "net_profit_deducted": 4035832166.0,
+       "gross_margin": 28.7,
+       "net_margin": 11.73,
+       "eps": 1.6,
+       "bvps": 10.4,
+       "roe": 16.52,
+       "roa": 8.19,
+       "debt_ratio": 50.28,
+       "total_liab": 28749693436.0,
+       "total_assets": 57179183445,
+       "ocf_to_np": null,
+       "ocf": 7200440164.32
+      },
+      {
+       "fiscal_year": 2025,
+       "report_date": "2025-12-31",
+       "revenue": 45104844200.0,
+       "revenue_yoy": 21.77,
+       "net_profit": 5050002090.0,
+       "net_profit_yoy": 17.84,
+       "net_profit_deducted": 4950505397.0,
+       "gross_margin": 28.95,
+       "net_margin": 11.47,
+       "eps": 1.87,
+       "bvps": 13.06,
+       "roe": 16.34,
+       "roa": 8.05,
+       "debt_ratio": 47.93,
+       "total_liab": 34179582787.0,
+       "total_assets": 71311460019,
+       "ocf_to_np": null,
+       "ocf": 6681025417.16
+      }
+     ],
+     "latest": {
+      "report_period": "2026-09-30",
+      "report_type": "2026年三季报",
+      "revenue": 37956228271.0,
+      "revenue_yoy": 19.88,
+      "net_profit": 4398491948.0,
+      "net_profit_yoy": 3.38,
+      "net_profit_deducted": 3907423188.0,
+      "gross_margin": 28.24,
+      "net_margin": 11.59,
+      "eps": 1.63,
+      "roe": 11.89,
+      "debt_ratio": 47.6,
+      "ocf": 895481500.32
+     },
+     "derived": {
+      "revenue_cagr_3y": 25.15,
+      "net_profit_cagr_3y": 5.34,
+      "receivables_to_revenue": null,
+      "goodwill_to_equity": null
+     }
+    },
+    "shareholders": {
+     "controller": "朱兴明",
+     "controlling_shareholder": null,
+     "controlling_ratio": null,
+     "top10": [
+      {
+       "rank": 1,
+       "name": "深圳市汇川投资有限公司",
+       "hold_num": 466043804.0,
+       "hold_ratio": 17.2,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 2,
+       "name": "香港中央结算有限公司",
+       "hold_num": 399873984.0,
+       "hold_ratio": 14.76,
+       "hold_num_change": -130209935.0
+      },
+      {
+       "rank": 3,
+       "name": "刘国伟",
+       "hold_num": 77725170.0,
+       "hold_ratio": 2.87,
+       "hold_num_change": 600.0
+      },
+      {
+       "rank": 4,
+       "name": "李俊田",
+       "hold_num": 75919995.0,
+       "hold_ratio": 2.8,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 5,
+       "name": "赵锦荣",
+       "hold_num": 64864948.0,
+       "hold_ratio": 2.39,
+       "hold_num_change": 5683915.0
+      },
+      {
+       "rank": 6,
+       "name": "唐柱学",
+       "hold_num": 59591990.0,
+       "hold_ratio": 2.2,
+       "hold_num_change": -15000.0
+      },
+      {
+       "rank": 7,
+       "name": "刘迎新",
+       "hold_num": 52627869.0,
+       "hold_ratio": 1.94,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 8,
+       "name": "李芬",
+       "hold_num": 41385074.0,
+       "hold_ratio": 1.53,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 9,
+       "name": "杨春禄",
+       "hold_num": 41322386.0,
+       "hold_ratio": 1.52,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 10,
+       "name": "刘宇川",
+       "hold_num": 38579234.0,
+       "hold_ratio": 1.42,
+       "hold_num_change": 0
+      }
+     ],
+     "top10_date": "2026-09-30",
+     "holder_num": 192018.0,
+     "holder_num_change_pct": 1.12,
+     "holder_num_date": "2026-10-20",
+     "inst_hold_ratio": null,
+     "northbound_ratio": 14.76,
+     "executives": [
+      {
+       "name": "朱兴明",
+       "title": "董事长",
+       "pay": null
+      },
+      {
+       "name": "朱兴明",
+       "title": "总经理",
+       "pay": null
+      },
+      {
+       "name": "宋君恩",
+       "title": "董事会秘书",
+       "pay": null
+      }
+     ],
+     "pledge_ratio_total": null,
+     "unlock_12m": []
+    },
+    "dividends": {
+     "annual": [
+      {
+       "fiscal_year": 2021,
+       "dps_pretax": 0.3,
+       "total_amount": 790886092.8,
+       "payout_ratio": 22.13,
+       "dividend_yield": null,
+       "ex_date": "2022-06-29"
+      },
+      {
+       "fiscal_year": 2022,
+       "dps_pretax": 0.36,
+       "total_amount": 958012803.36,
+       "payout_ratio": 22.18,
+       "dividend_yield": null,
+       "ex_date": "2023-06-12"
+      },
+      {
+       "fiscal_year": 2023,
+       "dps_pretax": 0.45,
+       "total_amount": 1205163936.45,
+       "payout_ratio": 25.42,
+       "dividend_yield": null,
+       "ex_date": "2024-05-30"
+      },
+      {
+       "fiscal_year": 2024,
+       "dps_pretax": 0.41,
+       "total_amount": 1105071754.83,
+       "payout_ratio": 25.79,
+       "dividend_yield": null,
+       "ex_date": "2025-06-06"
+      },
+      {
+       "fiscal_year": 2025,
+       "dps_pretax": 0.5,
+       "total_amount": 1353801972.0,
+       "payout_ratio": 26.81,
+       "dividend_yield": null,
+       "ex_date": "2026-06-04"
+      }
+     ],
+     "consecutive_years": 5,
+     "cum_dividend_5y": 5412936559.44,
+     "cum_netprofit_5y": 21970525726.0,
+     "payout_5y": 24.64,
+     "buyback_3y": null
+    },
+    "peers": {
+     "peer_codes": [],
+     "segments": [
+      {
+       "name": "工业自动化与数字化",
+       "revenue": 22245401986.97,
+       "ratio": 49.32,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "新能源汽车动力系统",
+       "revenue": 20322581832.31,
+       "ratio": 45.06,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "新兴产业",
+       "revenue": 1795019255.76,
+       "ratio": 3.98,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "其他",
+       "revenue": 741841125.09,
+       "ratio": 1.64,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "中国内地",
+       "revenue": 42455952295.1,
+       "ratio": 94.13,
+       "type": "region",
+       "period": "2025年报"
+      },
+      {
+       "name": "境外",
+       "revenue": 2648891905.03,
+       "ratio": 5.87,
+       "type": "region",
+       "period": "2025年报"
+      }
+     ]
+    },
+    "announcements": {
+     "items": [
+      {
+       "title": "第六届董事会第二十次会议决议公告",
+       "date": "2026-10-27",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623211.PDF"
+      },
+      {
+       "title": "2026年三季度报告",
+       "date": "2026-10-27",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623209.PDF"
+      },
+      {
+       "title": "关于2026年中期利润分配方案的公告",
+       "date": "2026-10-27",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623208.PDF"
+      },
+      {
+       "title": "关于2026年前三季度计提资产减值准备的公告",
+       "date": "2026-10-26",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-26/1225627010.PDF"
+      },
+      {
+       "title": "关于召开2026年第三季度业绩说明会的公告",
+       "date": "2026-10-19",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-19/1225610212.PDF"
+      },
+      {
+       "title": "第六届董事会第十九次会议决议公告",
+       "date": "2026-10-14",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225604454.PDF"
+      },
+      {
+       "title": "关于深圳市汇川技术股份有限公司第八期股权激励计划调整及首次授予相关事项的法律意见书",
+       "date": "2026-10-14",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225604457.PDF"
+      },
+      {
+       "title": "第六届董事会薪酬与考核委员会关于第六届董事会第十九次会议相关事项的核查意见",
+       "date": "2026-10-14",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225604456.PDF"
+      },
+      {
+       "title": "关于调整第八期股权激励计划相关事项并向激励对象首次授予第二类限制性股票与股票期权的公告",
+       "date": "2026-10-14",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225604455.PDF"
+      },
+      {
+       "title": "关于第七期股权激励计划首次授予股票期权第二个行权期采用自主行权模式开始行权的提示性公告",
+       "date": "2026-10-14",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603353.PDF"
+      },
+      {
+       "title": "关于注销部分回购股份减少注册资本暨通知债权人的公告",
+       "date": "2026-10-13",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225603811.PDF"
+      },
+      {
+       "title": "公司章程（2026年10月）",
+       "date": "2026-10-13",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225603810.PDF"
+      },
+      {
+       "title": "关于第八期股权激励计划内幕信息知情人及激励对象买卖公司股票的自查报告",
+       "date": "2026-10-13",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225603807.PDF"
+      },
+      {
+       "title": "上海锦天城（广州）律师事务所关于深圳市汇川技术股份有限公司2026年第二次临时股东会之法律意见书",
+       "date": "2026-10-13",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225603809.PDF"
+      },
+      {
+       "title": "2026年第二次临时股东会决议公告",
+       "date": "2026-10-13",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225603808.PDF"
+      },
+      {
+       "title": "关于为全资子公司提供担保的进展公告",
+       "date": "2026-10-12",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-12/1225600860.PDF"
+      },
+      {
+       "title": "第六届董事会薪酬与考核委员会关于第八期股权激励计划首次授予激励对象名单的审核及公示情况说明",
+       "date": "2026-10-08",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-08/1225596796.PDF"
+      },
+      {
+       "title": "关于回购公司股份的进展公告",
+       "date": "2026-10-08",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-08/1225596797.PDF"
+      },
+      {
+       "title": "关于第七期股权激励计划首次授予部分股票期权注销完成的公告",
+       "date": "2026-09-30",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225589728.PDF"
+      },
+      {
+       "title": "关于公司第一大股东增持公司股份计划的公告",
+       "date": "2026-09-24",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225581105.PDF"
+      }
+     ],
+     "count_12m": 155
+    },
+    "qa": {
+     "items": []
+    },
+    "_extras": {
+     "announcements": {
+      "fetched_at": "2026-10-29T11:36:03+08:00",
+      "error": null
+     },
+     "qa": {
+      "fetched_at": null,
+      "error": "Unsupported 互动易需要巨潮 orgId"
+     }
+    },
+    "review": {
+     "reviewer": "自动复核（scripts/auto_review.py）",
+     "note": "与巨潮年报摘要交叉核对营收、归母净利润与审计意见",
+     "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
+     "fetched_at": "2026-10-30T00:27:05+08:00",
+     "reviewed_at": "2026-10-30T00:31:12+08:00",
+     "method": "auto",
+     "checks": {
+      "revenue": "2025 年营业收入与《2025年年度报告摘要》一致（差 0.00%）",
+      "net_profit": "2025 年归母净利润与《2025年年度报告摘要》一致（差 0.00%）",
+      "audit_opinion": "2025 年报审计意见：标准无保留意见"
+     },
+     "sources": [
+      "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208487.PDF"
+     ]
+    }
+   }
+  },
   "601336.SH": {
    "status": "verified_snapshot",
    "profile": {
@@ -1981,31 +2487,33 @@
     }
    }
   },
-  "300124.SZ": {
-   "status": "verified_snapshot",
+  "601100.SH": {
+   "status": "auto_profile",
    "profile": {
     "identity": {
-     "code": "300124",
-     "exchange": "SZ",
-     "board": "创业板",
-     "name_full": "深圳市汇川技术股份有限公司",
-     "name_abbr": "汇川技术",
+     "code": "601100",
+     "exchange": "SH",
+     "board": "主板",
+     "name_full": "江苏恒立液压股份有限公司",
+     "name_abbr": "恒立液压",
      "aliases": [],
-     "name_en": "Shenzhen Inovance Technology Co., Ltd",
-     "former_names": [],
+     "name_en": "Jiangsu Hengli Hydraulic CO.,Ltd.",
+     "former_names": [
+      "恒立油缸"
+     ],
      "industry_sw1": "机械设备",
-     "industry_sw2": "自动化设备",
-     "list_date": "2010-09-28",
-     "found_date": "2003-04-10",
-     "province": "广东",
+     "industry_sw2": "工程机械",
+     "list_date": "2011-10-28",
+     "found_date": "2005-06-02",
+     "province": "江苏",
      "city": null,
-     "website": "www.inovance.com",
-     "chairman": "朱兴明",
-     "employees": 27292,
-     "business_summary": "工业自动控制系统装置制造",
-     "profile": "深圳市汇川技术股份有限公司(股票代码:SZ.300124)(以下简称“汇川技术”)成立于2003年,是一家全球领先、创新驱动的工业科技集团。汇川技术依托在自动化、数字化、智能化领域的深厚技术积淀,构建起工业自动化与数字化、新能源汽车动力系统、智能机器人、数字能源四大技术同源、协同发展的业务生态,致力于为全球客户提供智能、高效、绿色、安全的综合产品和解决方案。公司总部位于深圳,生产基地位于苏州、岳阳、南京、上海、济南、嘉兴、长春、匈牙利等地,并在全球30多个国家和地区设有常驻机构和服务中心。汇川技术聚焦工业领域的自动化、数字化、智能化,在\"数字层、边缘层、控制层、驱动层、执行层、传感层\"形成贯通式布局,持续为工业客户提供\"用得起、用得好、易部署、易升级\"的数自融合解决方案。",
+     "website": "www.henglihydraulic.com",
+     "chairman": "汪立平",
+     "employees": 8403,
+     "business_summary": "从事高压油缸、液压件、液压系统、高压柱塞泵及马达、高压液压阀、特种设备制造、精密…",
+     "profile": "江苏恒立液压股份有限公司是上交所上市公司(股票代码601100),总部位于中国常州,恒立液压经过30多年的专注与创新,从液压油缸制造发展成为集液压元件、精密铸件、液压系统等产业于一体的大型综合性企业。在中国、德国、美国、日本、墨西哥分别建有7个液压研发中心与12个生产制造基地。技术水平和生产规模已跻身于世界液压领域前列,为全球2000多家客户提供服务,主要市场涵盖30多个国家和地区,产品遍及工程机械、农业机械、工业工程、海洋工程、能源科技、隧道工程等众多行业。恒立将不断提升核心竞争优势,通过技术创新重塑中国制造。并健全、完善全球化供应链体系和销售服务体系,致力于为客户提供高效的液压技术解决方案和产品,为社会的可持续发展、绿色城市的建设和建设美好的未来做出更多贡献。",
      "st_status": null,
-     "audit_opinion": "标准无保留意见"
+     "audit_opinion": null
     },
     "financials": {
      "unit": "CNY",
@@ -2013,221 +2521,221 @@
       {
        "fiscal_year": 2021,
        "report_date": "2021-12-31",
-       "revenue": 17943256595.0,
-       "revenue_yoy": 55.87,
-       "net_profit": 3573404586.0,
-       "net_profit_yoy": 70.15,
-       "net_profit_deducted": 2918331534.0,
-       "gross_margin": 35.82,
-       "net_margin": 20.51,
-       "eps": 1.37,
-       "bvps": 6.03,
-       "roe": 27.35,
-       "roa": 16.02,
-       "debt_ratio": 40.19,
-       "total_liab": 10973608555.0,
-       "total_assets": 27304325840,
+       "revenue": 9309218099.0,
+       "revenue_yoy": 18.51,
+       "net_profit": 2693599998.0,
+       "net_profit_yoy": 19.51,
+       "net_profit_deducted": 2557500490.0,
+       "gross_margin": 44.01,
+       "net_margin": 28.99,
+       "eps": 2.06,
+       "bvps": 7.04,
+       "roe": 32.83,
+       "roa": 23.52,
+       "debt_ratio": 25.08,
+       "total_liab": 3092775476.0,
+       "total_assets": 12331640654,
        "ocf_to_np": null,
-       "ocf": 1766024032.95
+       "ocf": 2795650375.6
       },
       {
        "fiscal_year": 2022,
        "report_date": "2022-12-31",
-       "revenue": 23008312443.0,
-       "revenue_yoy": 28.23,
-       "net_profit": 4319762362.0,
-       "net_profit_yoy": 20.89,
-       "net_profit_deducted": 3389133196.0,
-       "gross_margin": 35.01,
-       "net_margin": 18.8,
-       "eps": 1.64,
-       "bvps": 7.45,
-       "roe": 24.31,
-       "roa": 13.0,
-       "debt_ratio": 48.71,
-       "total_liab": 19100064464.0,
-       "total_assets": 39211793192,
+       "revenue": 8196713892.0,
+       "revenue_yoy": -11.95,
+       "net_profit": 2342722203.0,
+       "net_profit_yoy": -13.03,
+       "net_profit_deducted": 2230790815.0,
+       "gross_margin": 40.55,
+       "net_margin": 28.66,
+       "eps": 1.79,
+       "bvps": 9.42,
+       "roe": 22.6,
+       "roa": 16.46,
+       "debt_ratio": 21.75,
+       "total_liab": 3523139977.0,
+       "total_assets": 16198344722,
        "ocf_to_np": null,
-       "ocf": 3200830470.94
+       "ocf": 2063626782.41
       },
       {
        "fiscal_year": 2023,
        "report_date": "2023-12-31",
-       "revenue": 30419925398.0,
-       "revenue_yoy": 32.21,
-       "net_profit": 4741863347.0,
-       "net_profit_yoy": 9.77,
-       "net_profit_deducted": 4071177195.0,
-       "gross_margin": 32.34,
-       "net_margin": 15.7,
-       "eps": 1.78,
-       "bvps": 9.15,
-       "roe": 21.66,
-       "roa": 10.83,
-       "debt_ratio": 48.93,
-       "total_liab": 23956572496.0,
-       "total_assets": 48960908432,
+       "revenue": 8984640413.0,
+       "revenue_yoy": 9.61,
+       "net_profit": 2498729074.0,
+       "net_profit_yoy": 6.66,
+       "net_profit_deducted": 2446533498.0,
+       "gross_margin": 41.74,
+       "net_margin": 27.87,
+       "eps": 1.86,
+       "bvps": 10.73,
+       "roe": 18.69,
+       "roa": 14.69,
+       "debt_ratio": 19.29,
+       "total_liab": 3452554861.0,
+       "total_assets": 17898158948,
        "ocf_to_np": null,
-       "ocf": 3369915897.12
+       "ocf": 2677147056.36
       },
       {
        "fiscal_year": 2024,
        "report_date": "2024-12-31",
-       "revenue": 37040952139.0,
-       "revenue_yoy": 21.77,
-       "net_profit": 4285493341.0,
-       "net_profit_yoy": -9.62,
-       "net_profit_deducted": 4035832166.0,
-       "gross_margin": 28.7,
-       "net_margin": 11.73,
-       "eps": 1.6,
-       "bvps": 10.4,
-       "roe": 16.52,
-       "roa": 8.19,
-       "debt_ratio": 50.28,
-       "total_liab": 28749693436.0,
-       "total_assets": 57179183445,
+       "revenue": 9389689160.0,
+       "revenue_yoy": 4.51,
+       "net_profit": 2508706743.0,
+       "net_profit_yoy": 0.4,
+       "net_profit_deducted": 2284927896.0,
+       "gross_margin": 42.83,
+       "net_margin": 26.76,
+       "eps": 1.87,
+       "bvps": 11.76,
+       "roe": 16.81,
+       "roa": 13.39,
+       "debt_ratio": 19.4,
+       "total_liab": 3810271531.0,
+       "total_assets": 19640574902,
        "ocf_to_np": null,
-       "ocf": 7200440164.32
+       "ocf": 2478974863.3
       },
       {
        "fiscal_year": 2025,
        "report_date": "2025-12-31",
-       "revenue": 45104844200.0,
-       "revenue_yoy": 21.77,
-       "net_profit": 5050002090.0,
-       "net_profit_yoy": 17.84,
-       "net_profit_deducted": 4950505397.0,
-       "gross_margin": 28.95,
-       "net_margin": 11.47,
-       "eps": 1.87,
-       "bvps": 13.06,
-       "roe": 16.34,
-       "roa": 8.05,
-       "debt_ratio": 47.93,
-       "total_liab": 34179582787.0,
-       "total_assets": 71311460019,
+       "revenue": 10941028859.0,
+       "revenue_yoy": 16.52,
+       "net_profit": 2734121067.0,
+       "net_profit_yoy": 8.99,
+       "net_profit_deducted": 2495371027.0,
+       "gross_margin": 41.58,
+       "net_margin": 25.04,
+       "eps": 2.04,
+       "bvps": 12.89,
+       "roe": 16.63,
+       "roa": 13.26,
+       "debt_ratio": 19.99,
+       "total_liab": 4332970537.0,
+       "total_assets": 21675690530,
        "ocf_to_np": null,
-       "ocf": 6681025417.16
+       "ocf": 1810946160.52
       }
      ],
      "latest": {
       "report_period": "2026-09-30",
       "report_type": "2026年三季报",
-      "revenue": 37956228271.0,
-      "revenue_yoy": 19.88,
-      "net_profit": 4398491948.0,
-      "net_profit_yoy": 3.38,
-      "net_profit_deducted": 3907423188.0,
-      "gross_margin": 28.24,
-      "net_margin": 11.59,
-      "eps": 1.63,
-      "roe": 11.89,
-      "debt_ratio": 47.6,
-      "ocf": 895481500.32
+      "revenue": 10232639504.0,
+      "revenue_yoy": 31.36,
+      "net_profit": 2153630442.0,
+      "net_profit_yoy": 3.2,
+      "net_profit_deducted": 2154835285.0,
+      "gross_margin": 39.58,
+      "net_margin": 21.08,
+      "eps": 1.61,
+      "roe": 12.08,
+      "debt_ratio": 24.97,
+      "ocf": 1937944359.04
      },
      "derived": {
-      "revenue_cagr_3y": 25.15,
-      "net_profit_cagr_3y": 5.34,
+      "revenue_cagr_3y": 10.1,
+      "net_profit_cagr_3y": 5.28,
       "receivables_to_revenue": null,
       "goodwill_to_equity": null
      }
     },
     "shareholders": {
-     "controller": "朱兴明",
+     "controller": "汪立平,汪奇,钱佩新",
      "controlling_shareholder": null,
      "controlling_ratio": null,
      "top10": [
       {
        "rank": 1,
-       "name": "深圳市汇川投资有限公司",
-       "hold_num": 466043804.0,
-       "hold_ratio": 17.2,
+       "name": "江苏恒立控股集团有限公司",
+       "hold_num": 495474869.0,
+       "hold_ratio": 36.95,
        "hold_num_change": 0
       },
       {
        "rank": 2,
-       "name": "香港中央结算有限公司",
-       "hold_num": 399873984.0,
-       "hold_ratio": 14.76,
-       "hold_num_change": -130209935.0
+       "name": "申诺科技(香港)有限公司",
+       "hold_num": 189095744.0,
+       "hold_ratio": 14.1,
+       "hold_num_change": 0
       },
       {
        "rank": 3,
-       "name": "刘国伟",
-       "hold_num": 77725170.0,
-       "hold_ratio": 2.87,
-       "hold_num_change": 600.0
+       "name": "香港中央结算有限公司",
+       "hold_num": 179629022.0,
+       "hold_ratio": 13.4,
+       "hold_num_change": 7616502.0
       },
       {
        "rank": 4,
-       "name": "李俊田",
-       "hold_num": 75919995.0,
-       "hold_ratio": 2.8,
+       "name": "宁波恒屹投资有限公司",
+       "hold_num": 178186340.0,
+       "hold_ratio": 13.29,
        "hold_num_change": 0
       },
       {
        "rank": 5,
-       "name": "赵锦荣",
-       "hold_num": 64864948.0,
-       "hold_ratio": 2.39,
-       "hold_num_change": 5683915.0
+       "name": "阿布达比投资局-自有资金",
+       "hold_num": 16207103.0,
+       "hold_ratio": 1.21,
+       "hold_num_change": 5969009.0
       },
       {
        "rank": 6,
-       "name": "唐柱学",
-       "hold_num": 59591990.0,
-       "hold_ratio": 2.2,
-       "hold_num_change": -15000.0
+       "name": "兴业银行股份有限公司-华夏中证机器人交易型开放式指数证券投资基金",
+       "hold_num": 9619515.0,
+       "hold_ratio": 0.72,
+       "hold_num_change": 1648902.0
       },
       {
        "rank": 7,
-       "name": "刘迎新",
-       "hold_num": 52627869.0,
-       "hold_ratio": 1.94,
-       "hold_num_change": 0
+       "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+       "hold_num": 4597168.0,
+       "hold_ratio": 0.34,
+       "hold_num_change": -23681.0
       },
       {
        "rank": 8,
-       "name": "李芬",
-       "hold_num": 41385074.0,
-       "hold_ratio": 1.53,
-       "hold_num_change": 0
+       "name": "GICPRIVATE LIMITED",
+       "hold_num": 3588564.0,
+       "hold_ratio": 0.27,
+       "hold_num_change": -2168049.0
       },
       {
        "rank": 9,
-       "name": "杨春禄",
-       "hold_num": 41322386.0,
-       "hold_ratio": 1.52,
-       "hold_num_change": 0
+       "name": "全国社保基金六零二组合",
+       "hold_num": 3557467.0,
+       "hold_ratio": 0.27,
+       "hold_num_change": -2023102.0
       },
       {
        "rank": 10,
-       "name": "刘宇川",
-       "hold_num": 38579234.0,
-       "hold_ratio": 1.42,
-       "hold_num_change": 0
+       "name": "国泰海通证券股份有限公司-天弘中证机器人交易型开放式指数证券投资基金",
+       "hold_num": 3341356.0,
+       "hold_ratio": 0.25,
+       "hold_num_change": null
       }
      ],
      "top10_date": "2026-09-30",
-     "holder_num": 192018.0,
-     "holder_num_change_pct": 1.12,
-     "holder_num_date": "2026-10-20",
+     "holder_num": 32710.0,
+     "holder_num_change_pct": -5.66,
+     "holder_num_date": "2026-09-30",
      "inst_hold_ratio": null,
-     "northbound_ratio": 14.76,
+     "northbound_ratio": 13.4,
      "executives": [
       {
-       "name": "朱兴明",
+       "name": "汪立平",
        "title": "董事长",
        "pay": null
       },
       {
-       "name": "朱兴明",
+       "name": "邱永宁",
        "title": "总经理",
        "pay": null
       },
       {
-       "name": "宋君恩",
+       "name": "张小芳",
        "title": "董事会秘书",
        "pay": null
       }
@@ -2239,93 +2747,107 @@
      "annual": [
       {
        "fiscal_year": 2021,
-       "dps_pretax": 0.3,
-       "total_amount": 790886092.8,
-       "payout_ratio": 22.13,
+       "dps_pretax": 0.73,
+       "total_amount": 952912800.0,
+       "payout_ratio": 35.38,
        "dividend_yield": null,
-       "ex_date": "2022-06-29"
+       "ex_date": "2022-06-09"
       },
       {
        "fiscal_year": 2022,
-       "dps_pretax": 0.36,
-       "total_amount": 958012803.36,
-       "payout_ratio": 22.18,
+       "dps_pretax": 0.62,
+       "total_amount": 831309015.04,
+       "payout_ratio": 35.48,
        "dividend_yield": null,
-       "ex_date": "2023-06-12"
+       "ex_date": "2023-06-20"
       },
       {
        "fiscal_year": 2023,
-       "dps_pretax": 0.45,
-       "total_amount": 1205163936.45,
-       "payout_ratio": 25.42,
+       "dps_pretax": 0.7,
+       "total_amount": 938574694.4,
+       "payout_ratio": 37.56,
        "dividend_yield": null,
-       "ex_date": "2024-05-30"
+       "ex_date": "2024-06-28"
       },
       {
        "fiscal_year": 2024,
-       "dps_pretax": 0.41,
-       "total_amount": 1105071754.83,
-       "payout_ratio": 25.79,
+       "dps_pretax": 0.7,
+       "total_amount": 938574694.4,
+       "payout_ratio": 37.41,
        "dividend_yield": null,
-       "ex_date": "2025-06-06"
+       "ex_date": "2025-06-27"
       },
       {
        "fiscal_year": 2025,
-       "dps_pretax": 0.5,
-       "total_amount": 1353801972.0,
-       "payout_ratio": 26.81,
+       "dps_pretax": 0.86,
+       "total_amount": 1153106053.12,
+       "payout_ratio": 42.17,
        "dividend_yield": null,
-       "ex_date": "2026-06-04"
+       "ex_date": "2026-07-10"
       }
      ],
-     "consecutive_years": 5,
-     "cum_dividend_5y": 5412936559.44,
-     "cum_netprofit_5y": 21970525726.0,
-     "payout_5y": 24.64,
+     "consecutive_years": 6,
+     "cum_dividend_5y": 4814477256.96,
+     "cum_netprofit_5y": 12777879085.0,
+     "payout_5y": 37.68,
      "buyback_3y": null
     },
     "peers": {
      "peer_codes": [],
      "segments": [
       {
-       "name": "工业自动化与数字化",
-       "revenue": 22245401986.97,
-       "ratio": 49.32,
+       "name": "液压油缸",
+       "revenue": 5254207454.25,
+       "ratio": 48.02,
        "type": "product",
        "period": "2025年报"
       },
       {
-       "name": "新能源汽车动力系统",
-       "revenue": 20322581832.31,
-       "ratio": 45.06,
+       "name": "液压泵阀及马达",
+       "revenue": 4325501731.11,
+       "ratio": 39.53,
        "type": "product",
        "period": "2025年报"
       },
       {
-       "name": "新兴产业",
-       "revenue": 1795019255.76,
-       "ratio": 3.98,
+       "name": "配件及铸件",
+       "revenue": 891317581.62,
+       "ratio": 8.15,
        "type": "product",
        "period": "2025年报"
       },
       {
-       "name": "其他",
-       "revenue": 741841125.09,
-       "ratio": 1.64,
+       "name": "液压系统",
+       "revenue": 385439097.97,
+       "ratio": 3.52,
        "type": "product",
        "period": "2025年报"
       },
       {
-       "name": "中国内地",
-       "revenue": 42455952295.1,
-       "ratio": 94.13,
+       "name": "其他(补充)",
+       "revenue": 84562994.03,
+       "ratio": 0.77,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "国内销售",
+       "revenue": 8750191650.15,
+       "ratio": 79.98,
        "type": "region",
        "period": "2025年报"
       },
       {
-       "name": "境外",
-       "revenue": 2648891905.03,
-       "ratio": 5.87,
+       "name": "国外销售",
+       "revenue": 2106274214.8,
+       "ratio": 19.25,
+       "type": "region",
+       "period": "2025年报"
+      },
+      {
+       "name": "其他(补充)",
+       "revenue": 84562994.03,
+       "ratio": 0.77,
        "type": "region",
        "period": "2025年报"
       }
@@ -2334,156 +2856,172 @@
     "announcements": {
      "items": [
       {
-       "title": "第六届董事会第二十次会议决议公告",
+       "title": "江苏恒立液压股份有限公司关于2027年度日常关联交易预计的公告",
+       "date": "2026-11-07",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661048.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司关于召开2026年第三季度业绩说明会的公告",
+       "date": "2026-11-07",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661039.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司第六届董事会第七次会议决议公告",
+       "date": "2026-11-07",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661011.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司关于吸收合并全资子公司的公告",
+       "date": "2026-11-07",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225660977.PDF"
+      },
+      {
+       "title": "江苏恒立液压股份有限公司第六届董事会第六次会议决议公告",
        "date": "2026-10-27",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623211.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626065.PDF"
       },
       {
-       "title": "2026年三季度报告",
+       "title": "江苏恒立液压股份有限公司2026年第三季度报告",
        "date": "2026-10-27",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623209.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626053.PDF"
       },
       {
-       "title": "关于2026年中期利润分配方案的公告",
+       "title": "江苏恒立液压股份有限公司未来三年（2027-2029）融资计划",
        "date": "2026-10-27",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225623208.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626038.PDF"
       },
       {
-       "title": "关于2026年前三季度计提资产减值准备的公告",
-       "date": "2026-10-26",
+       "title": "江苏恒立液压股份有限公司关于控股股东部分股权质押的公告",
+       "date": "2026-10-23",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-26/1225627010.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615554.PDF"
       },
       {
-       "title": "关于召开2026年第三季度业绩说明会的公告",
-       "date": "2026-10-19",
+       "title": "江苏恒立液压股份有限公司2026年半年度权益分派实施公告",
+       "date": "2026-10-09",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-19/1225610212.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225596547.PDF"
       },
       {
-       "title": "第六届董事会第十九次会议决议公告",
-       "date": "2026-10-14",
+       "title": "江苏恒立液压股份有限公司关于召开2026年半年度业绩说明会的公告",
+       "date": "2026-08-25",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225604454.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499629.PDF"
       },
       {
-       "title": "关于深圳市汇川技术股份有限公司第八期股权激励计划调整及首次授予相关事项的法律意见书",
-       "date": "2026-10-14",
+       "title": "江苏恒立液压股份有限公司关于增加2026年度日常关联交易预计额度的公告",
+       "date": "2026-08-25",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225604457.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497765.PDF"
       },
       {
-       "title": "第六届董事会薪酬与考核委员会关于第六届董事会第十九次会议相关事项的核查意见",
-       "date": "2026-10-14",
+       "title": "江苏恒立液压股份有限公司关于使用部分闲置自有资金投资低风险理财产品的公告",
+       "date": "2026-08-25",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225604456.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497763.PDF"
       },
       {
-       "title": "关于调整第八期股权激励计划相关事项并向激励对象首次授予第二类限制性股票与股票期权的公告",
-       "date": "2026-10-14",
+       "title": "江苏恒立液压股份有限公司关于2026年半年度募集资金存放与使用情况的专项报告",
+       "date": "2026-08-25",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225604455.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497733.PDF"
       },
       {
-       "title": "关于第七期股权激励计划首次授予股票期权第二个行权期采用自主行权模式开始行权的提示性公告",
-       "date": "2026-10-14",
+       "title": "江苏恒立液压股份有限公司2026年半年度报告摘要",
+       "date": "2026-08-25",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603353.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497703.PDF"
       },
       {
-       "title": "关于注销部分回购股份减少注册资本暨通知债权人的公告",
-       "date": "2026-10-13",
+       "title": "江苏恒立液压股份有限公司关于2026年中期利润分配预案的公告",
+       "date": "2026-08-25",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225603811.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497689.PDF"
       },
       {
-       "title": "公司章程（2026年10月）",
-       "date": "2026-10-13",
+       "title": "江苏恒立液压股份有限公司关于对外担保额度预计的公告",
+       "date": "2026-08-25",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225603810.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497658.PDF"
       },
       {
-       "title": "关于第八期股权激励计划内幕信息知情人及激励对象买卖公司股票的自查报告",
-       "date": "2026-10-13",
+       "title": "江苏恒立液压股份有限公司第六届董事会第五次会议决议公告",
+       "date": "2026-08-25",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225603807.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497634.PDF"
       },
       {
-       "title": "上海锦天城（广州）律师事务所关于深圳市汇川技术股份有限公司2026年第二次临时股东会之法律意见书",
-       "date": "2026-10-13",
+       "title": "江苏恒立液压股份有限公司2026年半年度报告",
+       "date": "2026-08-25",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225603809.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497613.PDF"
       },
       {
-       "title": "2026年第二次临时股东会决议公告",
-       "date": "2026-10-13",
+       "title": "江苏恒立液压股份有限公司2025年年度权益分派实施公告",
+       "date": "2026-07-03",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-13/1225603808.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-07-03/1225405168.PDF"
       },
       {
-       "title": "关于为全资子公司提供担保的进展公告",
-       "date": "2026-10-12",
+       "title": "江苏恒立液压股份有限公司2025年年度股东会决议公告",
+       "date": "2026-05-23",
        "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-12/1225600860.PDF"
-      },
-      {
-       "title": "第六届董事会薪酬与考核委员会关于第八期股权激励计划首次授予激励对象名单的审核及公示情况说明",
-       "date": "2026-10-08",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-08/1225596796.PDF"
-      },
-      {
-       "title": "关于回购公司股份的进展公告",
-       "date": "2026-10-08",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-08/1225596797.PDF"
-      },
-      {
-       "title": "关于第七期股权激励计划首次授予部分股票期权注销完成的公告",
-       "date": "2026-09-30",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225589728.PDF"
-      },
-      {
-       "title": "关于公司第一大股东增持公司股份计划的公告",
-       "date": "2026-09-24",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-24/1225581105.PDF"
+       "url": "https://static.cninfo.com.cn/finalpage/2026-05-23/1225325325.PDF"
       }
      ],
-     "count_12m": 155
+     "count_12m": 57
     },
     "qa": {
-     "items": []
+     "items": [
+      {
+       "question": "当前的股东人数是多少",
+       "answer": null,
+       "ask_date": "2026-12-10",
+       "answer_date": null,
+       "source": "sse_e",
+       "url": "https://sns.sseinfo.com/company.do?uid=1100"
+      },
+      {
+       "question": "請問把带有时间和姓名的股票交易软件持仓截图和身份证一并扫描发送至公司邮箱，可以获知 非定期报告相关时点的股东人数吗？盼你们具体，明确答复。【比如截至到2026年11月20日贵公司的股东人数是多少?",
+       "answer": null,
+       "ask_date": "2026-11-27",
+       "answer_date": null,
+       "source": "sse_e",
+       "url": "https://sns.sseinfo.com/company.do?uid=1100"
+      },
+      {
+       "question": "董秘您好，公司一直重视人才队伍建设，想了解下董事长汪立平、总经理邱永宁的毕业院校情况；另外公司是否有和该高校开展产学研、校企合作的布局？",
+       "answer": null,
+       "ask_date": "2026-11-16",
+       "answer_date": null,
+       "source": "sse_e",
+       "url": "https://sns.sseinfo.com/company.do?uid=1100"
+      }
+     ],
+     "count_12m": null,
+     "url": "https://sns.sseinfo.com/company.do?uid=1100"
+    },
+    "_meta": {
+     "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
+     "fetched_at": "2026-12-22T11:36:21+08:00",
+     "errors": {}
     },
     "_extras": {
      "announcements": {
-      "fetched_at": "2026-10-29T11:36:03+08:00",
+      "fetched_at": "2026-12-16T10:55:09+08:00",
       "error": null
      },
      "qa": {
-      "fetched_at": null,
-      "error": "Unsupported 互动易需要巨潮 orgId"
+      "fetched_at": "2026-12-16T10:55:12+08:00",
+      "error": null
      }
-    },
-    "review": {
-     "reviewer": "自动复核（scripts/auto_review.py）",
-     "note": "与巨潮年报摘要交叉核对营收、归母净利润与审计意见",
-     "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
-     "fetched_at": "2026-10-30T00:27:05+08:00",
-     "reviewed_at": "2026-10-30T00:31:12+08:00",
-     "method": "auto",
-     "checks": {
-      "revenue": "2025 年营业收入与《2025年年度报告摘要》一致（差 0.00%）",
-      "net_profit": "2025 年归母净利润与《2025年年度报告摘要》一致（差 0.00%）",
-      "audit_opinion": "2025 年报审计意见：标准无保留意见"
-     },
-     "sources": [
-      "https://static.cninfo.com.cn/finalpage/2026-04-28/1225208487.PDF"
-     ]
     }
    }
   },
@@ -2959,6 +3497,489 @@
      "qa": {
       "fetched_at": "2026-10-27T17:23:25+08:00",
       "error": null
+     }
+    }
+   }
+  },
+  "002050.SZ": {
+   "status": "auto_profile",
+   "profile": {
+    "identity": {
+     "code": "002050",
+     "exchange": "SZ",
+     "board": "主板",
+     "name_full": "浙江三花智能控制股份有限公司",
+     "name_abbr": "三花智控",
+     "aliases": [],
+     "name_en": "Zhejiang Sanhua Intelligent Controls Co.,Ltd.",
+     "former_names": [
+      "三花股份→G三花→三花股份"
+     ],
+     "industry_sw1": "家用电器",
+     "industry_sw2": "家电零部件Ⅱ",
+     "list_date": "2005-06-07",
+     "found_date": "1994-09-10",
+     "province": "浙江",
+     "city": null,
+     "website": "www.zjshc.com",
+     "chairman": "张亚波",
+     "employees": 19090,
+     "business_summary": "家用电器研发",
+     "profile": "浙江三花智能控制股份有限公司坚持“专注领先、创新超越”的经营战略,以热泵技术和热管理系统产品的研究与应用为核心,专注于冷热转换、温度智能控制的环境热管理解决方案开发,致力于建筑暖通、电器设备和新能源汽车热管理领域的专业化经营。公司业务主要分为制冷空调电器零部件业务和汽车零部件业务。制冷空调电器零部件业务致力于建筑暖通、电器设备专业化经营,主要产品包括四通换向阀、电子膨胀阀、电磁阀、微通道换热器、Omega泵等,广泛应用于空调、冰箱、冷链物流、洗碗机等领域;汽车零部件业务专注于汽车热管理领域的深入研究,主要产品包括冷媒阀、换热器、泵类、水阀,以及新能源车热管理集成组件等,广泛应用于新能源汽车和传统燃油车。",
+     "st_status": null,
+     "audit_opinion": null
+    },
+    "financials": {
+     "unit": "CNY",
+     "annual": [
+      {
+       "fiscal_year": 2021,
+       "report_date": "2021-12-31",
+       "revenue": 16020809806.0,
+       "revenue_yoy": 32.3,
+       "net_profit": 1684044407.0,
+       "net_profit_yoy": 15.18,
+       "net_profit_deducted": 1487491274.0,
+       "gross_margin": 25.68,
+       "net_margin": 10.64,
+       "eps": 0.47,
+       "bvps": 2.99,
+       "roe": 15.98,
+       "roa": 8.39,
+       "debt_ratio": 52.36,
+       "total_liab": 12367376151.0,
+       "total_assets": 23619893337,
+       "ocf_to_np": null,
+       "ocf": 1555819103.29
+      },
+      {
+       "fiscal_year": 2022,
+       "report_date": "2022-12-31",
+       "revenue": 21347549741.0,
+       "revenue_yoy": 33.25,
+       "net_profit": 2573344180.0,
+       "net_profit_yoy": 52.81,
+       "net_profit_deducted": 2291450453.0,
+       "gross_margin": 26.08,
+       "net_margin": 12.22,
+       "eps": 0.72,
+       "bvps": 3.49,
+       "roe": 21.38,
+       "roa": 10.11,
+       "debt_ratio": 53.08,
+       "total_liab": 14841913965.0,
+       "total_assets": 27961405360,
+       "ocf_to_np": null,
+       "ocf": 2509666490.56
+      },
+      {
+       "fiscal_year": 2023,
+       "report_date": "2023-12-31",
+       "revenue": 24557802067.0,
+       "revenue_yoy": 15.04,
+       "net_profit": 2920992940.0,
+       "net_profit_yoy": 13.51,
+       "net_profit_deducted": 2917029188.0,
+       "gross_margin": 27.62,
+       "net_margin": 11.95,
+       "eps": 0.81,
+       "bvps": 4.79,
+       "roe": 19.18,
+       "roa": 9.8,
+       "debt_ratio": 43.36,
+       "total_liab": 13826877149.0,
+       "total_assets": 31888554310,
+       "ocf_to_np": null,
+       "ocf": 3723964354.63
+      },
+      {
+       "fiscal_year": 2024,
+       "report_date": "2024-12-31",
+       "revenue": 27947164516.0,
+       "revenue_yoy": 13.8,
+       "net_profit": 3099165128.0,
+       "net_profit_yoy": 6.1,
+       "net_profit_deducted": 3117935213.0,
+       "gross_margin": 27.47,
+       "net_margin": 11.13,
+       "eps": 0.84,
+       "bvps": 5.17,
+       "roe": 16.77,
+       "roa": 9.12,
+       "debt_ratio": 46.31,
+       "total_liab": 16835104903.0,
+       "total_assets": 36353066083,
+       "ocf_to_np": null,
+       "ocf": 4366630948.36
+      },
+      {
+       "fiscal_year": 2025,
+       "report_date": "2025-12-31",
+       "revenue": 31011744510.0,
+       "revenue_yoy": 10.97,
+       "net_profit": 4062891412.0,
+       "net_profit_yoy": 31.1,
+       "net_profit_deducted": 3958316943.0,
+       "gross_margin": 28.78,
+       "net_margin": 13.24,
+       "eps": 1.03,
+       "bvps": 7.54,
+       "roe": 15.8,
+       "roa": 9.58,
+       "debt_ratio": 35.15,
+       "total_liab": 17365901101.0,
+       "total_assets": 49405124043,
+       "ocf_to_np": null,
+       "ocf": 5090762717.98
+      }
+     ],
+     "latest": {
+      "report_period": "2026-09-30",
+      "report_type": "2026年三季报",
+      "revenue": 25273510066.0,
+      "revenue_yoy": 5.18,
+      "net_profit": 3067294321.0,
+      "net_profit_yoy": -5.4,
+      "net_profit_deducted": 3165788315.0,
+      "gross_margin": 28.34,
+      "net_margin": 12.41,
+      "eps": 0.73,
+      "roe": 9.38,
+      "debt_ratio": 35.29,
+      "ocf": 3748978408.12
+     },
+     "derived": {
+      "revenue_cagr_3y": 13.26,
+      "net_profit_cagr_3y": 16.44,
+      "receivables_to_revenue": null,
+      "goodwill_to_equity": null
+     }
+    },
+    "shareholders": {
+     "controller": "张亚波,张道才,张少波",
+     "controlling_shareholder": null,
+     "controlling_ratio": null,
+     "top10": [
+      {
+       "rank": 1,
+       "name": "三花控股集团有限公司",
+       "hold_num": 948487077.0,
+       "hold_ratio": 22.54,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 2,
+       "name": "浙江三花绿能实业集团有限公司",
+       "hold_num": 664375189.0,
+       "hold_ratio": 15.79,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 3,
+       "name": "HKSCC NOMINEES LIMITED",
+       "hold_num": 476521888.0,
+       "hold_ratio": 11.32,
+       "hold_num_change": 100.0
+      },
+      {
+       "rank": 4,
+       "name": "香港中央结算有限公司",
+       "hold_num": 81040230.0,
+       "hold_ratio": 1.93,
+       "hold_num_change": -8480654.0
+      },
+      {
+       "rank": 5,
+       "name": "兴业银行股份有限公司-华夏中证机器人交易型开放式指数证券投资基金",
+       "hold_num": 40169704.0,
+       "hold_ratio": 0.95,
+       "hold_num_change": 380100.0
+      },
+      {
+       "rank": 6,
+       "name": "张亚波",
+       "hold_num": 29268200.0,
+       "hold_ratio": 0.7,
+       "hold_num_change": 0
+      },
+      {
+       "rank": 7,
+       "name": "全国社保基金一零四组合",
+       "hold_num": 21007530.0,
+       "hold_ratio": 0.5,
+       "hold_num_change": null
+      },
+      {
+       "rank": 8,
+       "name": "国泰海通证券股份有限公司-天弘中证机器人交易型开放式指数证券投资基金",
+       "hold_num": 13951030.0,
+       "hold_ratio": 0.33,
+       "hold_num_change": 231807.0
+      },
+      {
+       "rank": 9,
+       "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+       "hold_num": 12874572.0,
+       "hold_ratio": 0.31,
+       "hold_num_change": 681400.0
+      },
+      {
+       "rank": 10,
+       "name": "中国建设银行股份有限公司-易方达国证机器人产业交易型开放式指数证券投资基金",
+       "hold_num": 12550890.0,
+       "hold_ratio": 0.3,
+       "hold_num_change": -842128.0
+      }
+     ],
+     "top10_date": "2026-09-30",
+     "holder_num": 585065.0,
+     "holder_num_change_pct": -6.78,
+     "holder_num_date": "2026-09-30",
+     "inst_hold_ratio": null,
+     "northbound_ratio": 1.93,
+     "executives": [
+      {
+       "name": "张亚波",
+       "title": "董事长",
+       "pay": null
+      },
+      {
+       "name": "王大勇",
+       "title": "总经理",
+       "pay": null
+      },
+      {
+       "name": "李智密",
+       "title": "董事会秘书",
+       "pay": null
+      }
+     ],
+     "pledge_ratio_total": null,
+     "unlock_12m": []
+    },
+    "dividends": {
+     "annual": [
+      {
+       "fiscal_year": 2021,
+       "dps_pretax": 0.15,
+       "total_amount": 538664896.2,
+       "payout_ratio": 31.99,
+       "dividend_yield": null,
+       "ex_date": "2022-05-11"
+      },
+      {
+       "fiscal_year": 2022,
+       "dps_pretax": 0.3,
+       "total_amount": 1077259785.0,
+       "payout_ratio": 41.86,
+       "dividend_yield": null,
+       "ex_date": "2023-06-09"
+      },
+      {
+       "fiscal_year": 2023,
+       "dps_pretax": 0.3,
+       "total_amount": 1119784660.5,
+       "payout_ratio": 38.34,
+       "dividend_yield": null,
+       "ex_date": "2024-06-13"
+      },
+      {
+       "fiscal_year": 2024,
+       "dps_pretax": 0.35,
+       "total_amount": 1306336337.25,
+       "payout_ratio": 42.15,
+       "dividend_yield": null,
+       "ex_date": "2025-05-22"
+      },
+      {
+       "fiscal_year": 2025,
+       "dps_pretax": 0.4,
+       "total_amount": 1683205574.0,
+       "payout_ratio": 41.43,
+       "dividend_yield": null,
+       "ex_date": "2026-07-15"
+      }
+     ],
+     "consecutive_years": 6,
+     "cum_dividend_5y": 5725251252.95,
+     "cum_netprofit_5y": 14340438067.0,
+     "payout_5y": 39.92,
+     "buyback_3y": null
+    },
+    "peers": {
+     "peer_codes": [],
+     "segments": [
+      {
+       "name": "制冷空调电器零部件",
+       "revenue": 18584743718.09,
+       "ratio": 59.93,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "汽车零部件",
+       "revenue": 12427000792.18,
+       "ratio": 40.07,
+       "type": "product",
+       "period": "2025年报"
+      },
+      {
+       "name": "国内销售",
+       "revenue": 17688255578.87,
+       "ratio": 57.04,
+       "type": "region",
+       "period": "2025年报"
+      },
+      {
+       "name": "国外销售",
+       "revenue": 13323488931.4,
+       "ratio": 42.96,
+       "type": "region",
+       "period": "2025年报"
+      }
+     ]
+    },
+    "announcements": {
+     "items": [
+      {
+       "title": "H股公告-翌日披露报表",
+       "date": "2026-10-30",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645107.PDF"
+      },
+      {
+       "title": "关于调整公司2026年度日常关联交易预计的公告",
+       "date": "2026-10-29",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637001.PDF"
+      },
+      {
+       "title": "第八届董事会第二十四次会议决议公告",
+       "date": "2026-10-29",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637000.PDF"
+      },
+      {
+       "title": "2026年三季度报告",
+       "date": "2026-10-29",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636998.PDF"
+      },
+      {
+       "title": "关于变更公司财务总监的公告",
+       "date": "2026-10-23",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615987.PDF"
+      },
+      {
+       "title": "第八届董事会第二十三次临时会议决议公告",
+       "date": "2026-10-23",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615986.PDF"
+      },
+      {
+       "title": "H股公告-董事会会议召开日期",
+       "date": "2026-10-16",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607250.PDF"
+      },
+      {
+       "title": "关于回购公司A股股份的进展公告",
+       "date": "2026-10-16",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607208.PDF"
+      },
+      {
+       "title": "H股公告-翌日披露报表",
+       "date": "2026-10-14",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603806.PDF"
+      },
+      {
+       "title": "H股公告-截至2026年9月30日止之股份发行人的证券变动月报表",
+       "date": "2026-10-09",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225597828.PDF"
+      },
+      {
+       "title": "关于回购公司A股股份的进展公告",
+       "date": "2026-10-09",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225597549.PDF"
+      },
+      {
+       "title": "北京市中伦律师事务所关于浙江三花智能控制股份有限公司2024年股票增值权激励计划调整行权价格的法律意见书",
+       "date": "2026-09-22",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575624.PDF"
+      },
+      {
+       "title": "董事会薪酬与考核委员会关于公司股权激励相关事项的核查意见",
+       "date": "2026-09-22",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575623.PDF"
+      },
+      {
+       "title": "北京市中伦律师事务所关于浙江三花智能控制股份有限公司2024年限制性股票激励计划调整回购价格的法律意见书",
+       "date": "2026-09-22",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575622.PDF"
+      },
+      {
+       "title": "关于2024年限制性股票激励计划调整回购价格的公告",
+       "date": "2026-09-22",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575621.PDF"
+      },
+      {
+       "title": "关于2024年股票增值权激励计划调整行权价格的公告",
+       "date": "2026-09-22",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575620.PDF"
+      },
+      {
+       "title": "第八届董事会第二十二次临时会议决议公告",
+       "date": "2026-09-22",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575619.PDF"
+      },
+      {
+       "title": "关于调整回购A股股份价格上限的公告",
+       "date": "2026-09-22",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575490.PDF"
+      },
+      {
+       "title": "2026年中期A股权益分派实施公告",
+       "date": "2026-09-22",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575489.PDF"
+      },
+      {
+       "title": "公司章程（2026年9月）",
+       "date": "2026-09-16",
+       "type": null,
+       "url": "https://static.cninfo.com.cn/finalpage/2026-09-16/1225566907.PDF"
+      }
+     ],
+     "count_12m": 188
+    },
+    "qa": {
+     "items": []
+    },
+    "_meta": {
+     "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
+     "fetched_at": "2026-12-21T15:11:09+08:00",
+     "errors": {}
+    },
+    "_extras": {
+     "announcements": {
+      "fetched_at": "2026-10-30T00:01:03+08:00",
+      "error": null
+     },
+     "qa": {
+      "fetched_at": null,
+      "error": "Unsupported 互动易需要巨潮 orgId"
      }
     }
    }
@@ -3501,544 +4522,6 @@
      "sources": [
       "https://static.cninfo.com.cn/finalpage/2026-03-18/1225014596.PDF"
      ]
-    }
-   }
-  },
-  "601100.SH": {
-   "status": "auto_profile",
-   "profile": {
-    "identity": {
-     "code": "601100",
-     "exchange": "SH",
-     "board": "主板",
-     "name_full": "江苏恒立液压股份有限公司",
-     "name_abbr": "恒立液压",
-     "aliases": [],
-     "name_en": "Jiangsu Hengli Hydraulic CO.,Ltd.",
-     "former_names": [
-      "恒立油缸"
-     ],
-     "industry_sw1": "机械设备",
-     "industry_sw2": "工程机械",
-     "list_date": "2011-10-28",
-     "found_date": "2005-06-02",
-     "province": "江苏",
-     "city": null,
-     "website": "www.henglihydraulic.com",
-     "chairman": "汪立平",
-     "employees": 8403,
-     "business_summary": "从事高压油缸、液压件、液压系统、高压柱塞泵及马达、高压液压阀、特种设备制造、精密…",
-     "profile": "江苏恒立液压股份有限公司是上交所上市公司(股票代码601100),总部位于中国常州,恒立液压经过30多年的专注与创新,从液压油缸制造发展成为集液压元件、精密铸件、液压系统等产业于一体的大型综合性企业。在中国、德国、美国、日本、墨西哥分别建有7个液压研发中心与12个生产制造基地。技术水平和生产规模已跻身于世界液压领域前列,为全球2000多家客户提供服务,主要市场涵盖30多个国家和地区,产品遍及工程机械、农业机械、工业工程、海洋工程、能源科技、隧道工程等众多行业。恒立将不断提升核心竞争优势,通过技术创新重塑中国制造。并健全、完善全球化供应链体系和销售服务体系,致力于为客户提供高效的液压技术解决方案和产品,为社会的可持续发展、绿色城市的建设和建设美好的未来做出更多贡献。",
-     "st_status": null,
-     "audit_opinion": null
-    },
-    "financials": {
-     "unit": "CNY",
-     "annual": [
-      {
-       "fiscal_year": 2021,
-       "report_date": "2021-12-31",
-       "revenue": 9309218099.0,
-       "revenue_yoy": 18.51,
-       "net_profit": 2693599998.0,
-       "net_profit_yoy": 19.51,
-       "net_profit_deducted": 2557500490.0,
-       "gross_margin": 44.01,
-       "net_margin": 28.99,
-       "eps": 2.06,
-       "bvps": 7.04,
-       "roe": 32.83,
-       "roa": 23.52,
-       "debt_ratio": 25.08,
-       "total_liab": 3092775476.0,
-       "total_assets": 12331640654,
-       "ocf_to_np": null,
-       "ocf": 2795650375.6
-      },
-      {
-       "fiscal_year": 2022,
-       "report_date": "2022-12-31",
-       "revenue": 8196713892.0,
-       "revenue_yoy": -11.95,
-       "net_profit": 2342722203.0,
-       "net_profit_yoy": -13.03,
-       "net_profit_deducted": 2230790815.0,
-       "gross_margin": 40.55,
-       "net_margin": 28.66,
-       "eps": 1.79,
-       "bvps": 9.42,
-       "roe": 22.6,
-       "roa": 16.46,
-       "debt_ratio": 21.75,
-       "total_liab": 3523139977.0,
-       "total_assets": 16198344722,
-       "ocf_to_np": null,
-       "ocf": 2063626782.41
-      },
-      {
-       "fiscal_year": 2023,
-       "report_date": "2023-12-31",
-       "revenue": 8984640413.0,
-       "revenue_yoy": 9.61,
-       "net_profit": 2498729074.0,
-       "net_profit_yoy": 6.66,
-       "net_profit_deducted": 2446533498.0,
-       "gross_margin": 41.74,
-       "net_margin": 27.87,
-       "eps": 1.86,
-       "bvps": 10.73,
-       "roe": 18.69,
-       "roa": 14.69,
-       "debt_ratio": 19.29,
-       "total_liab": 3452554861.0,
-       "total_assets": 17898158948,
-       "ocf_to_np": null,
-       "ocf": 2677147056.36
-      },
-      {
-       "fiscal_year": 2024,
-       "report_date": "2024-12-31",
-       "revenue": 9389689160.0,
-       "revenue_yoy": 4.51,
-       "net_profit": 2508706743.0,
-       "net_profit_yoy": 0.4,
-       "net_profit_deducted": 2284927896.0,
-       "gross_margin": 42.83,
-       "net_margin": 26.76,
-       "eps": 1.87,
-       "bvps": 11.76,
-       "roe": 16.81,
-       "roa": 13.39,
-       "debt_ratio": 19.4,
-       "total_liab": 3810271531.0,
-       "total_assets": 19640574902,
-       "ocf_to_np": null,
-       "ocf": 2478974863.3
-      },
-      {
-       "fiscal_year": 2025,
-       "report_date": "2025-12-31",
-       "revenue": 10941028859.0,
-       "revenue_yoy": 16.52,
-       "net_profit": 2734121067.0,
-       "net_profit_yoy": 8.99,
-       "net_profit_deducted": 2495371027.0,
-       "gross_margin": 41.58,
-       "net_margin": 25.04,
-       "eps": 2.04,
-       "bvps": 12.89,
-       "roe": 16.63,
-       "roa": 13.26,
-       "debt_ratio": 19.99,
-       "total_liab": 4332970537.0,
-       "total_assets": 21675690530,
-       "ocf_to_np": null,
-       "ocf": 1810946160.52
-      }
-     ],
-     "latest": {
-      "report_period": "2026-09-30",
-      "report_type": "2026年三季报",
-      "revenue": 10232639504.0,
-      "revenue_yoy": 31.36,
-      "net_profit": 2153630442.0,
-      "net_profit_yoy": 3.2,
-      "net_profit_deducted": 2154835285.0,
-      "gross_margin": 39.58,
-      "net_margin": 21.08,
-      "eps": 1.61,
-      "roe": 12.08,
-      "debt_ratio": 24.97,
-      "ocf": 1937944359.04
-     },
-     "derived": {
-      "revenue_cagr_3y": 10.1,
-      "net_profit_cagr_3y": 5.28,
-      "receivables_to_revenue": null,
-      "goodwill_to_equity": null
-     }
-    },
-    "shareholders": {
-     "controller": "汪立平,汪奇,钱佩新",
-     "controlling_shareholder": null,
-     "controlling_ratio": null,
-     "top10": [
-      {
-       "rank": 1,
-       "name": "江苏恒立控股集团有限公司",
-       "hold_num": 495474869.0,
-       "hold_ratio": 36.95,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 2,
-       "name": "申诺科技(香港)有限公司",
-       "hold_num": 189095744.0,
-       "hold_ratio": 14.1,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 3,
-       "name": "香港中央结算有限公司",
-       "hold_num": 179629022.0,
-       "hold_ratio": 13.4,
-       "hold_num_change": 7616502.0
-      },
-      {
-       "rank": 4,
-       "name": "宁波恒屹投资有限公司",
-       "hold_num": 178186340.0,
-       "hold_ratio": 13.29,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 5,
-       "name": "阿布达比投资局-自有资金",
-       "hold_num": 16207103.0,
-       "hold_ratio": 1.21,
-       "hold_num_change": 5969009.0
-      },
-      {
-       "rank": 6,
-       "name": "兴业银行股份有限公司-华夏中证机器人交易型开放式指数证券投资基金",
-       "hold_num": 9619515.0,
-       "hold_ratio": 0.72,
-       "hold_num_change": 1648902.0
-      },
-      {
-       "rank": 7,
-       "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
-       "hold_num": 4597168.0,
-       "hold_ratio": 0.34,
-       "hold_num_change": -23681.0
-      },
-      {
-       "rank": 8,
-       "name": "GICPRIVATE LIMITED",
-       "hold_num": 3588564.0,
-       "hold_ratio": 0.27,
-       "hold_num_change": -2168049.0
-      },
-      {
-       "rank": 9,
-       "name": "全国社保基金六零二组合",
-       "hold_num": 3557467.0,
-       "hold_ratio": 0.27,
-       "hold_num_change": -2023102.0
-      },
-      {
-       "rank": 10,
-       "name": "国泰海通证券股份有限公司-天弘中证机器人交易型开放式指数证券投资基金",
-       "hold_num": 3341356.0,
-       "hold_ratio": 0.25,
-       "hold_num_change": null
-      }
-     ],
-     "top10_date": "2026-09-30",
-     "holder_num": 32710.0,
-     "holder_num_change_pct": -5.66,
-     "holder_num_date": "2026-09-30",
-     "inst_hold_ratio": null,
-     "northbound_ratio": 13.4,
-     "executives": [
-      {
-       "name": "汪立平",
-       "title": "董事长",
-       "pay": null
-      },
-      {
-       "name": "邱永宁",
-       "title": "总经理",
-       "pay": null
-      },
-      {
-       "name": "张小芳",
-       "title": "董事会秘书",
-       "pay": null
-      }
-     ],
-     "pledge_ratio_total": null,
-     "unlock_12m": []
-    },
-    "dividends": {
-     "annual": [
-      {
-       "fiscal_year": 2021,
-       "dps_pretax": 0.73,
-       "total_amount": 952912800.0,
-       "payout_ratio": 35.38,
-       "dividend_yield": null,
-       "ex_date": "2022-06-09"
-      },
-      {
-       "fiscal_year": 2022,
-       "dps_pretax": 0.62,
-       "total_amount": 831309015.04,
-       "payout_ratio": 35.48,
-       "dividend_yield": null,
-       "ex_date": "2023-06-20"
-      },
-      {
-       "fiscal_year": 2023,
-       "dps_pretax": 0.7,
-       "total_amount": 938574694.4,
-       "payout_ratio": 37.56,
-       "dividend_yield": null,
-       "ex_date": "2024-06-28"
-      },
-      {
-       "fiscal_year": 2024,
-       "dps_pretax": 0.7,
-       "total_amount": 938574694.4,
-       "payout_ratio": 37.41,
-       "dividend_yield": null,
-       "ex_date": "2025-06-27"
-      },
-      {
-       "fiscal_year": 2025,
-       "dps_pretax": 0.86,
-       "total_amount": 1153106053.12,
-       "payout_ratio": 42.17,
-       "dividend_yield": null,
-       "ex_date": "2026-07-10"
-      }
-     ],
-     "consecutive_years": 6,
-     "cum_dividend_5y": 4814477256.96,
-     "cum_netprofit_5y": 12777879085.0,
-     "payout_5y": 37.68,
-     "buyback_3y": null
-    },
-    "peers": {
-     "peer_codes": [],
-     "segments": [
-      {
-       "name": "液压油缸",
-       "revenue": 5254207454.25,
-       "ratio": 48.02,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "液压泵阀及马达",
-       "revenue": 4325501731.11,
-       "ratio": 39.53,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "配件及铸件",
-       "revenue": 891317581.62,
-       "ratio": 8.15,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "液压系统",
-       "revenue": 385439097.97,
-       "ratio": 3.52,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "其他(补充)",
-       "revenue": 84562994.03,
-       "ratio": 0.77,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "国内销售",
-       "revenue": 8750191650.15,
-       "ratio": 79.98,
-       "type": "region",
-       "period": "2025年报"
-      },
-      {
-       "name": "国外销售",
-       "revenue": 2106274214.8,
-       "ratio": 19.25,
-       "type": "region",
-       "period": "2025年报"
-      },
-      {
-       "name": "其他(补充)",
-       "revenue": 84562994.03,
-       "ratio": 0.77,
-       "type": "region",
-       "period": "2025年报"
-      }
-     ]
-    },
-    "announcements": {
-     "items": [
-      {
-       "title": "江苏恒立液压股份有限公司关于2027年度日常关联交易预计的公告",
-       "date": "2026-11-07",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661048.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司关于召开2026年第三季度业绩说明会的公告",
-       "date": "2026-11-07",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661039.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司第六届董事会第七次会议决议公告",
-       "date": "2026-11-07",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661011.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司关于吸收合并全资子公司的公告",
-       "date": "2026-11-07",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225660977.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司第六届董事会第六次会议决议公告",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626065.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司2026年第三季度报告",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626053.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司未来三年（2027-2029）融资计划",
-       "date": "2026-10-27",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626038.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司关于控股股东部分股权质押的公告",
-       "date": "2026-10-23",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615554.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司2026年半年度权益分派实施公告",
-       "date": "2026-10-09",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225596547.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司关于召开2026年半年度业绩说明会的公告",
-       "date": "2026-08-25",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499629.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司关于增加2026年度日常关联交易预计额度的公告",
-       "date": "2026-08-25",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497765.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司关于使用部分闲置自有资金投资低风险理财产品的公告",
-       "date": "2026-08-25",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497763.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司关于2026年半年度募集资金存放与使用情况的专项报告",
-       "date": "2026-08-25",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497733.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司2026年半年度报告摘要",
-       "date": "2026-08-25",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497703.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司关于2026年中期利润分配预案的公告",
-       "date": "2026-08-25",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497689.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司关于对外担保额度预计的公告",
-       "date": "2026-08-25",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497658.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司第六届董事会第五次会议决议公告",
-       "date": "2026-08-25",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497634.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司2026年半年度报告",
-       "date": "2026-08-25",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497613.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司2025年年度权益分派实施公告",
-       "date": "2026-07-03",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-07-03/1225405168.PDF"
-      },
-      {
-       "title": "江苏恒立液压股份有限公司2025年年度股东会决议公告",
-       "date": "2026-05-23",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-05-23/1225325325.PDF"
-      }
-     ],
-     "count_12m": 57
-    },
-    "qa": {
-     "items": [
-      {
-       "question": "当前的股东人数是多少",
-       "answer": null,
-       "ask_date": "2026-12-10",
-       "answer_date": null,
-       "source": "sse_e",
-       "url": "https://sns.sseinfo.com/company.do?uid=1100"
-      },
-      {
-       "question": "請問把带有时间和姓名的股票交易软件持仓截图和身份证一并扫描发送至公司邮箱，可以获知 非定期报告相关时点的股东人数吗？盼你们具体，明确答复。【比如截至到2026年11月20日贵公司的股东人数是多少?",
-       "answer": null,
-       "ask_date": "2026-11-27",
-       "answer_date": null,
-       "source": "sse_e",
-       "url": "https://sns.sseinfo.com/company.do?uid=1100"
-      },
-      {
-       "question": "董秘您好，公司一直重视人才队伍建设，想了解下董事长汪立平、总经理邱永宁的毕业院校情况；另外公司是否有和该高校开展产学研、校企合作的布局？",
-       "answer": null,
-       "ask_date": "2026-11-16",
-       "answer_date": null,
-       "source": "sse_e",
-       "url": "https://sns.sseinfo.com/company.do?uid=1100"
-      }
-     ],
-     "count_12m": null,
-     "url": "https://sns.sseinfo.com/company.do?uid=1100"
-    },
-    "_meta": {
-     "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
-     "fetched_at": "2026-12-22T11:36:21+08:00",
-     "errors": {}
-    },
-    "_extras": {
-     "announcements": {
-      "fetched_at": "2026-12-16T10:55:09+08:00",
-      "error": null
-     },
-     "qa": {
-      "fetched_at": "2026-12-16T10:55:12+08:00",
-      "error": null
-     }
     }
    }
   },
@@ -4597,489 +5080,6 @@
      "sources": [
       "https://static.cninfo.com.cn/finalpage/2026-03-31/1225060421.PDF"
      ]
-    }
-   }
-  },
-  "002050.SZ": {
-   "status": "auto_profile",
-   "profile": {
-    "identity": {
-     "code": "002050",
-     "exchange": "SZ",
-     "board": "主板",
-     "name_full": "浙江三花智能控制股份有限公司",
-     "name_abbr": "三花智控",
-     "aliases": [],
-     "name_en": "Zhejiang Sanhua Intelligent Controls Co.,Ltd.",
-     "former_names": [
-      "三花股份→G三花→三花股份"
-     ],
-     "industry_sw1": "家用电器",
-     "industry_sw2": "家电零部件Ⅱ",
-     "list_date": "2005-06-07",
-     "found_date": "1994-09-10",
-     "province": "浙江",
-     "city": null,
-     "website": "www.zjshc.com",
-     "chairman": "张亚波",
-     "employees": 19090,
-     "business_summary": "家用电器研发",
-     "profile": "浙江三花智能控制股份有限公司坚持“专注领先、创新超越”的经营战略,以热泵技术和热管理系统产品的研究与应用为核心,专注于冷热转换、温度智能控制的环境热管理解决方案开发,致力于建筑暖通、电器设备和新能源汽车热管理领域的专业化经营。公司业务主要分为制冷空调电器零部件业务和汽车零部件业务。制冷空调电器零部件业务致力于建筑暖通、电器设备专业化经营,主要产品包括四通换向阀、电子膨胀阀、电磁阀、微通道换热器、Omega泵等,广泛应用于空调、冰箱、冷链物流、洗碗机等领域;汽车零部件业务专注于汽车热管理领域的深入研究,主要产品包括冷媒阀、换热器、泵类、水阀,以及新能源车热管理集成组件等,广泛应用于新能源汽车和传统燃油车。",
-     "st_status": null,
-     "audit_opinion": null
-    },
-    "financials": {
-     "unit": "CNY",
-     "annual": [
-      {
-       "fiscal_year": 2021,
-       "report_date": "2021-12-31",
-       "revenue": 16020809806.0,
-       "revenue_yoy": 32.3,
-       "net_profit": 1684044407.0,
-       "net_profit_yoy": 15.18,
-       "net_profit_deducted": 1487491274.0,
-       "gross_margin": 25.68,
-       "net_margin": 10.64,
-       "eps": 0.47,
-       "bvps": 2.99,
-       "roe": 15.98,
-       "roa": 8.39,
-       "debt_ratio": 52.36,
-       "total_liab": 12367376151.0,
-       "total_assets": 23619893337,
-       "ocf_to_np": null,
-       "ocf": 1555819103.29
-      },
-      {
-       "fiscal_year": 2022,
-       "report_date": "2022-12-31",
-       "revenue": 21347549741.0,
-       "revenue_yoy": 33.25,
-       "net_profit": 2573344180.0,
-       "net_profit_yoy": 52.81,
-       "net_profit_deducted": 2291450453.0,
-       "gross_margin": 26.08,
-       "net_margin": 12.22,
-       "eps": 0.72,
-       "bvps": 3.49,
-       "roe": 21.38,
-       "roa": 10.11,
-       "debt_ratio": 53.08,
-       "total_liab": 14841913965.0,
-       "total_assets": 27961405360,
-       "ocf_to_np": null,
-       "ocf": 2509666490.56
-      },
-      {
-       "fiscal_year": 2023,
-       "report_date": "2023-12-31",
-       "revenue": 24557802067.0,
-       "revenue_yoy": 15.04,
-       "net_profit": 2920992940.0,
-       "net_profit_yoy": 13.51,
-       "net_profit_deducted": 2917029188.0,
-       "gross_margin": 27.62,
-       "net_margin": 11.95,
-       "eps": 0.81,
-       "bvps": 4.79,
-       "roe": 19.18,
-       "roa": 9.8,
-       "debt_ratio": 43.36,
-       "total_liab": 13826877149.0,
-       "total_assets": 31888554310,
-       "ocf_to_np": null,
-       "ocf": 3723964354.63
-      },
-      {
-       "fiscal_year": 2024,
-       "report_date": "2024-12-31",
-       "revenue": 27947164516.0,
-       "revenue_yoy": 13.8,
-       "net_profit": 3099165128.0,
-       "net_profit_yoy": 6.1,
-       "net_profit_deducted": 3117935213.0,
-       "gross_margin": 27.47,
-       "net_margin": 11.13,
-       "eps": 0.84,
-       "bvps": 5.17,
-       "roe": 16.77,
-       "roa": 9.12,
-       "debt_ratio": 46.31,
-       "total_liab": 16835104903.0,
-       "total_assets": 36353066083,
-       "ocf_to_np": null,
-       "ocf": 4366630948.36
-      },
-      {
-       "fiscal_year": 2025,
-       "report_date": "2025-12-31",
-       "revenue": 31011744510.0,
-       "revenue_yoy": 10.97,
-       "net_profit": 4062891412.0,
-       "net_profit_yoy": 31.1,
-       "net_profit_deducted": 3958316943.0,
-       "gross_margin": 28.78,
-       "net_margin": 13.24,
-       "eps": 1.03,
-       "bvps": 7.54,
-       "roe": 15.8,
-       "roa": 9.58,
-       "debt_ratio": 35.15,
-       "total_liab": 17365901101.0,
-       "total_assets": 49405124043,
-       "ocf_to_np": null,
-       "ocf": 5090762717.98
-      }
-     ],
-     "latest": {
-      "report_period": "2026-09-30",
-      "report_type": "2026年三季报",
-      "revenue": 25273510066.0,
-      "revenue_yoy": 5.18,
-      "net_profit": 3067294321.0,
-      "net_profit_yoy": -5.4,
-      "net_profit_deducted": 3165788315.0,
-      "gross_margin": 28.34,
-      "net_margin": 12.41,
-      "eps": 0.73,
-      "roe": 9.38,
-      "debt_ratio": 35.29,
-      "ocf": 3748978408.12
-     },
-     "derived": {
-      "revenue_cagr_3y": 13.26,
-      "net_profit_cagr_3y": 16.44,
-      "receivables_to_revenue": null,
-      "goodwill_to_equity": null
-     }
-    },
-    "shareholders": {
-     "controller": "张亚波,张道才,张少波",
-     "controlling_shareholder": null,
-     "controlling_ratio": null,
-     "top10": [
-      {
-       "rank": 1,
-       "name": "三花控股集团有限公司",
-       "hold_num": 948487077.0,
-       "hold_ratio": 22.54,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 2,
-       "name": "浙江三花绿能实业集团有限公司",
-       "hold_num": 664375189.0,
-       "hold_ratio": 15.79,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 3,
-       "name": "HKSCC NOMINEES LIMITED",
-       "hold_num": 476521888.0,
-       "hold_ratio": 11.32,
-       "hold_num_change": 100.0
-      },
-      {
-       "rank": 4,
-       "name": "香港中央结算有限公司",
-       "hold_num": 81040230.0,
-       "hold_ratio": 1.93,
-       "hold_num_change": -8480654.0
-      },
-      {
-       "rank": 5,
-       "name": "兴业银行股份有限公司-华夏中证机器人交易型开放式指数证券投资基金",
-       "hold_num": 40169704.0,
-       "hold_ratio": 0.95,
-       "hold_num_change": 380100.0
-      },
-      {
-       "rank": 6,
-       "name": "张亚波",
-       "hold_num": 29268200.0,
-       "hold_ratio": 0.7,
-       "hold_num_change": 0
-      },
-      {
-       "rank": 7,
-       "name": "全国社保基金一零四组合",
-       "hold_num": 21007530.0,
-       "hold_ratio": 0.5,
-       "hold_num_change": null
-      },
-      {
-       "rank": 8,
-       "name": "国泰海通证券股份有限公司-天弘中证机器人交易型开放式指数证券投资基金",
-       "hold_num": 13951030.0,
-       "hold_ratio": 0.33,
-       "hold_num_change": 231807.0
-      },
-      {
-       "rank": 9,
-       "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
-       "hold_num": 12874572.0,
-       "hold_ratio": 0.31,
-       "hold_num_change": 681400.0
-      },
-      {
-       "rank": 10,
-       "name": "中国建设银行股份有限公司-易方达国证机器人产业交易型开放式指数证券投资基金",
-       "hold_num": 12550890.0,
-       "hold_ratio": 0.3,
-       "hold_num_change": -842128.0
-      }
-     ],
-     "top10_date": "2026-09-30",
-     "holder_num": 585065.0,
-     "holder_num_change_pct": -6.78,
-     "holder_num_date": "2026-09-30",
-     "inst_hold_ratio": null,
-     "northbound_ratio": 1.93,
-     "executives": [
-      {
-       "name": "张亚波",
-       "title": "董事长",
-       "pay": null
-      },
-      {
-       "name": "王大勇",
-       "title": "总经理",
-       "pay": null
-      },
-      {
-       "name": "李智密",
-       "title": "董事会秘书",
-       "pay": null
-      }
-     ],
-     "pledge_ratio_total": null,
-     "unlock_12m": []
-    },
-    "dividends": {
-     "annual": [
-      {
-       "fiscal_year": 2021,
-       "dps_pretax": 0.15,
-       "total_amount": 538664896.2,
-       "payout_ratio": 31.99,
-       "dividend_yield": null,
-       "ex_date": "2022-05-11"
-      },
-      {
-       "fiscal_year": 2022,
-       "dps_pretax": 0.3,
-       "total_amount": 1077259785.0,
-       "payout_ratio": 41.86,
-       "dividend_yield": null,
-       "ex_date": "2023-06-09"
-      },
-      {
-       "fiscal_year": 2023,
-       "dps_pretax": 0.3,
-       "total_amount": 1119784660.5,
-       "payout_ratio": 38.34,
-       "dividend_yield": null,
-       "ex_date": "2024-06-13"
-      },
-      {
-       "fiscal_year": 2024,
-       "dps_pretax": 0.35,
-       "total_amount": 1306336337.25,
-       "payout_ratio": 42.15,
-       "dividend_yield": null,
-       "ex_date": "2025-05-22"
-      },
-      {
-       "fiscal_year": 2025,
-       "dps_pretax": 0.4,
-       "total_amount": 1683205574.0,
-       "payout_ratio": 41.43,
-       "dividend_yield": null,
-       "ex_date": "2026-07-15"
-      }
-     ],
-     "consecutive_years": 6,
-     "cum_dividend_5y": 5725251252.95,
-     "cum_netprofit_5y": 14340438067.0,
-     "payout_5y": 39.92,
-     "buyback_3y": null
-    },
-    "peers": {
-     "peer_codes": [],
-     "segments": [
-      {
-       "name": "制冷空调电器零部件",
-       "revenue": 18584743718.09,
-       "ratio": 59.93,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "汽车零部件",
-       "revenue": 12427000792.18,
-       "ratio": 40.07,
-       "type": "product",
-       "period": "2025年报"
-      },
-      {
-       "name": "国内销售",
-       "revenue": 17688255578.87,
-       "ratio": 57.04,
-       "type": "region",
-       "period": "2025年报"
-      },
-      {
-       "name": "国外销售",
-       "revenue": 13323488931.4,
-       "ratio": 42.96,
-       "type": "region",
-       "period": "2025年报"
-      }
-     ]
-    },
-    "announcements": {
-     "items": [
-      {
-       "title": "H股公告-翌日披露报表",
-       "date": "2026-10-30",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645107.PDF"
-      },
-      {
-       "title": "关于调整公司2026年度日常关联交易预计的公告",
-       "date": "2026-10-29",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637001.PDF"
-      },
-      {
-       "title": "第八届董事会第二十四次会议决议公告",
-       "date": "2026-10-29",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637000.PDF"
-      },
-      {
-       "title": "2026年三季度报告",
-       "date": "2026-10-29",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636998.PDF"
-      },
-      {
-       "title": "关于变更公司财务总监的公告",
-       "date": "2026-10-23",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615987.PDF"
-      },
-      {
-       "title": "第八届董事会第二十三次临时会议决议公告",
-       "date": "2026-10-23",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615986.PDF"
-      },
-      {
-       "title": "H股公告-董事会会议召开日期",
-       "date": "2026-10-16",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607250.PDF"
-      },
-      {
-       "title": "关于回购公司A股股份的进展公告",
-       "date": "2026-10-16",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607208.PDF"
-      },
-      {
-       "title": "H股公告-翌日披露报表",
-       "date": "2026-10-14",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603806.PDF"
-      },
-      {
-       "title": "H股公告-截至2026年9月30日止之股份发行人的证券变动月报表",
-       "date": "2026-10-09",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225597828.PDF"
-      },
-      {
-       "title": "关于回购公司A股股份的进展公告",
-       "date": "2026-10-09",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225597549.PDF"
-      },
-      {
-       "title": "北京市中伦律师事务所关于浙江三花智能控制股份有限公司2024年股票增值权激励计划调整行权价格的法律意见书",
-       "date": "2026-09-22",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575624.PDF"
-      },
-      {
-       "title": "董事会薪酬与考核委员会关于公司股权激励相关事项的核查意见",
-       "date": "2026-09-22",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575623.PDF"
-      },
-      {
-       "title": "北京市中伦律师事务所关于浙江三花智能控制股份有限公司2024年限制性股票激励计划调整回购价格的法律意见书",
-       "date": "2026-09-22",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575622.PDF"
-      },
-      {
-       "title": "关于2024年限制性股票激励计划调整回购价格的公告",
-       "date": "2026-09-22",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575621.PDF"
-      },
-      {
-       "title": "关于2024年股票增值权激励计划调整行权价格的公告",
-       "date": "2026-09-22",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575620.PDF"
-      },
-      {
-       "title": "第八届董事会第二十二次临时会议决议公告",
-       "date": "2026-09-22",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575619.PDF"
-      },
-      {
-       "title": "关于调整回购A股股份价格上限的公告",
-       "date": "2026-09-22",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575490.PDF"
-      },
-      {
-       "title": "2026年中期A股权益分派实施公告",
-       "date": "2026-09-22",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575489.PDF"
-      },
-      {
-       "title": "公司章程（2026年9月）",
-       "date": "2026-09-16",
-       "type": null,
-       "url": "https://static.cninfo.com.cn/finalpage/2026-09-16/1225566907.PDF"
-      }
-     ],
-     "count_12m": 188
-    },
-    "qa": {
-     "items": []
-    },
-    "_meta": {
-     "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
-     "fetched_at": "2026-12-21T15:11:09+08:00",
-     "errors": {}
-    },
-    "_extras": {
-     "announcements": {
-      "fetched_at": "2026-10-30T00:01:03+08:00",
-      "error": null
-     },
-     "qa": {
-      "fetched_at": null,
-      "error": "Unsupported 互动易需要巨潮 orgId"
-     }
     }
    }
   }
