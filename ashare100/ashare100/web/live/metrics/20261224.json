@@ -1,8 +1,8 @@
 {
  "meta": {
   "quote_date": "2026-12-24",
-  "generated_at": "2026-12-24T18:57:56+08:00",
-  "snapshot_generated_at": "2026-12-24T18:52:23+08:00",
+  "generated_at": "2026-12-24T22:53:39+08:00",
+  "snapshot_generated_at": "2026-12-24T22:48:27+08:00",
   "sources": {
    "kline": "腾讯前复权日 K",
    "dividends": "东方财富数据中心分红明细"
@@ -974,7 +974,7 @@
    "return_1y": -46.33,
    "return_3y": 199.76,
    "high_52w": 33.19,
-   "low_52w": 12.03,
+   "low_52w": 11.99,
    "dividend_yield": 2.03,
    "dps_fiscal_year": 2025,
    "dps_pretax": 0.25
