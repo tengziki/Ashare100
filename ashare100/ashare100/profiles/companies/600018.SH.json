@@ -22,7 +22,7 @@
   "business_summary": "国内外货物装卸、储存、中转和水陆运输",
   "profile": "上海国际港务(集团)股份有限公司(简称:“上港集团”,英语简称:“SIPG”,股票代码600018)是上海港公共码头运营商,2006年10月26日在上交所上市,成为全国首家整体上市的港口股份制企业。上港集团主营业务分四大板块,即:集装箱码头业务、散杂货码头业务、港口物流业务和港口服务业务,目前已形成了包括码头装卸、仓储堆存、航运、陆运、代理等服务在内的港口物流产业链。公司上海地区下辖分公司11家及内设机构2家,二级(全资及控股)子公司34家、参股企业22家。2024年上海港(公司母港)集装箱吞吐量5150.6万TEU,连续第十五年位居全球首位。",
   "st_status": null,
-  "audit_opinion": null
+  "audit_opinion": "标准无保留意见"
  },
  "financials": {
   "unit": "CNY",
@@ -384,15 +384,181 @@
   ]
  },
  "announcements": {
-  "items": [],
-  "count_12m": null
+  "items": [
+   {
+    "title": "上港集团关于公司董事、总裁离任暨董事长代行总裁职责的公告",
+    "date": "2026-12-24",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740069.PDF"
+   },
+   {
+    "title": "上港集团第三届董事会第七十二次会议决议公告",
+    "date": "2026-12-23",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225737904.PDF"
+   },
+   {
+    "title": "上港集团关于控股子公司对外出借资金的进展公告",
+    "date": "2026-12-23",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225737880.PDF"
+   },
+   {
+    "title": "上港集团2026年11月份主要生产数据提示性公告",
+    "date": "2026-12-08",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712316.PDF"
+   },
+   {
+    "title": "上港集团关于控股子公司对外出借资金的进展公告",
+    "date": "2026-11-26",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225687352.PDF"
+   },
+   {
+    "title": "上港集团2026年10月份主要生产数据提示性公告",
+    "date": "2026-11-06",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225659755.PDF"
+   },
+   {
+    "title": "上港集团关于召开2026年第三季度业绩说明会的公告",
+    "date": "2026-11-06",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225659754.PDF"
+   },
+   {
+    "title": "上港集团2026年第三季度报告",
+    "date": "2026-10-30",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639825.PDF"
+   },
+   {
+    "title": "上港集团第三届董事会第七十一次会议决议公告",
+    "date": "2026-10-30",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639815.PDF"
+   },
+   {
+    "title": "上港集团估值提升计划公告",
+    "date": "2026-10-30",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639811.PDF"
+   },
+   {
+    "title": "上港集团关于部分A股限制性股票回购注销实施公告",
+    "date": "2026-10-28",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631366.PDF"
+   },
+   {
+    "title": "北京观韬（上海）律师事务所关于上港集团部分A股限制性股票回购注销实施事宜之法律意见书",
+    "date": "2026-10-28",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631363.PDF"
+   },
+   {
+    "title": "上港集团关于控股子公司对外出借资金的进展公告",
+    "date": "2026-10-15",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604275.PDF"
+   },
+   {
+    "title": "上港集团2026年9月份主要生产数据提示性公告",
+    "date": "2026-10-10",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-10/1225599803.PDF"
+   },
+   {
+    "title": "上港集团2026年半年度权益分派实施公告",
+    "date": "2026-09-30",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225586849.PDF"
+   },
+   {
+    "title": "上港集团关于控股子公司对外出借资金的进展公告",
+    "date": "2026-09-15",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-15/1225562209.PDF"
+   },
+   {
+    "title": "上港集团关于参加2026年上海辖区上市公司集体接待日暨中报业绩说明会的公告",
+    "date": "2026-09-08",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-08/1225551735.PDF"
+   },
+   {
+    "title": "上港集团2026年8月份主要生产数据提示性公告",
+    "date": "2026-09-08",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-08/1225551731.PDF"
+   },
+   {
+    "title": "上港集团第三届董事会第七十次会议决议公告",
+    "date": "2026-09-04",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-04/1225545578.PDF"
+   },
+   {
+    "title": "上港集团关于2026年度第十期、第十一期中期票据发行的公告",
+    "date": "2026-08-29",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225523651.PDF"
+   }
+  ],
+  "count_12m": 109
  },
  "qa": {
-  "items": []
+  "items": [
+   {
+    "question": "天天借钱给别人，什么考虑提高股东受益，为什么不提高分红",
+    "answer": "尊敬的投资者，您好。为盘活公司下属控股子公司存量资金，提高资金利用率，公司下属控股子公司按照持股比例向各股东（包括本公司）或其指定的境内关联企业或拥有控制权的子公司提供同等条件下的资金出借。公司高度重视投资者回报，实施持续稳定的现金分红，坚持稳健经营，努力争取经营业绩的可持续增长，以长期、稳定、优良的业绩回报投资者。感谢您对公司的关注，敬请注意投资风险。",
+    "ask_date": "2026-12-22",
+    "answer_date": "2026-12-23",
+    "source": "sse_e",
+    "url": "https://sns.sseinfo.com/company.do?uid=18"
+   },
+   {
+    "question": "董秘您好：请问洋山四期在智能堆场及全流程协同方面的经验，公司目前是否已逐步推广到盛东、冠东、振东、浦东、沪东等既有传统码头？效果如何？",
+    "answer": "尊敬的投资者，您好。当前，航运业数字化、智能化、绿色化转型加速推进，港口自动化水平已成为核心竞争力的标志。为培育新质生产力、巩固全球领先地位，基于近年来开展的传统集装箱码头自动化升级改造相关的一系列创新研究成果，公司所属各家传统集装箱码头正在按统一部署，科学有序地实施自动化改造。感谢您对公司的关注，敬请注意投资风险。",
+    "ask_date": "2026-12-18",
+    "answer_date": "2026-12-23",
+    "source": "sse_e",
+    "url": "https://sns.sseinfo.com/company.do?uid=18"
+   },
+   {
+    "question": "董秘好，请问目前4个2万吨的泊位的小洋山北西1区，在满负荷的情况下，能靠泊多少类似集海之星体量的集装箱船？",
+    "answer": "尊敬的投资者，您好。小洋山北作业区西I段于今年12月10日正式投产，拥有4个2万吨级泊位，可同时靠泊5-6条江海直达船型船舶。感谢您对公司的关注，敬请注意投资风险。",
+    "ask_date": "2026-12-16",
+    "answer_date": "2026-12-23",
+    "source": "sse_e",
+    "url": "https://sns.sseinfo.com/company.do?uid=18"
+   },
+   {
+    "question": "董秘您好，2026半年报在建工程余额合计132.64亿元，较期初113.25亿元增长17.12%。碧湾APP分析，增量主要来自小洋山北作业区集装箱码头及配套工程，该项目期末余额99.77亿元、进度19.45%，是现阶段投入体量最大项目；罗泾港区改造二期进度61.14%，同样为重点在建项目。请问公司小洋山北项目预计投产时间，投产后对公司集装箱吞吐能力的提升预期如何？",
+    "answer": "尊敬的投资者，您好。小洋山北作业区全面建成后预计将新增年通过能力约1160万标准箱，目前公司正积极推进小洋山北作业区项目西1区于今年年底全面建成。有关公司重点工程建设项目，具体请关注公司发布的定期报告中的相关内容。感谢您对公司的关注，敬请注意投资风险。",
+    "ask_date": "2026-11-27",
+    "answer_date": "2026-12-04",
+    "source": "sse_e",
+    "url": "https://sns.sseinfo.com/company.do?uid=18"
+   }
+  ],
+  "count_12m": null,
+  "url": "https://sns.sseinfo.com/company.do?uid=18"
  },
  "_meta": {
   "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
   "fetched_at": "2026-12-24T11:36:09+08:00",
   "errors": {}
+ },
+ "_extras": {
+  "announcements": {
+   "fetched_at": "2026-12-24T15:11:10+08:00",
+   "error": null
+  },
+  "qa": {
+   "fetched_at": "2026-12-24T15:11:18+08:00",
+   "error": null
+  }
  }
 }

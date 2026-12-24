@@ -1,0 +1,576 @@
+{
+ "identity": {
+  "code": "600018",
+  "exchange": "SH",
+  "board": "主板",
+  "name_full": "上海国际港务(集团)股份有限公司",
+  "name_abbr": "上港集团",
+  "aliases": [],
+  "name_en": "Shanghai International Port (Group) Co.,Ltd.",
+  "former_names": [
+   "上港集箱→G上港→上港集箱"
+  ],
+  "industry_sw1": "交通运输",
+  "industry_sw2": "航运港口",
+  "list_date": "2006-10-26",
+  "found_date": "1988-10-21",
+  "province": "上海",
+  "city": null,
+  "website": "www.portshanghai.com.cn",
+  "chairman": "于福林",
+  "employees": 13046,
+  "business_summary": "国内外货物装卸、储存、中转和水陆运输",
+  "profile": "上海国际港务(集团)股份有限公司(简称:“上港集团”,英语简称:“SIPG”,股票代码600018)是上海港公共码头运营商,2006年10月26日在上交所上市,成为全国首家整体上市的港口股份制企业。上港集团主营业务分四大板块,即:集装箱码头业务、散杂货码头业务、港口物流业务和港口服务业务,目前已形成了包括码头装卸、仓储堆存、航运、陆运、代理等服务在内的港口物流产业链。公司上海地区下辖分公司11家及内设机构2家,二级(全资及控股)子公司34家、参股企业22家。2024年上海港(公司母港)集装箱吞吐量5150.6万TEU,连续第十五年位居全球首位。",
+  "st_status": null,
+  "audit_opinion": "标准无保留意见"
+ },
+ "financials": {
+  "unit": "CNY",
+  "annual": [
+   {
+    "fiscal_year": 2021,
+    "report_date": "2021-12-31",
+    "revenue": 34288697334.0,
+    "revenue_yoy": 31.28,
+    "net_profit": 14682049061.0,
+    "net_profit_yoy": 76.74,
+    "net_profit_deducted": 13650076755.0,
+    "gross_margin": 40.71,
+    "net_margin": 45.15,
+    "eps": 0.634,
+    "bvps": 4.29,
+    "roe": 15.81,
+    "roa": 9.48,
+    "debt_ratio": 36.88,
+    "total_liab": 62981849267.0,
+    "total_assets": 170775079357,
+    "ocf_to_np": null,
+    "ocf": 13514651397.77
+   },
+   {
+    "fiscal_year": 2022,
+    "report_date": "2022-12-31",
+    "revenue": 37279806724.0,
+    "revenue_yoy": 8.72,
+    "net_profit": 17223915521.0,
+    "net_profit_yoy": 17.31,
+    "net_profit_deducted": 16883965025.0,
+    "gross_margin": 37.81,
+    "net_margin": 48.04,
+    "eps": 0.742,
+    "bvps": 4.82,
+    "roe": 16.25,
+    "roa": 10.16,
+    "debt_ratio": 33.35,
+    "total_liab": 60634657167.0,
+    "total_assets": 181813064969,
+    "ocf_to_np": null,
+    "ocf": 13793491937.04
+   },
+   {
+    "fiscal_year": 2023,
+    "report_date": "2023-12-31",
+    "revenue": 37551570006.0,
+    "revenue_yoy": 0.73,
+    "net_profit": 13203137529.0,
+    "net_profit_yoy": -23.34,
+    "net_profit_deducted": 12569819846.0,
+    "gross_margin": 37.4,
+    "net_margin": 37.3,
+    "eps": 0.569,
+    "bvps": 5.29,
+    "roe": 11.25,
+    "roa": 7.27,
+    "debt_ratio": 33.1,
+    "total_liab": 67389102866.0,
+    "total_assets": 203592455789,
+    "ocf_to_np": null,
+    "ocf": 13414585346.32
+   },
+   {
+    "fiscal_year": 2024,
+    "report_date": "2024-12-31",
+    "revenue": 38116972286.0,
+    "revenue_yoy": 1.51,
+    "net_profit": 14954353821.0,
+    "net_profit_yoy": 13.26,
+    "net_profit_deducted": 13277027737.0,
+    "gross_margin": 35.5,
+    "net_margin": 42.14,
+    "eps": 0.644,
+    "bvps": 5.73,
+    "roe": 11.67,
+    "roa": 7.73,
+    "debt_ratio": 30.49,
+    "total_liab": 64646735983.0,
+    "total_assets": 212026028150,
+    "ocf_to_np": null,
+    "ocf": 9221353632.25
+   },
+   {
+    "fiscal_year": 2025,
+    "report_date": "2025-12-31",
+    "revenue": 39611497352.0,
+    "revenue_yoy": 3.92,
+    "net_profit": 13564589175.0,
+    "net_profit_yoy": -9.29,
+    "net_profit_deducted": 12201008972.0,
+    "gross_margin": 36.12,
+    "net_margin": 37.75,
+    "eps": 0.584,
+    "bvps": 6.05,
+    "roe": 9.88,
+    "roa": 6.89,
+    "debt_ratio": 29.68,
+    "total_liab": 65804035282.0,
+    "total_assets": 221711709171,
+    "ocf_to_np": null,
+    "ocf": 11803101933.55
+   }
+  ],
+  "latest": {
+   "report_period": "2026-09-30",
+   "report_type": "2026年三季报",
+   "revenue": 32836451704.0,
+   "revenue_yoy": 9.64,
+   "net_profit": 13085090998.0,
+   "net_profit_yoy": 16.08,
+   "net_profit_deducted": 11903213580.0,
+   "gross_margin": 35.74,
+   "net_margin": 44.07,
+   "eps": 0.563,
+   "roe": 8.95,
+   "debt_ratio": 31.63,
+   "ocf": 10693830288.66
+  },
+  "derived": {
+   "revenue_cagr_3y": 2.04,
+   "net_profit_cagr_3y": -7.65,
+   "receivables_to_revenue": null,
+   "goodwill_to_equity": null
+  }
+ },
+ "shareholders": {
+  "controller": "上海市国有资产监督管理委员会",
+  "controlling_shareholder": null,
+  "controlling_ratio": null,
+  "top10": [
+   {
+    "rank": 1,
+    "name": "上海国有资本投资有限公司",
+    "hold_num": 6590134081.0,
+    "hold_ratio": 28.31,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 2,
+    "name": "亚吉投资有限公司",
+    "hold_num": 6531312845.0,
+    "hold_ratio": 28.06,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 3,
+    "name": "中远海运控股股份有限公司",
+    "hold_num": 3620549712.0,
+    "hold_ratio": 15.55,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 4,
+    "name": "上海久事(集团)有限公司",
+    "hold_num": 1557116163.0,
+    "hold_ratio": 6.69,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 5,
+    "name": "上海城投(集团)有限公司",
+    "hold_num": 975471600.0,
+    "hold_ratio": 4.19,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 6,
+    "name": "上海同盛投资(集团)有限公司",
+    "hold_num": 726720109.0,
+    "hold_ratio": 3.12,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 7,
+    "name": "香港中央结算有限公司",
+    "hold_num": 262456112.0,
+    "hold_ratio": 1.13,
+    "hold_num_change": 121576534.0
+   },
+   {
+    "rank": 8,
+    "name": "上海国际集团有限公司",
+    "hold_num": 251493723.0,
+    "hold_ratio": 1.08,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 9,
+    "name": "上海国有资产经营有限公司",
+    "hold_num": 172814922.0,
+    "hold_ratio": 0.74,
+    "hold_num_change": 0
+   },
+   {
+    "rank": 10,
+    "name": "张根生",
+    "hold_num": 63632600.0,
+    "hold_ratio": 0.27,
+    "hold_num_change": -3776900.0
+   }
+  ],
+  "top10_date": "2026-09-30",
+  "holder_num": 144151.0,
+  "holder_num_change_pct": -10.95,
+  "holder_num_date": "2026-09-30",
+  "inst_hold_ratio": null,
+  "northbound_ratio": 1.13,
+  "executives": [
+   {
+    "name": "于福林",
+    "title": "董事长",
+    "pay": null
+   },
+   {
+    "name": "于福林(代)",
+    "title": "总经理",
+    "pay": null
+   },
+   {
+    "name": "杨智勇",
+    "title": "董事会秘书",
+    "pay": null
+   }
+  ],
+  "pledge_ratio_total": null,
+  "unlock_12m": []
+ },
+ "dividends": {
+  "annual": [
+   {
+    "fiscal_year": 2021,
+    "dps_pretax": 0.19,
+    "total_amount": 4423056136.71,
+    "payout_ratio": 30.13,
+    "dividend_yield": null,
+    "ex_date": "2022-08-19"
+   },
+   {
+    "fiscal_year": 2022,
+    "dps_pretax": 0.14,
+    "total_amount": 3259780265.0,
+    "payout_ratio": 18.93,
+    "dividend_yield": null,
+    "ex_date": "2023-08-11"
+   },
+   {
+    "fiscal_year": 2023,
+    "dps_pretax": 0.172,
+    "total_amount": 4004872897.0,
+    "payout_ratio": 30.33,
+    "dividend_yield": null,
+    "ex_date": "2024-05-15"
+   },
+   {
+    "fiscal_year": 2024,
+    "dps_pretax": 0.195,
+    "total_amount": 4539866226.09,
+    "payout_ratio": 30.36,
+    "dividend_yield": null,
+    "ex_date": "2025-07-17"
+   },
+   {
+    "fiscal_year": 2025,
+    "dps_pretax": 0.195,
+    "total_amount": 4539592298.28,
+    "payout_ratio": 33.47,
+    "dividend_yield": null,
+    "ex_date": "2026-07-23"
+   }
+  ],
+  "consecutive_years": 6,
+  "cum_dividend_5y": 20767167823.08,
+  "cum_netprofit_5y": 73628045107.0,
+  "payout_5y": 28.21,
+  "buyback_3y": null
+ },
+ "peers": {
+  "peer_codes": [],
+  "segments": [
+   {
+    "name": "集装箱板块",
+    "revenue": 17335387241.7,
+    "ratio": 43.76,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "港口物流板块",
+    "revenue": 14434866466.79,
+    "ratio": 36.44,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "港口服务板块",
+    "revenue": 7245370144.71,
+    "ratio": 18.29,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "其他板块",
+    "revenue": 1858834784.17,
+    "ratio": 4.69,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "散杂货板块",
+    "revenue": 1634605977.53,
+    "ratio": 4.13,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "其他(补充)",
+    "revenue": 1251236810.12,
+    "ratio": 3.16,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "其中:租赁业务",
+    "revenue": 849526000.2,
+    "ratio": 2.14,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "其中:其他",
+    "revenue": 401710809.92,
+    "ratio": 1.01,
+    "type": "product",
+    "period": "2025年报"
+   },
+   {
+    "name": "国内",
+    "revenue": 37507470224.24,
+    "ratio": 94.69,
+    "type": "region",
+    "period": "2025年报"
+   },
+   {
+    "name": "其他(补充)",
+    "revenue": 1251236810.12,
+    "ratio": 3.16,
+    "type": "region",
+    "period": "2025年报"
+   },
+   {
+    "name": "国外",
+    "revenue": 852790317.17,
+    "ratio": 2.15,
+    "type": "region",
+    "period": "2025年报"
+   }
+  ]
+ },
+ "announcements": {
+  "items": [
+   {
+    "title": "上港集团关于公司董事、总裁离任暨董事长代行总裁职责的公告",
+    "date": "2026-12-24",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-24/1225740069.PDF"
+   },
+   {
+    "title": "上港集团第三届董事会第七十二次会议决议公告",
+    "date": "2026-12-23",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225737904.PDF"
+   },
+   {
+    "title": "上港集团关于控股子公司对外出借资金的进展公告",
+    "date": "2026-12-23",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225737880.PDF"
+   },
+   {
+    "title": "上港集团2026年11月份主要生产数据提示性公告",
+    "date": "2026-12-08",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-12-08/1225712316.PDF"
+   },
+   {
+    "title": "上港集团关于控股子公司对外出借资金的进展公告",
+    "date": "2026-11-26",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-11-26/1225687352.PDF"
+   },
+   {
+    "title": "上港集团2026年10月份主要生产数据提示性公告",
+    "date": "2026-11-06",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225659755.PDF"
+   },
+   {
+    "title": "上港集团关于召开2026年第三季度业绩说明会的公告",
+    "date": "2026-11-06",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-11-06/1225659754.PDF"
+   },
+   {
+    "title": "上港集团2026年第三季度报告",
+    "date": "2026-10-30",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639825.PDF"
+   },
+   {
+    "title": "上港集团第三届董事会第七十一次会议决议公告",
+    "date": "2026-10-30",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639815.PDF"
+   },
+   {
+    "title": "上港集团估值提升计划公告",
+    "date": "2026-10-30",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225639811.PDF"
+   },
+   {
+    "title": "上港集团关于部分A股限制性股票回购注销实施公告",
+    "date": "2026-10-28",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631366.PDF"
+   },
+   {
+    "title": "北京观韬（上海）律师事务所关于上港集团部分A股限制性股票回购注销实施事宜之法律意见书",
+    "date": "2026-10-28",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-28/1225631363.PDF"
+   },
+   {
+    "title": "上港集团关于控股子公司对外出借资金的进展公告",
+    "date": "2026-10-15",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-15/1225604275.PDF"
+   },
+   {
+    "title": "上港集团2026年9月份主要生产数据提示性公告",
+    "date": "2026-10-10",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-10-10/1225599803.PDF"
+   },
+   {
+    "title": "上港集团2026年半年度权益分派实施公告",
+    "date": "2026-09-30",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-30/1225586849.PDF"
+   },
+   {
+    "title": "上港集团关于控股子公司对外出借资金的进展公告",
+    "date": "2026-09-15",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-15/1225562209.PDF"
+   },
+   {
+    "title": "上港集团关于参加2026年上海辖区上市公司集体接待日暨中报业绩说明会的公告",
+    "date": "2026-09-08",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-08/1225551735.PDF"
+   },
+   {
+    "title": "上港集团2026年8月份主要生产数据提示性公告",
+    "date": "2026-09-08",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-08/1225551731.PDF"
+   },
+   {
+    "title": "上港集团第三届董事会第七十次会议决议公告",
+    "date": "2026-09-04",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-09-04/1225545578.PDF"
+   },
+   {
+    "title": "上港集团关于2026年度第十期、第十一期中期票据发行的公告",
+    "date": "2026-08-29",
+    "type": null,
+    "url": "https://static.cninfo.com.cn/finalpage/2026-08-29/1225523651.PDF"
+   }
+  ],
+  "count_12m": 109
+ },
+ "qa": {
+  "items": [
+   {
+    "question": "天天借钱给别人，什么考虑提高股东受益，为什么不提高分红",
+    "answer": "尊敬的投资者，您好。为盘活公司下属控股子公司存量资金，提高资金利用率，公司下属控股子公司按照持股比例向各股东（包括本公司）或其指定的境内关联企业或拥有控制权的子公司提供同等条件下的资金出借。公司高度重视投资者回报，实施持续稳定的现金分红，坚持稳健经营，努力争取经营业绩的可持续增长，以长期、稳定、优良的业绩回报投资者。感谢您对公司的关注，敬请注意投资风险。",
+    "ask_date": "2026-12-22",
+    "answer_date": "2026-12-23",
+    "source": "sse_e",
+    "url": "https://sns.sseinfo.com/company.do?uid=18"
+   },
+   {
+    "question": "董秘您好：请问洋山四期在智能堆场及全流程协同方面的经验，公司目前是否已逐步推广到盛东、冠东、振东、浦东、沪东等既有传统码头？效果如何？",
+    "answer": "尊敬的投资者，您好。当前，航运业数字化、智能化、绿色化转型加速推进，港口自动化水平已成为核心竞争力的标志。为培育新质生产力、巩固全球领先地位，基于近年来开展的传统集装箱码头自动化升级改造相关的一系列创新研究成果，公司所属各家传统集装箱码头正在按统一部署，科学有序地实施自动化改造。感谢您对公司的关注，敬请注意投资风险。",
+    "ask_date": "2026-12-18",
+    "answer_date": "2026-12-23",
+    "source": "sse_e",
+    "url": "https://sns.sseinfo.com/company.do?uid=18"
+   },
+   {
+    "question": "董秘好，请问目前4个2万吨的泊位的小洋山北西1区，在满负荷的情况下，能靠泊多少类似集海之星体量的集装箱船？",
+    "answer": "尊敬的投资者，您好。小洋山北作业区西I段于今年12月10日正式投产，拥有4个2万吨级泊位，可同时靠泊5-6条江海直达船型船舶。感谢您对公司的关注，敬请注意投资风险。",
+    "ask_date": "2026-12-16",
+    "answer_date": "2026-12-23",
+    "source": "sse_e",
+    "url": "https://sns.sseinfo.com/company.do?uid=18"
+   },
+   {
+    "question": "董秘您好，2026半年报在建工程余额合计132.64亿元，较期初113.25亿元增长17.12%。碧湾APP分析，增量主要来自小洋山北作业区集装箱码头及配套工程，该项目期末余额99.77亿元、进度19.45%，是现阶段投入体量最大项目；罗泾港区改造二期进度61.14%，同样为重点在建项目。请问公司小洋山北项目预计投产时间，投产后对公司集装箱吞吐能力的提升预期如何？",
+    "answer": "尊敬的投资者，您好。小洋山北作业区全面建成后预计将新增年通过能力约1160万标准箱，目前公司正积极推进小洋山北作业区项目西1区于今年年底全面建成。有关公司重点工程建设项目，具体请关注公司发布的定期报告中的相关内容。感谢您对公司的关注，敬请注意投资风险。",
+    "ask_date": "2026-11-27",
+    "answer_date": "2026-12-04",
+    "source": "sse_e",
+    "url": "https://sns.sseinfo.com/company.do?uid=18"
+   }
+  ],
+  "count_12m": null,
+  "url": "https://sns.sseinfo.com/company.do?uid=18"
+ },
+ "_extras": {
+  "announcements": {
+   "fetched_at": "2026-12-24T15:11:10+08:00",
+   "error": null
+  },
+  "qa": {
+   "fetched_at": "2026-12-24T15:11:18+08:00",
+   "error": null
+  }
+ },
+ "review": {
+  "reviewer": "自动复核（scripts/auto_review.py）",
+  "note": "与巨潮年报摘要、权益分派实施公告交叉核对营收、归母净利润、审计意见与分红",
+  "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
+  "fetched_at": "2026-12-24T11:36:09+08:00",
+  "reviewed_at": "2026-12-24T15:11:52+08:00",
+  "method": "auto",
+  "checks": {
+   "revenue": "2025 年营业收入与《上港集团2025年年度报告摘要》一致（差 0.00%）",
+   "net_profit": "2025 年归母净利润与《上港集团2025年年度报告摘要》一致（差 0.03%）",
+   "audit_opinion": "2025 年报审计意见：标准无保留意见",
+   "dividend": "2025 年每股派息 0.195 元与 2 份权益分派实施公告合计 0.195 元一致"
+  },
+  "sources": [
+   "https://static.cninfo.com.cn/finalpage/2026-04-01/1225065814.PDF"
+  ]
+ }
+}
