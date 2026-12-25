@@ -1,0 +1,3106 @@
+{
+  "meta": {
+    "schema_version": "2.0-universe",
+    "generated_at": "2026-12-25T15:11:51+08:00",
+    "quote_date": "2026-12-25",
+    "quote_min_at": "2026-12-25T15:10:33+08:00",
+    "quote_max_at": "2026-12-25T15:11:48+08:00",
+    "ranking_metric": "total_mv_CNY",
+    "ranking_status": "close_confirmed",
+    "slot": "close",
+    "listed_count": 5584,
+    "quoted_count": 5584,
+    "member_count": 100,
+    "sources": {
+      "codes": "https://assets.linkdiary.cn/shares/zh_a_list.json",
+      "quotes": "https://qt.gtimg.cn/q="
+    },
+    "list_last_modified": "Fri, 25 Dec 2026 01:30:36 GMT"
+  },
+  "members": [
+    {
+      "code": "601398.SH",
+      "name": "工商银行",
+      "price": 8.96,
+      "change_pct": 1.47,
+      "amount": 3479090000.0,
+      "turnover_rate": 0.14,
+      "pe_ttm": 8.31,
+      "pb": 0.8,
+      "total_mv": 3193400000000.0,
+      "float_mv": 2415725000000.0,
+      "quote_at": "20261225151123",
+      "rank": 1,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601939.SH",
+      "name": "建设银行",
+      "price": 11.71,
+      "change_pct": 0.95,
+      "amount": 1886670000.0,
+      "turnover_rate": 1.68,
+      "pe_ttm": 8.61,
+      "pb": 0.85,
+      "total_mv": 3063340000000.0,
+      "float_mv": 112342000000.0,
+      "quote_at": "20261225151119",
+      "rank": 2,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601288.SH",
+      "name": "农业银行",
+      "price": 7.69,
+      "change_pct": 2.12,
+      "amount": 2202280000.0,
+      "turnover_rate": 0.09,
+      "pe_ttm": 8.77,
+      "pb": 0.93,
+      "total_mv": 2691370000000.0,
+      "float_mv": 2454988000000.0,
+      "quote_at": "20261225151116",
+      "rank": 3,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688825.SH",
+      "name": "长鑫科技",
+      "price": 36.98,
+      "change_pct": -1.15,
+      "amount": 5047830000.0,
+      "turnover_rate": 3.03,
+      "pe_ttm": 18.03,
+      "pb": 9.77,
+      "total_mv": 2510354000000.0,
+      "float_mv": 166522000000.0,
+      "quote_at": "20261225151129",
+      "rank": 4,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601857.SH",
+      "name": "中国石油",
+      "price": 12.66,
+      "change_pct": 1.2,
+      "amount": 802440000.0,
+      "turnover_rate": 0.04,
+      "pe_ttm": 12.51,
+      "pb": 1.42,
+      "total_mv": 2317046000000.0,
+      "float_mv": 2049934000000.0,
+      "quote_at": "20261225151117",
+      "rank": 5,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600941.SH",
+      "name": "中国移动",
+      "price": 104.65,
+      "change_pct": 0.36,
+      "amount": 1160120000.0,
+      "turnover_rate": 1.23,
+      "pe_ttm": 17.76,
+      "pb": 1.63,
+      "total_mv": 2271713000000.0,
+      "float_mv": 94475000000.0,
+      "quote_at": "20261225151118",
+      "rank": 6,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601988.SH",
+      "name": "中国银行",
+      "price": 6.98,
+      "change_pct": 1.45,
+      "amount": 1963280000.0,
+      "turnover_rate": 0.13,
+      "pe_ttm": 8.9,
+      "pb": 0.82,
+      "total_mv": 2249043000000.0,
+      "float_mv": 1471143000000.0,
+      "quote_at": "20261225151122",
+      "rank": 7,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600519.SH",
+      "name": "贵州茅台",
+      "price": 1531.49,
+      "change_pct": 0.31,
+      "amount": 3166580000.0,
+      "turnover_rate": 0.17,
+      "pe_ttm": 23.3,
+      "pb": 8.0,
+      "total_mv": 1914487000000.0,
+      "float_mv": 1914487000000.0,
+      "quote_at": "20261225151114",
+      "rank": 8,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600938.SH",
+      "name": "中国海油",
+      "price": 30.83,
+      "change_pct": 1.31,
+      "amount": 850180000.0,
+      "turnover_rate": 0.92,
+      "pe_ttm": 10.52,
+      "pb": 1.73,
+      "total_mv": 1465348000000.0,
+      "float_mv": 92182000000.0,
+      "quote_at": "20261225151116",
+      "rank": 9,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601088.SH",
+      "name": "中国神华",
+      "price": 51.63,
+      "change_pct": 0.51,
+      "amount": 843780000.0,
+      "turnover_rate": 0.1,
+      "pe_ttm": 20.73,
+      "pb": 2.54,
+      "total_mv": 1128964000000.0,
+      "float_mv": 875062000000.0001,
+      "quote_at": "20261225151119",
+      "rank": 10,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600036.SH",
+      "name": "招商银行",
+      "price": 44.09,
+      "change_pct": 0.66,
+      "amount": 3399460000.0,
+      "turnover_rate": 0.37,
+      "pe_ttm": 7.27,
+      "pb": 0.94,
+      "total_mv": 1111943000000.0,
+      "float_mv": 909529999999.9999,
+      "quote_at": "20261225151114",
+      "rank": 11,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601318.SH",
+      "name": "中国平安",
+      "price": 54.93,
+      "change_pct": 1.16,
+      "amount": 2452940000.0,
+      "turnover_rate": 0.42,
+      "pe_ttm": 10.09,
+      "pb": 0.95,
+      "total_mv": 994653000000.0001,
+      "float_mv": 585557000000.0,
+      "quote_at": "20261225151122",
+      "rank": 12,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688981.SH",
+      "name": "中芯国际",
+      "price": 115.5,
+      "change_pct": 1.76,
+      "amount": 3960780000.0,
+      "turnover_rate": 1.73,
+      "pe_ttm": 115.85,
+      "pb": 5.72,
+      "total_mv": 988969000000.0,
+      "float_mv": 231069000000.0,
+      "quote_at": "20261225151119",
+      "rank": 13,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601628.SH",
+      "name": "中国人寿",
+      "price": 34.7,
+      "change_pct": 1.11,
+      "amount": 512490000.0,
+      "turnover_rate": 0.07,
+      "pe_ttm": 12.96,
+      "pb": 1.5,
+      "total_mv": 980785000000.0,
+      "float_mv": 722576000000.0,
+      "quote_at": "20261225151119",
+      "rank": 14,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "300750.SZ",
+      "name": "宁德时代",
+      "price": 206.4,
+      "change_pct": -0.0,
+      "amount": 4999790000.0,
+      "turnover_rate": 0.57,
+      "pe_ttm": 10.89,
+      "pb": 2.47,
+      "total_mv": 955064000000.0,
+      "float_mv": 879391000000.0,
+      "quote_at": "20261225151124",
+      "rank": 15,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601328.SH",
+      "name": "交通银行",
+      "price": 8.85,
+      "change_pct": 1.14,
+      "amount": 971750000.0,
+      "turnover_rate": 0.42,
+      "pe_ttm": 7.83,
+      "pb": 0.67,
+      "total_mv": 782019000000.0,
+      "float_mv": 230741000000.0,
+      "quote_at": "20261225151059",
+      "rank": 16,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600900.SH",
+      "name": "长江电力",
+      "price": 30.91,
+      "change_pct": -0.03,
+      "amount": 1935610000.0,
+      "turnover_rate": 0.26,
+      "pe_ttm": 23.16,
+      "pb": 3.31,
+      "total_mv": 756313000000.0,
+      "float_mv": 756313000000.0,
+      "quote_at": "20261225151117",
+      "rank": 17,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "000333.SZ",
+      "name": "美的集团",
+      "price": 95.7,
+      "change_pct": 1.46,
+      "amount": 1881220000.0,
+      "turnover_rate": 0.29,
+      "pe_ttm": 15.09,
+      "pb": 3.47,
+      "total_mv": 716039000000.0,
+      "float_mv": 644908000000.0,
+      "quote_at": "20261225151100",
+      "rank": 18,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600028.SH",
+      "name": "中国石化",
+      "price": 5.82,
+      "change_pct": 1.22,
+      "amount": 731080000.0,
+      "turnover_rate": 0.13,
+      "pe_ttm": 17.21,
+      "pb": 0.84,
+      "total_mv": 702558000000.0,
+      "float_mv": 550853000000.0,
+      "quote_at": "20261225151059",
+      "rank": 19,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601138.SH",
+      "name": "工业富联",
+      "price": 35.36,
+      "change_pct": -3.52,
+      "amount": 2702390000.0,
+      "turnover_rate": 0.38,
+      "pe_ttm": 13.2,
+      "pb": 3.68,
+      "total_mv": 701687000000.0,
+      "float_mv": 701687000000.0,
+      "quote_at": "20261225151120",
+      "rank": 20,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601658.SH",
+      "name": "邮储银行",
+      "price": 5.82,
+      "change_pct": 1.22,
+      "amount": 722530000.0,
+      "turnover_rate": 0.17,
+      "pe_ttm": 7.69,
+      "pb": 0.66,
+      "total_mv": 698953000000.0,
+      "float_mv": 422112000000.0,
+      "quote_at": "20261225151115",
+      "rank": 21,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "002594.SZ",
+      "name": "比亚迪",
+      "price": 74.7,
+      "change_pct": 0.62,
+      "amount": 1448800000.0,
+      "turnover_rate": 0.56,
+      "pe_ttm": 21.53,
+      "pb": 2.74,
+      "total_mv": 681055000000.0,
+      "float_mv": 260484000000.0,
+      "quote_at": "20261225151130",
+      "rank": 22,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601899.SH",
+      "name": "紫金矿业",
+      "price": 24.86,
+      "change_pct": -0.8,
+      "amount": 1830640000.0,
+      "turnover_rate": 0.36,
+      "pe_ttm": 9.25,
+      "pb": 3.17,
+      "total_mv": 661168000000.0,
+      "float_mv": 512281000000.00006,
+      "quote_at": "20261225151121",
+      "rank": 23,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601728.SH",
+      "name": "中国电信",
+      "price": 7.15,
+      "change_pct": 0.56,
+      "amount": 586900000.0,
+      "turnover_rate": 0.11,
+      "pe_ttm": 22.86,
+      "pb": 1.41,
+      "total_mv": 654276000000.0,
+      "float_mv": 555053000000.0,
+      "quote_at": "20261225151110",
+      "rank": 24,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601998.SH",
+      "name": "中信银行",
+      "price": 9.72,
+      "change_pct": 1.25,
+      "amount": 472360000.0,
+      "turnover_rate": 0.12,
+      "pe_ttm": 7.46,
+      "pb": 0.72,
+      "total_mv": 540871000000.0,
+      "float_mv": 396216000000.0,
+      "quote_at": "20261225151123",
+      "rank": 25,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688256.SH",
+      "name": "寒武纪",
+      "price": 854.0,
+      "change_pct": -3.92,
+      "amount": 6631560000.0,
+      "turnover_rate": 1.22,
+      "pe_ttm": 128.81,
+      "pb": 35.51,
+      "total_mv": 537041000000.0,
+      "float_mv": 537041000000.0,
+      "quote_at": "20261225151125",
+      "rank": 26,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "603259.SH",
+      "name": "药明康德",
+      "price": 154.5,
+      "change_pct": -1.5,
+      "amount": 1928460000.0,
+      "turnover_rate": 0.5,
+      "pe_ttm": 17.71,
+      "pb": 4.84,
+      "total_mv": 468893000000.0,
+      "float_mv": 382122000000.0,
+      "quote_at": "20261225151121",
+      "rank": 27,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "300308.SZ",
+      "name": "中际旭创",
+      "price": 361.74,
+      "change_pct": -4.2,
+      "amount": 11268640000.0,
+      "turnover_rate": 2.76,
+      "pe_ttm": 16.37,
+      "pb": 4.75,
+      "total_mv": 424052000000.00006,
+      "float_mv": 399464000000.0,
+      "quote_at": "20261225151130",
+      "rank": 28,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601166.SH",
+      "name": "兴业银行",
+      "price": 19.89,
+      "change_pct": 0.61,
+      "amount": 1139430000.0,
+      "turnover_rate": 0.27,
+      "pe_ttm": 5.61,
+      "pb": 0.49,
+      "total_mv": 420929000000.0,
+      "float_mv": 420929000000.0,
+      "quote_at": "20261225151120",
+      "rank": 29,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688041.SH",
+      "name": "海光信息",
+      "price": 181.0,
+      "change_pct": -1.0,
+      "amount": 3282420000.0,
+      "turnover_rate": 0.78,
+      "pe_ttm": 122.63,
+      "pb": 15.94,
+      "total_mv": 420610999999.99994,
+      "float_mv": 420610999999.99994,
+      "quote_at": "20261225151125",
+      "rank": 30,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688235.SH",
+      "name": "百济神州",
+      "price": 272.0,
+      "change_pct": -0.96,
+      "amount": 446170000.0,
+      "turnover_rate": 1.41,
+      "pe_ttm": 65.78,
+      "pb": 10.62,
+      "total_mv": 419502000000.00006,
+      "float_mv": 31295000000.0,
+      "quote_at": "20261225151116",
+      "rank": 31,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600030.SH",
+      "name": "中信证券",
+      "price": 25.38,
+      "change_pct": 1.16,
+      "amount": 2047240000.0,
+      "turnover_rate": 0.66,
+      "pe_ttm": 10.51,
+      "pb": 1.24,
+      "total_mv": 396544000000.0,
+      "float_mv": 309041000000.0,
+      "quote_at": "20261225151105",
+      "rank": 32,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "002475.SZ",
+      "name": "立讯精密",
+      "price": 47.06,
+      "change_pct": -3.03,
+      "amount": 3167440000.0,
+      "turnover_rate": 0.91,
+      "pe_ttm": 20.1,
+      "pb": 3.05,
+      "total_mv": 364584000000.0,
+      "float_mv": 345143000000.0,
+      "quote_at": "20261225151130",
+      "rank": 33,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600000.SH",
+      "name": "浦发银行",
+      "price": 10.9,
+      "change_pct": 0.83,
+      "amount": 438500000.0,
+      "turnover_rate": 0.12,
+      "pe_ttm": 7.01,
+      "pb": 0.48,
+      "total_mv": 363034000000.0,
+      "float_mv": 363034000000.0,
+      "quote_at": "20261225151055",
+      "rank": 34,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "002371.SZ",
+      "name": "北方华创",
+      "price": 493.1,
+      "change_pct": -3.88,
+      "amount": 3403010000.0,
+      "turnover_rate": 0.93,
+      "pe_ttm": 62.07,
+      "pb": 8.39,
+      "total_mv": 359002000000.0,
+      "float_mv": 358705000000.0,
+      "quote_at": "20261225151115",
+      "rank": 35,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "002415.SZ",
+      "name": "海康威视",
+      "price": 36.76,
+      "change_pct": 0.88,
+      "amount": 1267560000.0,
+      "turnover_rate": 0.38,
+      "pe_ttm": 18.94,
+      "pb": 4.0,
+      "total_mv": 336901000000.0,
+      "float_mv": 332534000000.0,
+      "quote_at": "20261225151130",
+      "rank": 36,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601319.SH",
+      "name": "中国人保",
+      "price": 7.49,
+      "change_pct": 3.74,
+      "amount": 855470000.0,
+      "turnover_rate": 0.32,
+      "pe_ttm": 10.47,
+      "pb": 1.0,
+      "total_mv": 331238000000.0,
+      "float_mv": 265878000000.00003,
+      "quote_at": "20261225151106",
+      "rank": 37,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688347.SH",
+      "name": "华虹宏力",
+      "price": 166.4,
+      "change_pct": -2.7,
+      "amount": 2573960000.0,
+      "turnover_rate": 3.79,
+      "pe_ttm": 253.07,
+      "pb": 6.13,
+      "total_mv": 330720000000.0,
+      "float_mv": 67850000000.0,
+      "quote_at": "20261225151120",
+      "rank": 38,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601601.SH",
+      "name": "中国太保",
+      "price": 31.66,
+      "change_pct": 2.46,
+      "amount": 1052470000.0,
+      "turnover_rate": 0.49,
+      "pe_ttm": 6.89,
+      "pb": 0.92,
+      "total_mv": 304580000000.0,
+      "float_mv": 216714000000.0,
+      "quote_at": "20261225151116",
+      "rank": 39,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "000858.SZ",
+      "name": "五 粮 液",
+      "price": 75.68,
+      "change_pct": -0.09,
+      "amount": 961740000.0,
+      "turnover_rate": 0.33,
+      "pe_ttm": 24.1,
+      "pb": 2.48,
+      "total_mv": 293760000000.0,
+      "float_mv": 293753000000.0,
+      "quote_at": "20261225151100",
+      "rank": 40,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600276.SH",
+      "name": "恒瑞医药",
+      "price": 43.22,
+      "change_pct": -1.5,
+      "amount": 1516570000.0,
+      "turnover_rate": 0.55,
+      "pe_ttm": 32.29,
+      "pb": 4.29,
+      "total_mv": 286860000000.0,
+      "float_mv": 275700000000.0,
+      "quote_at": "20261225151117",
+      "rank": 41,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "300059.SZ",
+      "name": "东方财富",
+      "price": 17.98,
+      "change_pct": 0.78,
+      "amount": 2741120000.0,
+      "turnover_rate": 1.13,
+      "pe_ttm": 19.1,
+      "pb": 2.78,
+      "total_mv": 284483000000.0,
+      "float_mv": 242902000000.0,
+      "quote_at": "20261225151130",
+      "rank": 42,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601225.SH",
+      "name": "陕西煤业",
+      "price": 28.92,
+      "change_pct": 0.84,
+      "amount": 679780000.0,
+      "turnover_rate": 0.24,
+      "pe_ttm": 13.28,
+      "pb": 2.62,
+      "total_mv": 280379000000.0,
+      "float_mv": 280379000000.0,
+      "quote_at": "20261225151112",
+      "rank": 43,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688836.SH",
+      "name": "宇树科技-W",
+      "price": 690.0,
+      "change_pct": -4.88,
+      "amount": 2207210000.0,
+      "turnover_rate": 10.41,
+      "pe_ttm": 497.88,
+      "pb": 31.32,
+      "total_mv": 279080000000.0,
+      "float_mv": 20761000000.0,
+      "quote_at": "20261225151116",
+      "rank": 44,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601919.SH",
+      "name": "中远海控",
+      "price": 18.33,
+      "change_pct": -0.27,
+      "amount": 892330000.0,
+      "turnover_rate": 0.39,
+      "pe_ttm": 8.1,
+      "pb": 1.15,
+      "total_mv": 278952000000.0,
+      "float_mv": 229248999999.99997,
+      "quote_at": "20261225151115",
+      "rank": 45,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601816.SH",
+      "name": "京沪高铁",
+      "price": 5.61,
+      "change_pct": 1.81,
+      "amount": 901360000.0,
+      "turnover_rate": 0.33,
+      "pe_ttm": 20.2,
+      "pb": 1.31,
+      "total_mv": 274473000000.0,
+      "float_mv": 274473000000.0,
+      "quote_at": "20261225151117",
+      "rank": 46,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600150.SH",
+      "name": "中国船舶",
+      "price": 36.01,
+      "change_pct": -0.74,
+      "amount": 1587070000.0,
+      "turnover_rate": 0.58,
+      "pe_ttm": 17.56,
+      "pb": 1.76,
+      "total_mv": 270998000000.0,
+      "float_mv": 270998000000.0,
+      "quote_at": "20261225151118",
+      "rank": 47,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601211.SH",
+      "name": "国泰海通",
+      "price": 14.99,
+      "change_pct": 0.67,
+      "amount": 1139470000.0,
+      "turnover_rate": 0.56,
+      "pe_ttm": 8.61,
+      "pb": 0.8,
+      "total_mv": 263540000000.0,
+      "float_mv": 201602000000.0,
+      "quote_at": "20261225151106",
+      "rank": 48,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "603993.SH",
+      "name": "洛阳钼业",
+      "price": 12.3,
+      "change_pct": -1.76,
+      "amount": 958490000.0,
+      "turnover_rate": 0.44,
+      "pe_ttm": 8.75,
+      "pb": 2.79,
+      "total_mv": 263150000000.0,
+      "float_mv": 214767999999.99997,
+      "quote_at": "20261225151123",
+      "rank": 49,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688820.SH",
+      "name": "盛合晶微",
+      "price": 132.0,
+      "change_pct": 0.77,
+      "amount": 2779550000.0,
+      "turnover_rate": 11.17,
+      "pe_ttm": 317.77,
+      "pb": 12.76,
+      "total_mv": 246716000000.0,
+      "float_mv": 24562000000.0,
+      "quote_at": "20261225151126",
+      "rank": 50,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600919.SH",
+      "name": "江苏银行",
+      "price": 13.4,
+      "change_pct": 0.07,
+      "amount": 1019870000.0,
+      "turnover_rate": 0.41,
+      "pe_ttm": 6.64,
+      "pb": 0.87,
+      "total_mv": 245908000000.0,
+      "float_mv": 245908000000.0,
+      "quote_at": "20261225151115",
+      "rank": 51,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "003816.SZ",
+      "name": "中国广核",
+      "price": 4.78,
+      "change_pct": 0.63,
+      "amount": 907220000.0,
+      "turnover_rate": 0.47,
+      "pe_ttm": 22.61,
+      "pb": 1.93,
+      "total_mv": 245327000000.0,
+      "float_mv": 191965000000.0,
+      "quote_at": "20261225151103",
+      "rank": 52,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "002714.SZ",
+      "name": "牧原股份",
+      "price": 42.16,
+      "change_pct": -0.38,
+      "amount": 648150000.0,
+      "turnover_rate": 0.47,
+      "pe_ttm": -28.27,
+      "pb": 3.18,
+      "total_mv": 243390000000.0,
+      "float_mv": 138308000000.0,
+      "quote_at": "20261225151130",
+      "rank": 53,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "002142.SZ",
+      "name": "宁波银行",
+      "price": 35.69,
+      "change_pct": 0.25,
+      "amount": 660020000.0,
+      "turnover_rate": 0.28,
+      "pe_ttm": 7.36,
+      "pb": 0.96,
+      "total_mv": 235682000000.00003,
+      "float_mv": 235669000000.0,
+      "quote_at": "20261225151130",
+      "rank": 54,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "000001.SZ",
+      "name": "平安银行",
+      "price": 12.06,
+      "change_pct": 0.0,
+      "amount": 968210000.0,
+      "turnover_rate": 0.41,
+      "pe_ttm": 5.38,
+      "pb": 0.49,
+      "total_mv": 234035000000.0,
+      "float_mv": 234033000000.0,
+      "quote_at": "20261225151100",
+      "rank": 55,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688012.SH",
+      "name": "中微公司",
+      "price": 244.33,
+      "change_pct": -3.46,
+      "amount": 3860080000.0,
+      "turnover_rate": 1.65,
+      "pe_ttm": 46.49,
+      "pb": 7.45,
+      "total_mv": 234030000000.00003,
+      "float_mv": 230333000000.0,
+      "quote_at": "20261225151103",
+      "rank": 56,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "000651.SZ",
+      "name": "格力电器",
+      "price": 39.58,
+      "change_pct": 1.18,
+      "amount": 1453270000.0,
+      "turnover_rate": 0.67,
+      "pe_ttm": 8.93,
+      "pb": 1.47,
+      "total_mv": 221704000000.0,
+      "float_mv": 218200000000.0,
+      "quote_at": "20261225151112",
+      "rank": 57,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "300760.SZ",
+      "name": "迈瑞医疗",
+      "price": 182.08,
+      "change_pct": 0.4,
+      "amount": 737070000.0,
+      "turnover_rate": 0.33,
+      "pe_ttm": 28.47,
+      "pb": 5.57,
+      "total_mv": 220644000000.0,
+      "float_mv": 220437000000.0,
+      "quote_at": "20261225151115",
+      "rank": 58,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "300502.SZ",
+      "name": "新易盛",
+      "price": 156.36,
+      "change_pct": -3.36,
+      "amount": 8291980000.0,
+      "turnover_rate": 4.14,
+      "pe_ttm": 14.96,
+      "pb": 7.8,
+      "total_mv": 218081000000.0,
+      "float_mv": 196189000000.0,
+      "quote_at": "20261225151130",
+      "rank": 59,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600690.SH",
+      "name": "海尔智家",
+      "price": 23.25,
+      "change_pct": 0.96,
+      "amount": 668320000.0,
+      "turnover_rate": 0.47,
+      "pe_ttm": 12.58,
+      "pb": 1.76,
+      "total_mv": 216153000000.00003,
+      "float_mv": 143650000000.0,
+      "quote_at": "20261225151112",
+      "rank": 60,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600887.SH",
+      "name": "伊利股份",
+      "price": 34.16,
+      "change_pct": 1.21,
+      "amount": 1410760000.0,
+      "turnover_rate": 0.66,
+      "pe_ttm": 21.73,
+      "pb": 3.99,
+      "total_mv": 216073999999.99997,
+      "float_mv": 215001000000.00003,
+      "quote_at": "20261225151120",
+      "rank": 61,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600025.SH",
+      "name": "华能水电",
+      "price": 11.52,
+      "change_pct": -1.2,
+      "amount": 246440000.0,
+      "turnover_rate": 0.11,
+      "pe_ttm": 25.2,
+      "pb": 2.94,
+      "total_mv": 214630000000.00003,
+      "float_mv": 214630000000.00003,
+      "quote_at": "20261225151056",
+      "rank": 62,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600309.SH",
+      "name": "万华化学",
+      "price": 66.65,
+      "change_pct": -0.33,
+      "amount": 930240000.0,
+      "turnover_rate": 0.45,
+      "pe_ttm": 10.97,
+      "pb": 1.79,
+      "total_mv": 208646000000.0,
+      "float_mv": 208646000000.0,
+      "quote_at": "20261225151118",
+      "rank": 63,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "603288.SH",
+      "name": "海天味业",
+      "price": 35.12,
+      "change_pct": 0.14,
+      "amount": 353700000.0,
+      "turnover_rate": 0.18,
+      "pe_ttm": 28.91,
+      "pb": 5.21,
+      "total_mv": 205240000000.0,
+      "float_mv": 195261000000.0,
+      "quote_at": "20261225151122",
+      "rank": 64,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601995.SH",
+      "name": "中金公司",
+      "price": 25.83,
+      "change_pct": 0.78,
+      "amount": 857750000.0,
+      "turnover_rate": 0.81,
+      "pe_ttm": 12.44,
+      "pb": 0.93,
+      "total_mv": 204867000000.0,
+      "float_mv": 104866000000.00002,
+      "quote_at": "20261225151119",
+      "rank": 65,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601985.SH",
+      "name": "中国核电",
+      "price": 9.73,
+      "change_pct": 2.42,
+      "amount": 1243250000.0,
+      "turnover_rate": 0.68,
+      "pe_ttm": 27.16,
+      "pb": 1.67,
+      "total_mv": 200127000000.0,
+      "float_mv": 183734000000.0,
+      "quote_at": "20261225151120",
+      "rank": 66,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600406.SH",
+      "name": "国电南瑞",
+      "price": 24.53,
+      "change_pct": -0.69,
+      "amount": 637770000.0,
+      "turnover_rate": 0.32,
+      "pe_ttm": 23.64,
+      "pb": 3.75,
+      "total_mv": 197015000000.0,
+      "float_mv": 196441000000.0,
+      "quote_at": "20261225151110",
+      "rank": 67,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601668.SH",
+      "name": "中国建筑",
+      "price": 4.72,
+      "change_pct": 0.0,
+      "amount": 618870000.0,
+      "turnover_rate": 0.32,
+      "pe_ttm": 6.59,
+      "pb": 0.39,
+      "total_mv": 195032000000.0,
+      "float_mv": 195032000000.0,
+      "quote_at": "20261225151122",
+      "rank": 68,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601766.SH",
+      "name": "中国中车",
+      "price": 6.73,
+      "change_pct": 1.2,
+      "amount": 610290000.0,
+      "turnover_rate": 0.37,
+      "pe_ttm": 14.26,
+      "pb": 1.1,
+      "total_mv": 193143000000.0,
+      "float_mv": 163726000000.0,
+      "quote_at": "20261225151113",
+      "rank": 69,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601818.SH",
+      "name": "光大银行",
+      "price": 3.22,
+      "change_pct": 0.63,
+      "amount": 498780000.0,
+      "turnover_rate": 0.33,
+      "pe_ttm": 6.33,
+      "pb": 0.37,
+      "total_mv": 190255000000.0,
+      "float_mv": 149430000000.0,
+      "quote_at": "20261225151120",
+      "rank": 70,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600809.SH",
+      "name": "山西汾酒",
+      "price": 152.88,
+      "change_pct": 1.25,
+      "amount": 876830000.0,
+      "turnover_rate": 0.47,
+      "pe_ttm": 20.32,
+      "pb": 4.66,
+      "total_mv": 186508000000.0,
+      "float_mv": 186508000000.0,
+      "quote_at": "20261225151114",
+      "rank": 71,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601898.SH",
+      "name": "中煤能源",
+      "price": 13.94,
+      "change_pct": -0.57,
+      "amount": 287820000.0,
+      "turnover_rate": 0.22,
+      "pe_ttm": 10.18,
+      "pb": 1.1,
+      "total_mv": 184826000000.0,
+      "float_mv": 127579000000.0,
+      "quote_at": "20261225151113",
+      "rank": 72,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600188.SH",
+      "name": "兖矿能源",
+      "price": 17.79,
+      "change_pct": -1.17,
+      "amount": 405110000.0,
+      "turnover_rate": 0.38,
+      "pe_ttm": 13.7,
+      "pb": 2.26,
+      "total_mv": 178556000000.0,
+      "float_mv": 106052000000.0,
+      "quote_at": "20261225151114",
+      "rank": 73,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "002352.SZ",
+      "name": "顺丰控股",
+      "price": 34.67,
+      "change_pct": 0.93,
+      "amount": 663240000.0,
+      "turnover_rate": 0.41,
+      "pe_ttm": 16.06,
+      "pb": 1.73,
+      "total_mv": 176995000000.0,
+      "float_mv": 160833000000.0,
+      "quote_at": "20261225151109",
+      "rank": 74,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "603268.SH",
+      "name": "恒力重工",
+      "price": 172.8,
+      "change_pct": -1.37,
+      "amount": 493970000.0,
+      "turnover_rate": 1.21,
+      "pe_ttm": 21.85,
+      "pb": 7.63,
+      "total_mv": 176034000000.0,
+      "float_mv": 40306000000.0,
+      "quote_at": "20261225151118",
+      "rank": 75,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601869.SH",
+      "name": "长飞光纤",
+      "price": 208.89,
+      "change_pct": -4.72,
+      "amount": 1191690000.0,
+      "turnover_rate": 1.38,
+      "pe_ttm": 26.72,
+      "pb": 9.72,
+      "total_mv": 172941000000.0,
+      "float_mv": 84880000000.0,
+      "quote_at": "20261225151120",
+      "rank": 76,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600930.SH",
+      "name": "华电新能",
+      "price": 4.05,
+      "change_pct": 0.0,
+      "amount": 351130000.0,
+      "turnover_rate": 0.81,
+      "pe_ttm": 37.2,
+      "pb": 1.51,
+      "total_mv": 168943000000.0,
+      "float_mv": 43510000000.0,
+      "quote_at": "20261225151112",
+      "rank": 77,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688008.SH",
+      "name": "澜起科技",
+      "price": 135.66,
+      "change_pct": -2.08,
+      "amount": 2888350000.0,
+      "turnover_rate": 1.84,
+      "pe_ttm": 43.11,
+      "pb": 7.48,
+      "total_mv": 165578000000.0,
+      "float_mv": 155299000000.0,
+      "quote_at": "20261225151117",
+      "rank": 78,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600031.SH",
+      "name": "三一重工",
+      "price": 18.0,
+      "change_pct": 0.22,
+      "amount": 602040000.0,
+      "turnover_rate": 0.39,
+      "pe_ttm": 17.84,
+      "pb": 1.76,
+      "total_mv": 165510000000.0,
+      "float_mv": 152539000000.0,
+      "quote_at": "20261225151108",
+      "rank": 79,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601066.SH",
+      "name": "中信建投",
+      "price": 21.17,
+      "change_pct": 0.81,
+      "amount": 261930000.0,
+      "turnover_rate": 0.19,
+      "pe_ttm": 13.02,
+      "pb": 1.83,
+      "total_mv": 164209000000.0,
+      "float_mv": 137513000000.0,
+      "quote_at": "20261225151109",
+      "rank": 80,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601336.SH",
+      "name": "新华保险",
+      "price": 52.28,
+      "change_pct": 1.2,
+      "amount": 641050000.0,
+      "turnover_rate": 0.59,
+      "pe_ttm": 6.34,
+      "pb": 1.29,
+      "total_mv": 163090000000.0,
+      "float_mv": 109027000000.0,
+      "quote_at": "20261225151107",
+      "rank": 81,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "300124.SZ",
+      "name": "汇川技术",
+      "price": 59.69,
+      "change_pct": -0.88,
+      "amount": 1576110000.0,
+      "turnover_rate": 1.09,
+      "pe_ttm": 31.16,
+      "pb": 4.29,
+      "total_mv": 161861000000.0,
+      "float_mv": 144112000000.0,
+      "quote_at": "20261225151127",
+      "rank": 82,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601009.SH",
+      "name": "南京银行",
+      "price": 13.06,
+      "change_pct": 0.15,
+      "amount": 474500000.0,
+      "turnover_rate": 0.29,
+      "pe_ttm": 6.94,
+      "pb": 0.83,
+      "total_mv": 161468000000.0,
+      "float_mv": 161468000000.0,
+      "quote_at": "20261225151118",
+      "rank": 83,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "000338.SZ",
+      "name": "潍柴动力",
+      "price": 18.64,
+      "change_pct": -1.53,
+      "amount": 753480000.0,
+      "turnover_rate": 0.81,
+      "pe_ttm": 12.67,
+      "pb": 1.71,
+      "total_mv": 161054000000.0,
+      "float_mv": 92370000000.0,
+      "quote_at": "20261225151130",
+      "rank": 84,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688801.SH",
+      "name": "燧原科技-U",
+      "price": 369.23,
+      "change_pct": -6.53,
+      "amount": 534330000.0,
+      "turnover_rate": 7.93,
+      "pe_ttm": -154.25,
+      "pb": 18.87,
+      "total_mv": 158899000000.0,
+      "float_mv": 6609000000.0,
+      "quote_at": "20261225151111",
+      "rank": 85,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "002379.SZ",
+      "name": "宏桥控股",
+      "price": 12.08,
+      "change_pct": -1.71,
+      "amount": 175600000.0,
+      "turnover_rate": 1.27,
+      "pe_ttm": 5.74,
+      "pb": 2.41,
+      "total_mv": 157416000000.0,
+      "float_mv": 13727000000.000002,
+      "quote_at": "20261225151130",
+      "rank": 86,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600989.SH",
+      "name": "宝丰能源",
+      "price": 21.44,
+      "change_pct": -0.79,
+      "amount": 388170000.0,
+      "turnover_rate": 0.25,
+      "pe_ttm": 9.41,
+      "pb": 2.77,
+      "total_mv": 157227000000.0,
+      "float_mv": 157227000000.0,
+      "quote_at": "20261225151120",
+      "rank": 87,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688795.SH",
+      "name": "摩尔线程-U",
+      "price": 333.0,
+      "change_pct": -5.96,
+      "amount": 3287010000.0,
+      "turnover_rate": 3.98,
+      "pe_ttm": -653.36,
+      "pb": 13.06,
+      "total_mv": 156519000000.0,
+      "float_mv": 80555000000.0,
+      "quote_at": "20261225151122",
+      "rank": 88,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600016.SH",
+      "name": "民生银行",
+      "price": 3.52,
+      "change_pct": 0.28,
+      "amount": 887970000.0,
+      "turnover_rate": 0.71,
+      "pe_ttm": 5.85,
+      "pb": 0.27,
+      "total_mv": 154114000000.0,
+      "float_mv": 124827000000.0,
+      "quote_at": "20261225151113",
+      "rank": 89,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601100.SH",
+      "name": "恒立液压",
+      "price": 114.2,
+      "change_pct": -4.44,
+      "amount": 1390250000.0,
+      "turnover_rate": 0.89,
+      "pe_ttm": 54.67,
+      "pb": 8.43,
+      "total_mv": 153122000000.0,
+      "float_mv": 153122000000.0,
+      "quote_at": "20261225151115",
+      "rank": 90,
+      "profile_status": "pending"
+    },
+    {
+      "code": "600660.SH",
+      "name": "福耀玻璃",
+      "price": 58.15,
+      "change_pct": 1.84,
+      "amount": 552480000.0,
+      "turnover_rate": 0.48,
+      "pe_ttm": 18.38,
+      "pb": 4.05,
+      "total_mv": 151757000000.0,
+      "float_mv": 116474000000.0,
+      "quote_at": "20261225151104",
+      "rank": 91,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "000725.SZ",
+      "name": "京东方Ａ",
+      "price": 4.12,
+      "change_pct": -2.83,
+      "amount": 2240950000.0,
+      "turnover_rate": 1.53,
+      "pe_ttm": 27.48,
+      "pb": 1.16,
+      "total_mv": 151305000000.0,
+      "float_mv": 144926000000.0,
+      "quote_at": "20261225151130",
+      "rank": 92,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688072.SH",
+      "name": "拓荆科技",
+      "price": 516.0,
+      "change_pct": -5.4,
+      "amount": 2793070000.0,
+      "turnover_rate": 1.87,
+      "pe_ttm": 53.82,
+      "pb": 10.91,
+      "total_mv": 150761000000.0,
+      "float_mv": 146641000000.0,
+      "quote_at": "20261225151119",
+      "rank": 93,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "601688.SH",
+      "name": "华泰证券",
+      "price": 16.67,
+      "change_pct": -0.06,
+      "amount": 632330000.0,
+      "turnover_rate": 0.52,
+      "pe_ttm": 8.05,
+      "pb": 0.83,
+      "total_mv": 150478000000.0,
+      "float_mv": 121804000000.0,
+      "quote_at": "20261225151110",
+      "rank": 94,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "002050.SZ",
+      "name": "三花智控",
+      "price": 35.37,
+      "change_pct": -1.86,
+      "amount": 2407670000.0,
+      "turnover_rate": 1.84,
+      "pe_ttm": 38.28,
+      "pb": 4.54,
+      "total_mv": 148815000000.0,
+      "float_mv": 130554000000.0,
+      "quote_at": "20261225151130",
+      "rank": 95,
+      "profile_status": "pending"
+    },
+    {
+      "code": "000776.SZ",
+      "name": "广发证券",
+      "price": 18.91,
+      "change_pct": 0.42,
+      "amount": 605160000.0,
+      "turnover_rate": 0.54,
+      "pe_ttm": 7.87,
+      "pb": 1.05,
+      "total_mv": 147968000000.0,
+      "float_mv": 111646000000.0,
+      "quote_at": "20261225151121",
+      "rank": 96,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "300033.SZ",
+      "name": "同花顺",
+      "price": 196.4,
+      "change_pct": 0.72,
+      "amount": 1497780000.0,
+      "turnover_rate": 1.74,
+      "pe_ttm": 36.63,
+      "pb": 17.2,
+      "total_mv": 147818000000.0,
+      "float_mv": 86104000000.0,
+      "quote_at": "20261225151115",
+      "rank": 97,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "688802.SH",
+      "name": "沐曦股份-U",
+      "price": 369.06,
+      "change_pct": -5.91,
+      "amount": 1043180000.0,
+      "turnover_rate": 6.39,
+      "pe_ttm": 757.11,
+      "pb": 10.6,
+      "total_mv": 147661000000.0,
+      "float_mv": 16022000000.0,
+      "quote_at": "20261225151114",
+      "rank": 98,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "600018.SH",
+      "name": "上港集团",
+      "price": 6.23,
+      "change_pct": 1.63,
+      "amount": 438100000.0,
+      "turnover_rate": 0.3,
+      "pe_ttm": 9.43,
+      "pb": 0.97,
+      "total_mv": 145034000000.0,
+      "float_mv": 145024000000.0,
+      "quote_at": "20261225151101",
+      "rank": 99,
+      "profile_status": "snapshot"
+    },
+    {
+      "code": "302132.SZ",
+      "name": "中航成飞",
+      "price": 54.1,
+      "change_pct": 2.46,
+      "amount": 631080000.0,
+      "turnover_rate": 1.98,
+      "pe_ttm": 67.62,
+      "pb": 6.86,
+      "total_mv": 144560000000.0,
+      "float_mv": 31706000000.0,
+      "quote_at": "20261225151130",
+      "rank": 100,
+      "profile_status": "snapshot"
+    }
+  ],
+  "changes": {
+    "entered": [],
+    "exited": [],
+    "rank_change": {
+      "688981.SH": 1,
+      "601628.SH": -1,
+      "600028.SH": 1,
+      "601138.SH": -1,
+      "688041.SH": 1,
+      "688235.SH": -1,
+      "002475.SZ": 1,
+      "600000.SH": -1,
+      "601225.SH": 1,
+      "688836.SH": -1,
+      "601211.SH": 1,
+      "603993.SH": -1,
+      "688820.SH": 2,
+      "003816.SZ": -2,
+      "600690.SH": 2,
+      "600887.SH": -1,
+      "600025.SH": -1,
+      "603288.SH": 1,
+      "601995.SH": -1,
+      "600809.SH": 1,
+      "601898.SH": -1,
+      "300124.SZ": 2,
+      "601009.SH": -1,
+      "000338.SZ": -1,
+      "002379.SZ": 2,
+      "688795.SH": -2,
+      "600016.SH": 1,
+      "601100.SH": -1,
+      "600660.SH": 1,
+      "000725.SZ": -1,
+      "000776.SZ": 1,
+      "300033.SZ": 1,
+      "688802.SH": -2
+    },
+    "vs_prev_close": {
+      "base_snapshot": "snapshots/20261224T144827Z.json",
+      "base_label": "2026-12-24 收盘",
+      "entered": [
+        {
+          "code": "302132.SZ",
+          "name": "中航成飞",
+          "rank": 100,
+          "prev_rank": 102
+        }
+      ],
+      "exited": [
+        {
+          "code": "603986.SH",
+          "name": "兆易创新",
+          "prev_rank": 99,
+          "now_rank": 101,
+          "total_mv": 140745000000.0
+        }
+      ],
+      "rank_change": {
+        "601225.SH": 2,
+        "601009.SH": 2,
+        "688795.SH": -8,
+        "600025.SH": -2,
+        "688235.SH": -1,
+        "601816.SH": 1,
+        "002352.SZ": 2,
+        "601869.SH": -3,
+        "600887.SH": 1,
+        "600406.SH": -1,
+        "000333.SZ": 1,
+        "600276.SH": 1,
+        "688802.SH": -7,
+        "601066.SH": 4,
+        "601166.SH": 2,
+        "300124.SZ": 1,
+        "600150.SH": -1,
+        "601998.SH": 1,
+        "601211.SH": 1,
+        "003816.SZ": 1,
+        "600188.SH": 1,
+        "601336.SH": 5,
+        "002371.SZ": -1,
+        "688072.SH": -4,
+        "000338.SZ": -2,
+        "688012.SH": -2,
+        "600660.SH": 5,
+        "600016.SH": 4,
+        "601100.SH": -3,
+        "600930.SH": 2,
+        "688347.SH": -2,
+        "002379.SZ": 2,
+        "002415.SZ": 1,
+        "600000.SH": 1,
+        "603993.SH": -1,
+        "688041.SH": -1,
+        "601688.SH": 1,
+        "300033.SZ": 1,
+        "601898.SH": -1,
+        "300502.SZ": -2,
+        "002050.SZ": -1,
+        "600018.SH": 1,
+        "600809.SH": 1,
+        "688836.SH": -3,
+        "601919.SH": -1,
+        "688801.SH": -8,
+        "600919.SH": -1,
+        "600028.SH": 1,
+        "000001.SZ": 1,
+        "300059.SZ": 1,
+        "000776.SZ": 1,
+        "600690.SH": 1,
+        "600989.SH": 3,
+        "601985.SH": 1,
+        "002714.SZ": -1,
+        "688256.SH": -1,
+        "002142.SZ": 1,
+        "601138.SH": -2,
+        "601319.SH": 1,
+        "600031.SH": 2,
+        "688820.SH": 1,
+        "000651.SZ": 2
+      }
+    },
+    "vs_prev_run": {
+      "base_snapshot": "snapshots/20261225T033611Z.json",
+      "base_label": "2026-12-25 11:36",
+      "entered": [],
+      "exited": [],
+      "rank_change": {
+        "601225.SH": 1,
+        "601009.SH": -1,
+        "688795.SH": -2,
+        "600025.SH": -1,
+        "688235.SH": -1,
+        "600887.SH": -1,
+        "688802.SH": -2,
+        "603288.SH": 1,
+        "300124.SZ": 2,
+        "601995.SH": -1,
+        "601628.SH": -1,
+        "601211.SH": 1,
+        "003816.SZ": -2,
+        "000725.SZ": -1,
+        "000338.SZ": -1,
+        "600660.SH": 1,
+        "002475.SZ": 1,
+        "600016.SH": 1,
+        "601100.SH": -1,
+        "002379.SZ": 2,
+        "600000.SH": -1,
+        "603993.SH": -1,
+        "688041.SH": 1,
+        "300033.SZ": 1,
+        "601898.SH": -1,
+        "600809.SH": 1,
+        "688836.SH": -1,
+        "688981.SH": 1,
+        "600028.SH": 1,
+        "000776.SZ": 1,
+        "600690.SH": 2,
+        "601138.SH": -1,
+        "688820.SH": 2
+      }
+    }
+  },
+  "watchlist": [
+    {
+      "code": "603986.SH",
+      "name": "兆易创新",
+      "rank": 101,
+      "total_mv": 140745000000.0,
+      "price": 199.93,
+      "change_pct": -3.18,
+      "amount": 3646380000.0,
+      "turnover_rate": 2.67,
+      "pe_ttm": 12.1,
+      "pb": 1.83,
+      "float_mv": 134097000000.0,
+      "quote_at": "20261225151126"
+    },
+    {
+      "code": "000568.SZ",
+      "name": "泸州老窖",
+      "rank": 102,
+      "total_mv": 137108000000.0,
+      "price": 93.15,
+      "change_pct": 2.37,
+      "amount": 1093330000.0,
+      "turnover_rate": 0.8,
+      "pe_ttm": 23.89,
+      "pb": 2.91,
+      "float_mv": 137039000000.00002,
+      "quote_at": "20261225151130"
+    },
+    {
+      "code": "601229.SH",
+      "name": "上海银行",
+      "rank": 103,
+      "total_mv": 136692000000.0,
+      "price": 8.73,
+      "change_pct": 0.81,
+      "amount": 515090000.0,
+      "turnover_rate": 0.38,
+      "pe_ttm": 6.92,
+      "pb": 0.54,
+      "float_mv": 136692000000.0,
+      "quote_at": "20261225151121"
+    },
+    {
+      "code": "300394.SZ",
+      "name": "天孚通信",
+      "rank": 104,
+      "total_mv": 136476000000.0,
+      "price": 125.25,
+      "change_pct": -3.43,
+      "amount": 4206030000.0,
+      "turnover_rate": 3.01,
+      "pe_ttm": 51.79,
+      "pb": 21.22,
+      "float_mv": 136171000000.0,
+      "quote_at": "20261225151133"
+    },
+    {
+      "code": "300274.SZ",
+      "name": "阳光电源",
+      "rank": 105,
+      "total_mv": 134427000000.0,
+      "price": 64.84,
+      "change_pct": -2.33,
+      "amount": 1990100000.0,
+      "turnover_rate": 1.92,
+      "pe_ttm": 16.44,
+      "pb": 2.72,
+      "float_mv": 102931000000.0,
+      "quote_at": "20261225151130"
+    },
+    {
+      "code": "600999.SH",
+      "name": "招商证券",
+      "rank": 106,
+      "total_mv": 133144000000.0,
+      "price": 15.31,
+      "change_pct": 0.13,
+      "amount": 747190000.0,
+      "turnover_rate": 0.65,
+      "pe_ttm": 6.41,
+      "pb": 1.01,
+      "float_mv": 113631000000.0,
+      "quote_at": "20261225151114"
+    },
+    {
+      "code": "000063.SZ",
+      "name": "中兴通讯",
+      "rank": 107,
+      "total_mv": 132706000000.0,
+      "price": 26.91,
+      "change_pct": -2.46,
+      "amount": 981250000.0,
+      "turnover_rate": 0.9,
+      "pe_ttm": 30.47,
+      "pb": 1.74,
+      "float_mv": 108383000000.0,
+      "quote_at": "20261225151130"
+    },
+    {
+      "code": "300999.SZ",
+      "name": "金龙鱼",
+      "rank": 108,
+      "total_mv": 132286999999.99998,
+      "price": 24.4,
+      "change_pct": 0.83,
+      "amount": 119850000.0,
+      "turnover_rate": 0.91,
+      "pe_ttm": 40.95,
+      "pb": 1.36,
+      "float_mv": 13241000000.0,
+      "quote_at": "20261225151130"
+    },
+    {
+      "code": "600050.SH",
+      "name": "中国联通",
+      "rank": 109,
+      "total_mv": 132249000000.0,
+      "price": 4.23,
+      "change_pct": -0.24,
+      "amount": 387740000.0,
+      "turnover_rate": 0.3,
+      "pe_ttm": 21.48,
+      "pb": 0.76,
+      "float_mv": 131089000000.00002,
+      "quote_at": "20261225151115"
+    },
+    {
+      "code": "600183.SH",
+      "name": "生益科技",
+      "rank": 110,
+      "total_mv": 131846000000.0,
+      "price": 54.28,
+      "change_pct": -4.12,
+      "amount": 2429960000.0,
+      "turnover_rate": 1.83,
+      "pe_ttm": 17.31,
+      "pb": 5.48,
+      "float_mv": 130909999999.99998,
+      "quote_at": "20261225151117"
+    },
+    {
+      "code": "600926.SH",
+      "name": "杭州银行",
+      "rank": 111,
+      "total_mv": 131279000000.0
+    },
+    {
+      "code": "001248.SZ",
+      "name": "华润新能源",
+      "rank": 112,
+      "total_mv": 130684999999.99998
+    },
+    {
+      "code": "600111.SH",
+      "name": "北方稀土",
+      "rank": 113,
+      "total_mv": 130179000000.0
+    },
+    {
+      "code": "601169.SH",
+      "name": "北京银行",
+      "rank": 114,
+      "total_mv": 129818000000.0
+    },
+    {
+      "code": "002463.SZ",
+      "name": "沪电股份",
+      "rank": 115,
+      "total_mv": 128756000000.0
+    },
+    {
+      "code": "601600.SH",
+      "name": "中国铝业",
+      "rank": 116,
+      "total_mv": 128660999999.99998
+    },
+    {
+      "code": "300433.SZ",
+      "name": "蓝思科技",
+      "rank": 117,
+      "total_mv": 128484999999.99998
+    },
+    {
+      "code": "600019.SH",
+      "name": "宝钢股份",
+      "rank": 118,
+      "total_mv": 127425000000.0
+    },
+    {
+      "code": "601111.SH",
+      "name": "中国国航",
+      "rank": 119,
+      "total_mv": 126439000000.00002
+    },
+    {
+      "code": "600886.SH",
+      "name": "国投电力",
+      "rank": 120,
+      "total_mv": 125350000000.0
+    },
+    {
+      "code": "000792.SZ",
+      "name": "盐湖股份",
+      "rank": 121,
+      "total_mv": 124722000000.0
+    },
+    {
+      "code": "002384.SZ",
+      "name": "东山精密",
+      "rank": 122,
+      "total_mv": 124628000000.0
+    },
+    {
+      "code": "601872.SH",
+      "name": "招商轮船",
+      "rank": 123,
+      "total_mv": 124025000000.0
+    },
+    {
+      "code": "601881.SH",
+      "name": "中国银河",
+      "rank": 124,
+      "total_mv": 123231000000.0
+    },
+    {
+      "code": "600760.SH",
+      "name": "中航沈飞",
+      "rank": 125,
+      "total_mv": 120768000000.0
+    },
+    {
+      "code": "002916.SZ",
+      "name": "深南电路",
+      "rank": 126,
+      "total_mv": 118135999999.99998
+    },
+    {
+      "code": "600011.SH",
+      "name": "华能国际",
+      "rank": 127,
+      "total_mv": 116636999999.99998
+    },
+    {
+      "code": "300408.SZ",
+      "name": "三环集团",
+      "rank": 128,
+      "total_mv": 115830000000.0
+    },
+    {
+      "code": "300604.SZ",
+      "name": "长川科技",
+      "rank": 129,
+      "total_mv": 114823000000.0
+    },
+    {
+      "code": "300498.SZ",
+      "name": "温氏股份",
+      "rank": 130,
+      "total_mv": 114581000000.0
+    },
+    {
+      "code": "001289.SZ",
+      "name": "龙源电力",
+      "rank": 131,
+      "total_mv": 113860999999.99998
+    },
+    {
+      "code": "002493.SZ",
+      "name": "荣盛石化",
+      "rank": 132,
+      "total_mv": 113280000000.0
+    },
+    {
+      "code": "603019.SH",
+      "name": "中科曙光",
+      "rank": 133,
+      "total_mv": 112449000000.0
+    },
+    {
+      "code": "600547.SH",
+      "name": "山东黄金",
+      "rank": 134,
+      "total_mv": 111468000000.0
+    },
+    {
+      "code": "600346.SH",
+      "name": "恒力石化",
+      "rank": 135,
+      "total_mv": 111218000000.0
+    },
+    {
+      "code": "688082.SH",
+      "name": "盛美上海",
+      "rank": 136,
+      "total_mv": 110078000000.0
+    },
+    {
+      "code": "600015.SH",
+      "name": "华夏银行",
+      "rank": 137,
+      "total_mv": 109176000000.0
+    },
+    {
+      "code": "300476.SZ",
+      "name": "胜宏科技",
+      "rank": 138,
+      "total_mv": 107595000000.0
+    },
+    {
+      "code": "000166.SZ",
+      "name": "申万宏源",
+      "rank": 139,
+      "total_mv": 106921000000.0
+    },
+    {
+      "code": "301666.SZ",
+      "name": "大普微-UW",
+      "rank": 140,
+      "total_mv": 106699000000.0
+    },
+    {
+      "code": "600104.SH",
+      "name": "上汽集团",
+      "rank": 141,
+      "total_mv": 105985999999.99998
+    },
+    {
+      "code": "601390.SH",
+      "name": "中国中铁",
+      "rank": 142,
+      "total_mv": 105975000000.0
+    },
+    {
+      "code": "001399.SZ",
+      "name": "惠科股份",
+      "rank": 143,
+      "total_mv": 105776000000.0
+    },
+    {
+      "code": "000538.SZ",
+      "name": "云南白药",
+      "rank": 144,
+      "total_mv": 104451000000.0
+    },
+    {
+      "code": "001232.SZ",
+      "name": "嘉立创",
+      "rank": 145,
+      "total_mv": 104033999999.99998
+    },
+    {
+      "code": "601633.SH",
+      "name": "长城汽车",
+      "rank": 146,
+      "total_mv": 103968000000.0
+    },
+    {
+      "code": "601888.SH",
+      "name": "中国中免",
+      "rank": 147,
+      "total_mv": 103910999999.99998
+    },
+    {
+      "code": "000408.SZ",
+      "name": "藏格矿业",
+      "rank": 148,
+      "total_mv": 102607000000.0
+    },
+    {
+      "code": "601868.SH",
+      "name": "中国能建",
+      "rank": 149,
+      "total_mv": 101752000000.0
+    },
+    {
+      "code": "001280.SZ",
+      "name": "中国铀业",
+      "rank": 150,
+      "total_mv": 101610000000.0
+    }
+  ],
+  "pending_profiles": {
+    "601100.SH": {
+      "code": "601100",
+      "exchange": "SH",
+      "name_abbr": "恒立液压",
+      "board": "主板",
+      "industry_sw1": "机械设备",
+      "status": "待补完整公司档案",
+      "industry_sw2": "工程机械",
+      "industry_source": "sw_board",
+      "profile": {
+        "identity": {
+          "code": "601100",
+          "exchange": "SH",
+          "board": "主板",
+          "name_full": "江苏恒立液压股份有限公司",
+          "name_abbr": "恒立液压",
+          "aliases": [],
+          "name_en": "Jiangsu Hengli Hydraulic CO.,Ltd.",
+          "former_names": [
+            "恒立油缸"
+          ],
+          "industry_sw1": "机械设备",
+          "industry_sw2": "工程机械",
+          "list_date": "2011-10-28",
+          "found_date": "2005-06-02",
+          "province": "江苏",
+          "city": null,
+          "website": "www.henglihydraulic.com",
+          "chairman": "汪立平",
+          "employees": 8403,
+          "business_summary": "从事高压油缸、液压件、液压系统、高压柱塞泵及马达、高压液压阀、特种设备制造、精密…",
+          "profile": "江苏恒立液压股份有限公司是上交所上市公司(股票代码601100),总部位于中国常州,恒立液压经过30多年的专注与创新,从液压油缸制造发展成为集液压元件、精密铸件、液压系统等产业于一体的大型综合性企业。在中国、德国、美国、日本、墨西哥分别建有7个液压研发中心与12个生产制造基地。技术水平和生产规模已跻身于世界液压领域前列,为全球2000多家客户提供服务,主要市场涵盖30多个国家和地区,产品遍及工程机械、农业机械、工业工程、海洋工程、能源科技、隧道工程等众多行业。恒立将不断提升核心竞争优势,通过技术创新重塑中国制造。并健全、完善全球化供应链体系和销售服务体系,致力于为客户提供高效的液压技术解决方案和产品,为社会的可持续发展、绿色城市的建设和建设美好的未来做出更多贡献。",
+          "st_status": null,
+          "audit_opinion": null
+        },
+        "financials": {
+          "unit": "CNY",
+          "annual": [
+            {
+              "fiscal_year": 2021,
+              "report_date": "2021-12-31",
+              "revenue": 9309218099.0,
+              "revenue_yoy": 18.51,
+              "net_profit": 2693599998.0,
+              "net_profit_yoy": 19.51,
+              "net_profit_deducted": 2557500490.0,
+              "gross_margin": 44.01,
+              "net_margin": 28.99,
+              "eps": 2.06,
+              "bvps": 7.04,
+              "roe": 32.83,
+              "roa": 23.52,
+              "debt_ratio": 25.08,
+              "total_liab": 3092775476.0,
+              "total_assets": 12331640654,
+              "ocf_to_np": null,
+              "ocf": 2795650375.6
+            },
+            {
+              "fiscal_year": 2022,
+              "report_date": "2022-12-31",
+              "revenue": 8196713892.0,
+              "revenue_yoy": -11.95,
+              "net_profit": 2342722203.0,
+              "net_profit_yoy": -13.03,
+              "net_profit_deducted": 2230790815.0,
+              "gross_margin": 40.55,
+              "net_margin": 28.66,
+              "eps": 1.79,
+              "bvps": 9.42,
+              "roe": 22.6,
+              "roa": 16.46,
+              "debt_ratio": 21.75,
+              "total_liab": 3523139977.0,
+              "total_assets": 16198344722,
+              "ocf_to_np": null,
+              "ocf": 2063626782.41
+            },
+            {
+              "fiscal_year": 2023,
+              "report_date": "2023-12-31",
+              "revenue": 8984640413.0,
+              "revenue_yoy": 9.61,
+              "net_profit": 2498729074.0,
+              "net_profit_yoy": 6.66,
+              "net_profit_deducted": 2446533498.0,
+              "gross_margin": 41.74,
+              "net_margin": 27.87,
+              "eps": 1.86,
+              "bvps": 10.73,
+              "roe": 18.69,
+              "roa": 14.69,
+              "debt_ratio": 19.29,
+              "total_liab": 3452554861.0,
+              "total_assets": 17898158948,
+              "ocf_to_np": null,
+              "ocf": 2677147056.36
+            },
+            {
+              "fiscal_year": 2024,
+              "report_date": "2024-12-31",
+              "revenue": 9389689160.0,
+              "revenue_yoy": 4.51,
+              "net_profit": 2508706743.0,
+              "net_profit_yoy": 0.4,
+              "net_profit_deducted": 2284927896.0,
+              "gross_margin": 42.83,
+              "net_margin": 26.76,
+              "eps": 1.87,
+              "bvps": 11.76,
+              "roe": 16.81,
+              "roa": 13.39,
+              "debt_ratio": 19.4,
+              "total_liab": 3810271531.0,
+              "total_assets": 19640574902,
+              "ocf_to_np": null,
+              "ocf": 2478974863.3
+            },
+            {
+              "fiscal_year": 2025,
+              "report_date": "2025-12-31",
+              "revenue": 10941028859.0,
+              "revenue_yoy": 16.52,
+              "net_profit": 2734121067.0,
+              "net_profit_yoy": 8.99,
+              "net_profit_deducted": 2495371027.0,
+              "gross_margin": 41.58,
+              "net_margin": 25.04,
+              "eps": 2.04,
+              "bvps": 12.89,
+              "roe": 16.63,
+              "roa": 13.26,
+              "debt_ratio": 19.99,
+              "total_liab": 4332970537.0,
+              "total_assets": 21675690530,
+              "ocf_to_np": null,
+              "ocf": 1810946160.52
+            }
+          ],
+          "latest": {
+            "report_period": "2026-09-30",
+            "report_type": "2026年三季报",
+            "revenue": 10232639504.0,
+            "revenue_yoy": 31.36,
+            "net_profit": 2153630442.0,
+            "net_profit_yoy": 3.2,
+            "net_profit_deducted": 2154835285.0,
+            "gross_margin": 39.58,
+            "net_margin": 21.08,
+            "eps": 1.61,
+            "roe": 12.08,
+            "debt_ratio": 24.97,
+            "ocf": 1937944359.04
+          },
+          "derived": {
+            "revenue_cagr_3y": 10.1,
+            "net_profit_cagr_3y": 5.28,
+            "receivables_to_revenue": null,
+            "goodwill_to_equity": null
+          }
+        },
+        "shareholders": {
+          "controller": "汪立平,汪奇,钱佩新",
+          "controlling_shareholder": null,
+          "controlling_ratio": null,
+          "top10": [
+            {
+              "rank": 1,
+              "name": "江苏恒立控股集团有限公司",
+              "hold_num": 495474869.0,
+              "hold_ratio": 36.95,
+              "hold_num_change": 0
+            },
+            {
+              "rank": 2,
+              "name": "申诺科技(香港)有限公司",
+              "hold_num": 189095744.0,
+              "hold_ratio": 14.1,
+              "hold_num_change": 0
+            },
+            {
+              "rank": 3,
+              "name": "香港中央结算有限公司",
+              "hold_num": 179629022.0,
+              "hold_ratio": 13.4,
+              "hold_num_change": 7616502.0
+            },
+            {
+              "rank": 4,
+              "name": "宁波恒屹投资有限公司",
+              "hold_num": 178186340.0,
+              "hold_ratio": 13.29,
+              "hold_num_change": 0
+            },
+            {
+              "rank": 5,
+              "name": "阿布达比投资局-自有资金",
+              "hold_num": 16207103.0,
+              "hold_ratio": 1.21,
+              "hold_num_change": 5969009.0
+            },
+            {
+              "rank": 6,
+              "name": "兴业银行股份有限公司-华夏中证机器人交易型开放式指数证券投资基金",
+              "hold_num": 9619515.0,
+              "hold_ratio": 0.72,
+              "hold_num_change": 1648902.0
+            },
+            {
+              "rank": 7,
+              "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+              "hold_num": 4597168.0,
+              "hold_ratio": 0.34,
+              "hold_num_change": -23681.0
+            },
+            {
+              "rank": 8,
+              "name": "GICPRIVATE LIMITED",
+              "hold_num": 3588564.0,
+              "hold_ratio": 0.27,
+              "hold_num_change": -2168049.0
+            },
+            {
+              "rank": 9,
+              "name": "全国社保基金六零二组合",
+              "hold_num": 3557467.0,
+              "hold_ratio": 0.27,
+              "hold_num_change": -2023102.0
+            },
+            {
+              "rank": 10,
+              "name": "国泰海通证券股份有限公司-天弘中证机器人交易型开放式指数证券投资基金",
+              "hold_num": 3341356.0,
+              "hold_ratio": 0.25,
+              "hold_num_change": null
+            }
+          ],
+          "top10_date": "2026-09-30",
+          "holder_num": 32710.0,
+          "holder_num_change_pct": -5.66,
+          "holder_num_date": "2026-09-30",
+          "inst_hold_ratio": null,
+          "northbound_ratio": 13.4,
+          "executives": [
+            {
+              "name": "汪立平",
+              "title": "董事长",
+              "pay": null
+            },
+            {
+              "name": "邱永宁",
+              "title": "总经理",
+              "pay": null
+            },
+            {
+              "name": "张小芳",
+              "title": "董事会秘书",
+              "pay": null
+            }
+          ],
+          "pledge_ratio_total": null,
+          "unlock_12m": []
+        },
+        "dividends": {
+          "annual": [
+            {
+              "fiscal_year": 2021,
+              "dps_pretax": 0.73,
+              "total_amount": 952912800.0,
+              "payout_ratio": 35.38,
+              "dividend_yield": null,
+              "ex_date": "2022-06-09"
+            },
+            {
+              "fiscal_year": 2022,
+              "dps_pretax": 0.62,
+              "total_amount": 831309015.04,
+              "payout_ratio": 35.48,
+              "dividend_yield": null,
+              "ex_date": "2023-06-20"
+            },
+            {
+              "fiscal_year": 2023,
+              "dps_pretax": 0.7,
+              "total_amount": 938574694.4,
+              "payout_ratio": 37.56,
+              "dividend_yield": null,
+              "ex_date": "2024-06-28"
+            },
+            {
+              "fiscal_year": 2024,
+              "dps_pretax": 0.7,
+              "total_amount": 938574694.4,
+              "payout_ratio": 37.41,
+              "dividend_yield": null,
+              "ex_date": "2025-06-27"
+            },
+            {
+              "fiscal_year": 2025,
+              "dps_pretax": 0.86,
+              "total_amount": 1153106053.12,
+              "payout_ratio": 42.17,
+              "dividend_yield": null,
+              "ex_date": "2026-07-10"
+            }
+          ],
+          "consecutive_years": 6,
+          "cum_dividend_5y": 4814477256.96,
+          "cum_netprofit_5y": 12777879085.0,
+          "payout_5y": 37.68,
+          "buyback_3y": null
+        },
+        "peers": {
+          "peer_codes": [],
+          "segments": [
+            {
+              "name": "液压油缸",
+              "revenue": 5254207454.25,
+              "ratio": 48.02,
+              "type": "product",
+              "period": "2025年报"
+            },
+            {
+              "name": "液压泵阀及马达",
+              "revenue": 4325501731.11,
+              "ratio": 39.53,
+              "type": "product",
+              "period": "2025年报"
+            },
+            {
+              "name": "配件及铸件",
+              "revenue": 891317581.62,
+              "ratio": 8.15,
+              "type": "product",
+              "period": "2025年报"
+            },
+            {
+              "name": "液压系统",
+              "revenue": 385439097.97,
+              "ratio": 3.52,
+              "type": "product",
+              "period": "2025年报"
+            },
+            {
+              "name": "其他(补充)",
+              "revenue": 84562994.03,
+              "ratio": 0.77,
+              "type": "product",
+              "period": "2025年报"
+            },
+            {
+              "name": "国内销售",
+              "revenue": 8750191650.15,
+              "ratio": 79.98,
+              "type": "region",
+              "period": "2025年报"
+            },
+            {
+              "name": "国外销售",
+              "revenue": 2106274214.8,
+              "ratio": 19.25,
+              "type": "region",
+              "period": "2025年报"
+            },
+            {
+              "name": "其他(补充)",
+              "revenue": 84562994.03,
+              "ratio": 0.77,
+              "type": "region",
+              "period": "2025年报"
+            }
+          ]
+        },
+        "announcements": {
+          "items": [
+            {
+              "title": "江苏恒立液压股份有限公司关于2027年度日常关联交易预计的公告",
+              "date": "2026-11-07",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661048.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司关于召开2026年第三季度业绩说明会的公告",
+              "date": "2026-11-07",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661039.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司第六届董事会第七次会议决议公告",
+              "date": "2026-11-07",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225661011.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司关于吸收合并全资子公司的公告",
+              "date": "2026-11-07",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-11-07/1225660977.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司第六届董事会第六次会议决议公告",
+              "date": "2026-10-27",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626065.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司2026年第三季度报告",
+              "date": "2026-10-27",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626053.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司未来三年（2027-2029）融资计划",
+              "date": "2026-10-27",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-27/1225626038.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司关于控股股东部分股权质押的公告",
+              "date": "2026-10-23",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615554.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司2026年半年度权益分派实施公告",
+              "date": "2026-10-09",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225596547.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司关于召开2026年半年度业绩说明会的公告",
+              "date": "2026-08-25",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225499629.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司关于增加2026年度日常关联交易预计额度的公告",
+              "date": "2026-08-25",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497765.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司关于使用部分闲置自有资金投资低风险理财产品的公告",
+              "date": "2026-08-25",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497763.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司关于2026年半年度募集资金存放与使用情况的专项报告",
+              "date": "2026-08-25",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497733.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司2026年半年度报告摘要",
+              "date": "2026-08-25",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497703.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司关于2026年中期利润分配预案的公告",
+              "date": "2026-08-25",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497689.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司关于对外担保额度预计的公告",
+              "date": "2026-08-25",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497658.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司第六届董事会第五次会议决议公告",
+              "date": "2026-08-25",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497634.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司2026年半年度报告",
+              "date": "2026-08-25",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-08-25/1225497613.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司2025年年度权益分派实施公告",
+              "date": "2026-07-03",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-07-03/1225405168.PDF"
+            },
+            {
+              "title": "江苏恒立液压股份有限公司2025年年度股东会决议公告",
+              "date": "2026-05-23",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-05-23/1225325325.PDF"
+            }
+          ],
+          "count_12m": 57
+        },
+        "qa": {
+          "items": [
+            {
+              "question": "当前的股东人数是多少",
+              "answer": null,
+              "ask_date": "2026-12-10",
+              "answer_date": null,
+              "source": "sse_e",
+              "url": "https://sns.sseinfo.com/company.do?uid=1100"
+            },
+            {
+              "question": "請問把带有时间和姓名的股票交易软件持仓截图和身份证一并扫描发送至公司邮箱，可以获知 非定期报告相关时点的股东人数吗？盼你们具体，明确答复。【比如截至到2026年11月20日贵公司的股东人数是多少?",
+              "answer": null,
+              "ask_date": "2026-11-27",
+              "answer_date": null,
+              "source": "sse_e",
+              "url": "https://sns.sseinfo.com/company.do?uid=1100"
+            },
+            {
+              "question": "董秘您好，公司一直重视人才队伍建设，想了解下董事长汪立平、总经理邱永宁的毕业院校情况；另外公司是否有和该高校开展产学研、校企合作的布局？",
+              "answer": null,
+              "ask_date": "2026-11-16",
+              "answer_date": null,
+              "source": "sse_e",
+              "url": "https://sns.sseinfo.com/company.do?uid=1100"
+            }
+          ],
+          "count_12m": null,
+          "url": "https://sns.sseinfo.com/company.do?uid=1100"
+        },
+        "_meta": {
+          "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
+          "fetched_at": "2026-12-22T11:36:21+08:00",
+          "errors": {}
+        },
+        "_extras": {
+          "announcements": {
+            "fetched_at": "2026-12-16T10:55:09+08:00",
+            "error": null
+          },
+          "qa": {
+            "fetched_at": "2026-12-16T10:55:12+08:00",
+            "error": null
+          }
+        }
+      }
+    },
+    "002050.SZ": {
+      "code": "002050",
+      "exchange": "SZ",
+      "name_abbr": "三花智控",
+      "board": "主板",
+      "industry_sw1": "家用电器",
+      "status": "待补完整公司档案",
+      "industry_sw2": "家电零部件Ⅱ",
+      "industry_source": "sw_board",
+      "profile": {
+        "identity": {
+          "code": "002050",
+          "exchange": "SZ",
+          "board": "主板",
+          "name_full": "浙江三花智能控制股份有限公司",
+          "name_abbr": "三花智控",
+          "aliases": [],
+          "name_en": "Zhejiang Sanhua Intelligent Controls Co.,Ltd.",
+          "former_names": [
+            "三花股份→G三花→三花股份"
+          ],
+          "industry_sw1": "家用电器",
+          "industry_sw2": "家电零部件Ⅱ",
+          "list_date": "2005-06-07",
+          "found_date": "1994-09-10",
+          "province": "浙江",
+          "city": null,
+          "website": "www.zjshc.com",
+          "chairman": "张亚波",
+          "employees": 19090,
+          "business_summary": "家用电器研发",
+          "profile": "浙江三花智能控制股份有限公司坚持“专注领先、创新超越”的经营战略,以热泵技术和热管理系统产品的研究与应用为核心,专注于冷热转换、温度智能控制的环境热管理解决方案开发,致力于建筑暖通、电器设备和新能源汽车热管理领域的专业化经营。公司业务主要分为制冷空调电器零部件业务和汽车零部件业务。制冷空调电器零部件业务致力于建筑暖通、电器设备专业化经营,主要产品包括四通换向阀、电子膨胀阀、电磁阀、微通道换热器、Omega泵等,广泛应用于空调、冰箱、冷链物流、洗碗机等领域;汽车零部件业务专注于汽车热管理领域的深入研究,主要产品包括冷媒阀、换热器、泵类、水阀,以及新能源车热管理集成组件等,广泛应用于新能源汽车和传统燃油车。",
+          "st_status": null,
+          "audit_opinion": null
+        },
+        "financials": {
+          "unit": "CNY",
+          "annual": [
+            {
+              "fiscal_year": 2021,
+              "report_date": "2021-12-31",
+              "revenue": 16020809806.0,
+              "revenue_yoy": 32.3,
+              "net_profit": 1684044407.0,
+              "net_profit_yoy": 15.18,
+              "net_profit_deducted": 1487491274.0,
+              "gross_margin": 25.68,
+              "net_margin": 10.64,
+              "eps": 0.47,
+              "bvps": 2.99,
+              "roe": 15.98,
+              "roa": 8.39,
+              "debt_ratio": 52.36,
+              "total_liab": 12367376151.0,
+              "total_assets": 23619893337,
+              "ocf_to_np": null,
+              "ocf": 1555819103.29
+            },
+            {
+              "fiscal_year": 2022,
+              "report_date": "2022-12-31",
+              "revenue": 21347549741.0,
+              "revenue_yoy": 33.25,
+              "net_profit": 2573344180.0,
+              "net_profit_yoy": 52.81,
+              "net_profit_deducted": 2291450453.0,
+              "gross_margin": 26.08,
+              "net_margin": 12.22,
+              "eps": 0.72,
+              "bvps": 3.49,
+              "roe": 21.38,
+              "roa": 10.11,
+              "debt_ratio": 53.08,
+              "total_liab": 14841913965.0,
+              "total_assets": 27961405360,
+              "ocf_to_np": null,
+              "ocf": 2509666490.56
+            },
+            {
+              "fiscal_year": 2023,
+              "report_date": "2023-12-31",
+              "revenue": 24557802067.0,
+              "revenue_yoy": 15.04,
+              "net_profit": 2920992940.0,
+              "net_profit_yoy": 13.51,
+              "net_profit_deducted": 2917029188.0,
+              "gross_margin": 27.62,
+              "net_margin": 11.95,
+              "eps": 0.81,
+              "bvps": 4.79,
+              "roe": 19.18,
+              "roa": 9.8,
+              "debt_ratio": 43.36,
+              "total_liab": 13826877149.0,
+              "total_assets": 31888554310,
+              "ocf_to_np": null,
+              "ocf": 3723964354.63
+            },
+            {
+              "fiscal_year": 2024,
+              "report_date": "2024-12-31",
+              "revenue": 27947164516.0,
+              "revenue_yoy": 13.8,
+              "net_profit": 3099165128.0,
+              "net_profit_yoy": 6.1,
+              "net_profit_deducted": 3117935213.0,
+              "gross_margin": 27.47,
+              "net_margin": 11.13,
+              "eps": 0.84,
+              "bvps": 5.17,
+              "roe": 16.77,
+              "roa": 9.12,
+              "debt_ratio": 46.31,
+              "total_liab": 16835104903.0,
+              "total_assets": 36353066083,
+              "ocf_to_np": null,
+              "ocf": 4366630948.36
+            },
+            {
+              "fiscal_year": 2025,
+              "report_date": "2025-12-31",
+              "revenue": 31011744510.0,
+              "revenue_yoy": 10.97,
+              "net_profit": 4062891412.0,
+              "net_profit_yoy": 31.1,
+              "net_profit_deducted": 3958316943.0,
+              "gross_margin": 28.78,
+              "net_margin": 13.24,
+              "eps": 1.03,
+              "bvps": 7.54,
+              "roe": 15.8,
+              "roa": 9.58,
+              "debt_ratio": 35.15,
+              "total_liab": 17365901101.0,
+              "total_assets": 49405124043,
+              "ocf_to_np": null,
+              "ocf": 5090762717.98
+            }
+          ],
+          "latest": {
+            "report_period": "2026-09-30",
+            "report_type": "2026年三季报",
+            "revenue": 25273510066.0,
+            "revenue_yoy": 5.18,
+            "net_profit": 3067294321.0,
+            "net_profit_yoy": -5.4,
+            "net_profit_deducted": 3165788315.0,
+            "gross_margin": 28.34,
+            "net_margin": 12.41,
+            "eps": 0.73,
+            "roe": 9.38,
+            "debt_ratio": 35.29,
+            "ocf": 3748978408.12
+          },
+          "derived": {
+            "revenue_cagr_3y": 13.26,
+            "net_profit_cagr_3y": 16.44,
+            "receivables_to_revenue": null,
+            "goodwill_to_equity": null
+          }
+        },
+        "shareholders": {
+          "controller": "张亚波,张道才,张少波",
+          "controlling_shareholder": null,
+          "controlling_ratio": null,
+          "top10": [
+            {
+              "rank": 1,
+              "name": "三花控股集团有限公司",
+              "hold_num": 948487077.0,
+              "hold_ratio": 22.54,
+              "hold_num_change": 0
+            },
+            {
+              "rank": 2,
+              "name": "浙江三花绿能实业集团有限公司",
+              "hold_num": 664375189.0,
+              "hold_ratio": 15.79,
+              "hold_num_change": 0
+            },
+            {
+              "rank": 3,
+              "name": "HKSCC NOMINEES LIMITED",
+              "hold_num": 476521888.0,
+              "hold_ratio": 11.32,
+              "hold_num_change": 100.0
+            },
+            {
+              "rank": 4,
+              "name": "香港中央结算有限公司",
+              "hold_num": 81040230.0,
+              "hold_ratio": 1.93,
+              "hold_num_change": -8480654.0
+            },
+            {
+              "rank": 5,
+              "name": "兴业银行股份有限公司-华夏中证机器人交易型开放式指数证券投资基金",
+              "hold_num": 40169704.0,
+              "hold_ratio": 0.95,
+              "hold_num_change": 380100.0
+            },
+            {
+              "rank": 6,
+              "name": "张亚波",
+              "hold_num": 29268200.0,
+              "hold_ratio": 0.7,
+              "hold_num_change": 0
+            },
+            {
+              "rank": 7,
+              "name": "全国社保基金一零四组合",
+              "hold_num": 21007530.0,
+              "hold_ratio": 0.5,
+              "hold_num_change": null
+            },
+            {
+              "rank": 8,
+              "name": "国泰海通证券股份有限公司-天弘中证机器人交易型开放式指数证券投资基金",
+              "hold_num": 13951030.0,
+              "hold_ratio": 0.33,
+              "hold_num_change": 231807.0
+            },
+            {
+              "rank": 9,
+              "name": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+              "hold_num": 12874572.0,
+              "hold_ratio": 0.31,
+              "hold_num_change": 681400.0
+            },
+            {
+              "rank": 10,
+              "name": "中国建设银行股份有限公司-易方达国证机器人产业交易型开放式指数证券投资基金",
+              "hold_num": 12550890.0,
+              "hold_ratio": 0.3,
+              "hold_num_change": -842128.0
+            }
+          ],
+          "top10_date": "2026-09-30",
+          "holder_num": 585065.0,
+          "holder_num_change_pct": -6.78,
+          "holder_num_date": "2026-09-30",
+          "inst_hold_ratio": null,
+          "northbound_ratio": 1.93,
+          "executives": [
+            {
+              "name": "张亚波",
+              "title": "董事长",
+              "pay": null
+            },
+            {
+              "name": "王大勇",
+              "title": "总经理",
+              "pay": null
+            },
+            {
+              "name": "李智密",
+              "title": "董事会秘书",
+              "pay": null
+            }
+          ],
+          "pledge_ratio_total": null,
+          "unlock_12m": []
+        },
+        "dividends": {
+          "annual": [
+            {
+              "fiscal_year": 2021,
+              "dps_pretax": 0.15,
+              "total_amount": 538664896.2,
+              "payout_ratio": 31.99,
+              "dividend_yield": null,
+              "ex_date": "2022-05-11"
+            },
+            {
+              "fiscal_year": 2022,
+              "dps_pretax": 0.3,
+              "total_amount": 1077259785.0,
+              "payout_ratio": 41.86,
+              "dividend_yield": null,
+              "ex_date": "2023-06-09"
+            },
+            {
+              "fiscal_year": 2023,
+              "dps_pretax": 0.3,
+              "total_amount": 1119784660.5,
+              "payout_ratio": 38.34,
+              "dividend_yield": null,
+              "ex_date": "2024-06-13"
+            },
+            {
+              "fiscal_year": 2024,
+              "dps_pretax": 0.35,
+              "total_amount": 1306336337.25,
+              "payout_ratio": 42.15,
+              "dividend_yield": null,
+              "ex_date": "2025-05-22"
+            },
+            {
+              "fiscal_year": 2025,
+              "dps_pretax": 0.4,
+              "total_amount": 1683205574.0,
+              "payout_ratio": 41.43,
+              "dividend_yield": null,
+              "ex_date": "2026-07-15"
+            }
+          ],
+          "consecutive_years": 6,
+          "cum_dividend_5y": 5725251252.95,
+          "cum_netprofit_5y": 14340438067.0,
+          "payout_5y": 39.92,
+          "buyback_3y": null
+        },
+        "peers": {
+          "peer_codes": [],
+          "segments": [
+            {
+              "name": "制冷空调电器零部件",
+              "revenue": 18584743718.09,
+              "ratio": 59.93,
+              "type": "product",
+              "period": "2025年报"
+            },
+            {
+              "name": "汽车零部件",
+              "revenue": 12427000792.18,
+              "ratio": 40.07,
+              "type": "product",
+              "period": "2025年报"
+            },
+            {
+              "name": "国内销售",
+              "revenue": 17688255578.87,
+              "ratio": 57.04,
+              "type": "region",
+              "period": "2025年报"
+            },
+            {
+              "name": "国外销售",
+              "revenue": 13323488931.4,
+              "ratio": 42.96,
+              "type": "region",
+              "period": "2025年报"
+            }
+          ]
+        },
+        "announcements": {
+          "items": [
+            {
+              "title": "H股公告-翌日披露报表",
+              "date": "2026-10-30",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-30/1225645107.PDF"
+            },
+            {
+              "title": "关于调整公司2026年度日常关联交易预计的公告",
+              "date": "2026-10-29",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637001.PDF"
+            },
+            {
+              "title": "第八届董事会第二十四次会议决议公告",
+              "date": "2026-10-29",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225637000.PDF"
+            },
+            {
+              "title": "2026年三季度报告",
+              "date": "2026-10-29",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-29/1225636998.PDF"
+            },
+            {
+              "title": "关于变更公司财务总监的公告",
+              "date": "2026-10-23",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615987.PDF"
+            },
+            {
+              "title": "第八届董事会第二十三次临时会议决议公告",
+              "date": "2026-10-23",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615986.PDF"
+            },
+            {
+              "title": "H股公告-董事会会议召开日期",
+              "date": "2026-10-16",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607250.PDF"
+            },
+            {
+              "title": "关于回购公司A股股份的进展公告",
+              "date": "2026-10-16",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-16/1225607208.PDF"
+            },
+            {
+              "title": "H股公告-翌日披露报表",
+              "date": "2026-10-14",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-14/1225603806.PDF"
+            },
+            {
+              "title": "H股公告-截至2026年9月30日止之股份发行人的证券变动月报表",
+              "date": "2026-10-09",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225597828.PDF"
+            },
+            {
+              "title": "关于回购公司A股股份的进展公告",
+              "date": "2026-10-09",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-10-09/1225597549.PDF"
+            },
+            {
+              "title": "北京市中伦律师事务所关于浙江三花智能控制股份有限公司2024年股票增值权激励计划调整行权价格的法律意见书",
+              "date": "2026-09-22",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575624.PDF"
+            },
+            {
+              "title": "董事会薪酬与考核委员会关于公司股权激励相关事项的核查意见",
+              "date": "2026-09-22",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575623.PDF"
+            },
+            {
+              "title": "北京市中伦律师事务所关于浙江三花智能控制股份有限公司2024年限制性股票激励计划调整回购价格的法律意见书",
+              "date": "2026-09-22",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575622.PDF"
+            },
+            {
+              "title": "关于2024年限制性股票激励计划调整回购价格的公告",
+              "date": "2026-09-22",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575621.PDF"
+            },
+            {
+              "title": "关于2024年股票增值权激励计划调整行权价格的公告",
+              "date": "2026-09-22",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575620.PDF"
+            },
+            {
+              "title": "第八届董事会第二十二次临时会议决议公告",
+              "date": "2026-09-22",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575619.PDF"
+            },
+            {
+              "title": "关于调整回购A股股份价格上限的公告",
+              "date": "2026-09-22",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575490.PDF"
+            },
+            {
+              "title": "2026年中期A股权益分派实施公告",
+              "date": "2026-09-22",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-22/1225575489.PDF"
+            },
+            {
+              "title": "公司章程（2026年9月）",
+              "date": "2026-09-16",
+              "type": null,
+              "url": "https://static.cninfo.com.cn/finalpage/2026-09-16/1225566907.PDF"
+            }
+          ],
+          "count_12m": 188
+        },
+        "qa": {
+          "items": []
+        },
+        "_meta": {
+          "source": "东方财富 F10 / 数据中心（自动补档，待复核）",
+          "fetched_at": "2026-12-21T15:11:09+08:00",
+          "errors": {}
+        },
+        "_extras": {
+          "announcements": {
+            "fetched_at": "2026-10-30T00:01:03+08:00",
+            "error": null
+          },
+          "qa": {
+            "fetched_at": null,
+            "error": "Unsupported 互动易需要巨潮 orgId"
+          }
+        }
+      }
+    }
+  }
+}

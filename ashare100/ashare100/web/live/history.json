@@ -1480,5 +1480,13 @@
     "exited": [
       "603986.SH"
     ]
+  },
+  {
+    "snapshot": "snapshots/20261225T071151Z.json",
+    "quote_date": "2026-12-25",
+    "slot": "close",
+    "base_label": "2026-12-25 11:36",
+    "entered": [],
+    "exited": []
   }
 ]
