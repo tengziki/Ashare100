@@ -1,23 +1,23 @@
 {
  "code": "603986.SH",
  "name": "兆易创新",
- "exited_on": "2026-11-26",
- "exited_vs": "2026-11-25 收盘",
- "last_rank": 100,
- "now_rank": 97,
- "now_total_mv": 144392000000.0,
+ "exited_on": "2026-12-25",
+ "exited_vs": "2026-12-24 收盘",
+ "last_rank": 99,
+ "now_rank": 101,
+ "now_total_mv": 142047000000.0,
  "profile_status": "verified_snapshot",
  "market": {
-  "price": 198.28,
-  "change_pct": -6.69,
-  "amount": 5835900000.0,
-  "turnover_rate": 4.27,
-  "pe_ttm": 12.0,
-  "pb": 1.82,
-  "total_mv": 139583000000.0,
-  "float_mv": 132990000000.00002,
-  "quote_at": "20261125161439",
-  "as_of_date": "2026-11-25"
+  "price": 206.5,
+  "change_pct": -0.19,
+  "amount": 3153920000.0,
+  "turnover_rate": 2.27,
+  "pe_ttm": 12.5,
+  "pb": 1.89,
+  "total_mv": 145370000000.0,
+  "float_mv": 138503000000.0,
+  "quote_at": "20261224161454",
+  "as_of_date": "2026-12-24"
  },
  "profile": {
   "identity": {
@@ -654,5 +654,5 @@
    "count_12m": null
   }
  },
- "now_at": "2026-11-27"
+ "now_at": "2026-12-25"
 }
