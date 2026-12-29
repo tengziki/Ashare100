@@ -1552,5 +1552,13 @@
     "base_label": "2026-12-29 收盘",
     "entered": [],
     "exited": []
+  },
+  {
+    "snapshot": "snapshots/20261229T154441Z.json",
+    "quote_date": "2026-12-29",
+    "slot": "close",
+    "base_label": "2026-12-29 收盘",
+    "entered": [],
+    "exited": []
   }
 ]
