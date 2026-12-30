@@ -1,7 +1,7 @@
 {
-  "snapshot": "snapshots/20261230T033634Z.json",
-  "generated_at": "2026-12-30T11:36:28+08:00",
+  "snapshot": "snapshots/20261230T071110Z.json",
+  "generated_at": "2026-12-30T15:11:10+08:00",
   "quote_date": "2026-12-30",
-  "ranking_status": "intraday_provisional",
+  "ranking_status": "close_confirmed",
   "member_count": 100
 }
