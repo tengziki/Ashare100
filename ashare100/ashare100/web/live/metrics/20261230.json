@@ -1,8 +1,8 @@
 {
  "meta": {
   "quote_date": "2026-12-30",
-  "generated_at": "2026-12-30T19:16:57+08:00",
-  "snapshot_generated_at": "2026-12-30T19:11:44+08:00",
+  "generated_at": "2026-12-30T23:06:45+08:00",
+  "snapshot_generated_at": "2026-12-30T23:02:12+08:00",
   "sources": {
    "kline": "腾讯前复权日 K",
    "dividends": "东方财富数据中心分红明细"
@@ -110,12 +110,23 @@
    "dps_fiscal_year": 2025,
    "dps_pretax": 1.1449
   },
+  "601088.SH": {
+   "price": 52.83,
+   "ytd_return": 37.26,
+   "return_1y": 37.43,
+   "return_3y": 121.6,
+   "high_52w": 53.0,
+   "low_52w": 36.72,
+   "dividend_yield": 3.8,
+   "dps_fiscal_year": 2025,
+   "dps_pretax": 2.01
+  },
   "600036.SH": {
    "price": 45.29,
    "ytd_return": 12.99,
    "return_1y": 12.48,
    "return_3y": 107.45,
-   "high_52w": 45.29,
+   "high_52w": 45.33,
    "low_52w": 34.277,
    "dividend_yield": 4.45,
    "dps_fiscal_year": 2025,
@@ -170,7 +181,7 @@
    "ytd_return": 32.77,
    "return_1y": 32.97,
    "return_3y": 104.32,
-   "high_52w": 9.18,
+   "high_52w": 9.24,
    "low_52w": 6.034,
    "dividend_yield": 3.54,
    "dps_fiscal_year": 2025,
@@ -214,7 +225,7 @@
    "ytd_return": 16.1,
    "return_1y": 15.87,
    "return_3y": 70.31,
-   "high_52w": 5.92,
+   "high_52w": 5.93,
    "low_52w": 4.532,
    "dividend_yield": 3.69,
    "dps_fiscal_year": 2025,
@@ -269,7 +280,7 @@
    "ytd_return": 35.13,
    "return_1y": 36.63,
    "return_3y": 145.22,
-   "high_52w": 9.88,
+   "high_52w": 9.9,
    "low_52w": 6.647,
    "dividend_yield": 3.86,
    "dps_fiscal_year": 2025,
@@ -385,17 +396,6 @@
    "dps_fiscal_year": 2025,
    "dps_pretax": 0.299
   },
-  "002415.SZ": {
-   "price": 37.25,
-   "ytd_return": 30.52,
-   "return_1y": 30.47,
-   "return_3y": 18.54,
-   "high_52w": 38.63,
-   "low_52w": 28.26,
-   "dividend_yield": 3.09,
-   "dps_fiscal_year": 2025,
-   "dps_pretax": 1.15
-  },
   "601319.SH": {
    "price": 7.65,
    "ytd_return": -12.02,
@@ -406,6 +406,17 @@
    "dividend_yield": 2.88,
    "dps_fiscal_year": 2025,
    "dps_pretax": 0.22
+  },
+  "002415.SZ": {
+   "price": 37.25,
+   "ytd_return": 30.52,
+   "return_1y": 30.47,
+   "return_3y": 18.54,
+   "high_52w": 38.63,
+   "low_52w": 28.26,
+   "dividend_yield": 3.09,
+   "dps_fiscal_year": 2025,
+   "dps_pretax": 1.15
   },
   "688347.SH": {
    "price": 160.5,
@@ -1099,17 +1110,6 @@
    "dividend_yield": 5.8,
    "dps_fiscal_year": 2025,
    "dps_pretax": 0.52
-  },
-  "601088.SH": {
-   "price": 52.83,
-   "ytd_return": 37.26,
-   "return_1y": 37.43,
-   "return_3y": 121.6,
-   "high_52w": 53.0,
-   "low_52w": 36.72,
-   "dividend_yield": 3.8,
-   "dps_fiscal_year": 2025,
-   "dps_pretax": 2.01
   }
  },
  "errors": {}
