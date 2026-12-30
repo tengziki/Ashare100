@@ -1,23 +1,23 @@
 {
  "code": "002050.SZ",
  "name": "三花智控",
- "exited_on": "2026-12-18",
- "exited_vs": "2026-12-17 收盘",
- "last_rank": 100,
- "now_rank": 100,
- "now_total_mv": 150329000000.0,
+ "exited_on": "2026-12-30",
+ "exited_vs": "2026-12-29 收盘",
+ "last_rank": 99,
+ "now_rank": 101,
+ "now_total_mv": 139642000000.0,
  "profile_status": "auto_profile",
  "market": {
-  "price": 35.52,
-  "change_pct": -0.75,
-  "amount": 3335980000.0,
-  "turnover_rate": 2.51,
-  "pe_ttm": 38.44,
-  "pb": 4.56,
-  "total_mv": 149446000000.0,
-  "float_mv": 131108000000.0,
-  "quote_at": "20261217161500",
-  "as_of_date": "2026-12-17"
+  "price": 34.29,
+  "change_pct": 0.23,
+  "amount": 1717330000.0,
+  "turnover_rate": 1.35,
+  "pe_ttm": 37.11,
+  "pb": 4.4,
+  "total_mv": 144271000000.0,
+  "float_mv": 126568000000.0,
+  "quote_at": "20261229161500",
+  "as_of_date": "2026-12-29"
  },
  "profile": {
   "identity": {
@@ -494,5 +494,5 @@
    }
   }
  },
- "now_at": "2026-12-21"
+ "now_at": "2026-12-30"
 }
