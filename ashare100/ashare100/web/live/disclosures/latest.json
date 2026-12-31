@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T15:11:56+08:00",
+  "generated_at": "2026-12-31T19:31:20+08:00",
   "member_count": 100,
   "announcements_fresh": 100,
   "problems": 0,
   "qa_unsupported": 0,
-  "snapshot": "snapshots/20261231T071112Z.json"
+  "snapshot": "snapshots/20261231T112959Z.json"
  },
  "companies": {
   "601398.SH": {
@@ -134,7 +134,7 @@
     ],
     "count_12m": 155
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -205,7 +205,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1398"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601939.SH": {
    "announcements": {
@@ -333,7 +333,7 @@
     ],
     "count_12m": 87
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -380,7 +380,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1939"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601288.SH": {
    "announcements": {
@@ -508,7 +508,7 @@
     ],
     "count_12m": 129
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -539,7 +539,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1288"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688825.SH": {
    "announcements": {
@@ -667,7 +667,7 @@
     ],
     "count_12m": 76
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -738,7 +738,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=343138"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601857.SH": {
    "announcements": {
@@ -866,7 +866,7 @@
     ],
     "count_12m": 79
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -929,7 +929,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1857"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600941.SH": {
    "announcements": {
@@ -1057,7 +1057,7 @@
     ],
     "count_12m": 68
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -1112,7 +1112,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=236809"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601988.SH": {
    "announcements": {
@@ -1240,7 +1240,7 @@
     ],
     "count_12m": 110
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -1295,7 +1295,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1988"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600519.SH": {
    "announcements": {
@@ -1423,7 +1423,7 @@
     ],
     "count_12m": 70
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -1494,7 +1494,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=519"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600938.SH": {
    "announcements": {
@@ -1622,7 +1622,7 @@
     ],
     "count_12m": 61
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -1693,7 +1693,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=247563"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601088.SH": {
    "announcements": {
@@ -1821,7 +1821,7 @@
     ],
     "count_12m": 153
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -1892,7 +1892,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1088"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600036.SH": {
    "announcements": {
@@ -2020,7 +2020,7 @@
     ],
     "count_12m": 91
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -2091,7 +2091,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=36"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601318.SH": {
    "announcements": {
@@ -2219,7 +2219,7 @@
     ],
     "count_12m": 97
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -2290,7 +2290,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1318"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "300750.SZ": {
    "announcements": {
@@ -2418,7 +2418,7 @@
     ],
     "count_12m": 220
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -2489,7 +2489,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300750&orgId=GD165627"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601628.SH": {
    "announcements": {
@@ -2617,7 +2617,7 @@
     ],
     "count_12m": 87
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -2680,7 +2680,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1628"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688981.SH": {
    "announcements": {
@@ -2808,7 +2808,7 @@
     ],
     "count_12m": 135
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -2879,7 +2879,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=173884"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601328.SH": {
    "announcements": {
@@ -3007,7 +3007,7 @@
     ],
     "count_12m": 101
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -3054,7 +3054,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1328"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600900.SH": {
    "announcements": {
@@ -3182,7 +3182,7 @@
     ],
     "count_12m": 94
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -3253,7 +3253,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=900"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600028.SH": {
    "announcements": {
@@ -3381,7 +3381,7 @@
     ],
     "count_12m": 190
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -3436,7 +3436,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=28"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601899.SH": {
    "announcements": {
@@ -3564,7 +3564,7 @@
     ],
     "count_12m": 155
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -3635,7 +3635,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1899"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "002594.SZ": {
    "announcements": {
@@ -3763,7 +3763,7 @@
     ],
     "count_12m": 109
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -3834,7 +3834,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002594&orgId=gshk0001211"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601138.SH": {
    "announcements": {
@@ -3962,7 +3962,7 @@
     ],
     "count_12m": 99
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -4033,7 +4033,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=119303"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "000333.SZ": {
    "announcements": {
@@ -4161,7 +4161,7 @@
     ],
     "count_12m": 149
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -4232,7 +4232,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000333&orgId=9900005965"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601658.SH": {
    "announcements": {
@@ -4360,13 +4360,13 @@
     ],
     "count_12m": 87
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [],
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=152148"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601728.SH": {
    "announcements": {
@@ -4494,7 +4494,7 @@
     ],
     "count_12m": 73
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -4525,7 +4525,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=219949"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601998.SH": {
    "announcements": {
@@ -4653,7 +4653,7 @@
     ],
     "count_12m": 116
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -4684,7 +4684,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1998"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688256.SH": {
    "announcements": {
@@ -4812,7 +4812,7 @@
     ],
     "count_12m": 93
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -4883,7 +4883,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=173882"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "603259.SH": {
    "announcements": {
@@ -5011,7 +5011,7 @@
     ],
     "count_12m": 141
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -5082,7 +5082,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=121066"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688041.SH": {
    "announcements": {
@@ -5210,7 +5210,7 @@
     ],
     "count_12m": 109
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -5281,7 +5281,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=257283"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688235.SH": {
    "announcements": {
@@ -5409,7 +5409,7 @@
     ],
     "count_12m": 110
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -5440,7 +5440,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=235008"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601166.SH": {
    "announcements": {
@@ -5568,7 +5568,7 @@
     ],
     "count_12m": 74
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -5639,11 +5639,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1166"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "300308.SZ": {
    "announcements": {
     "items": [
+     {
+      "title": "H股公告（翌日披露报表）",
+      "date": "2026-12-31",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225764844.PDF"
+     },
      {
       "title": "H股公告（翌日披露报表）",
       "date": "2026-12-31",
@@ -5757,17 +5763,11 @@
       "date": "2026-12-02",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701490.PDF"
-     },
-     {
-      "title": "H股公告（截至2026年11月30日止股份发行人的证券变动月报表）",
-      "date": "2026-12-02",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-02/1225701489.PDF"
      }
     ],
-    "count_12m": 241
+    "count_12m": 242
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -5838,7 +5838,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300308&orgId=9900022016"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600030.SH": {
    "announcements": {
@@ -5966,7 +5966,7 @@
     ],
     "count_12m": 172
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -6037,7 +6037,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=30"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600000.SH": {
    "announcements": {
@@ -6165,7 +6165,7 @@
     ],
     "count_12m": 86
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -6204,7 +6204,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=65"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "002475.SZ": {
    "announcements": {
@@ -6332,7 +6332,7 @@
     ],
     "count_12m": 231
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -6403,7 +6403,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002475&orgId=9900014448"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "002371.SZ": {
    "announcements": {
@@ -6531,7 +6531,7 @@
     ],
     "count_12m": 126
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -6602,7 +6602,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002371&orgId=9900006137"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601319.SH": {
    "announcements": {
@@ -6730,7 +6730,7 @@
     ],
     "count_12m": 137
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -6759,9 +6759,9 @@
      },
      {
       "question": "相关负责人好，想问下公司2026年权益投资情况如何？具体有哪些重点布局？如何展望2027年权益投资市场？2027年在权益投资上有何计划，将重点布局哪些方向？",
-      "answer": null,
+      "answer": "尊敬的投资者，您好，感谢您对公司的关注！ 2026年，面对权益市场波动加大的复杂环境，公司坚持长期投资、价值投资、稳健投资理念，权益投资“总量稳、结构优”，总体仓位保持稳定，配置结构持续优化，稳步加大高股息、低波动资产配置，努力增强新准则下投资收益的稳定性。同时，在重点领域投资方面，公司立足保险资金耐心资本、长期资本属性，积极服务实体经济和金融“五篇大文章”，在科技自立自强和新质生产力领域布局优质资产，不断提升权益投资的综合贡献。 展望2027年，中国经济正处在转型发展的关键时期，宏观政策积极有为，新旧动能加快转换。随着资本市场稳市机制的不断完善，市场韧性与内在稳定性持续增强，长期健康发展的基础更加坚实。未来公司权益投资将坚持稳中求进，进一步丰富投资策略，采用价值、成长、红利均衡、稳健的配置结构，提升投资组合的分散性与稳健性。在具体投资方向上，公司将基于对经济转型与产业升级趋势的深度研判，继续聚焦国家政策支持的新兴产业、具有全球竞争力的行业龙头，以及具备稳定分红能力的优质企业，加大对实体经济的支持力度，力争为股东创造长期、稳定的投资回报。",
       "ask_date": "2026-12-10",
-      "answer_date": null,
+      "answer_date": "2026-12-31",
       "source": "sse_e",
       "url": "https://sns.sseinfo.com/company.do?uid=129048"
      },
@@ -6801,7 +6801,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=129048"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "002415.SZ": {
    "announcements": {
@@ -6929,7 +6929,7 @@
     ],
     "count_12m": 88
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -7000,7 +7000,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002415&orgId=9900012688"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688347.SH": {
    "announcements": {
@@ -7128,7 +7128,7 @@
     ],
     "count_12m": 234
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -7199,7 +7199,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=275778"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601601.SH": {
    "announcements": {
@@ -7327,7 +7327,7 @@
     ],
     "count_12m": 103
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -7398,7 +7398,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1601"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "000858.SZ": {
    "announcements": {
@@ -7526,7 +7526,7 @@
     ],
     "count_12m": 95
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -7597,7 +7597,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000858&orgId=gssz0000858"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600276.SH": {
    "announcements": {
@@ -7725,7 +7725,7 @@
     ],
     "count_12m": 316
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -7796,7 +7796,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=276"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600150.SH": {
    "announcements": {
@@ -7924,7 +7924,7 @@
     ],
     "count_12m": 93
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -7995,7 +7995,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=150"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601225.SH": {
    "announcements": {
@@ -8123,7 +8123,7 @@
     ],
     "count_12m": 64
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -8178,7 +8178,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=15299"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601919.SH": {
    "announcements": {
@@ -8306,7 +8306,7 @@
     ],
     "count_12m": 190
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -8353,7 +8353,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1919"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "603993.SH": {
    "announcements": {
@@ -8481,7 +8481,7 @@
     ],
     "count_12m": 117
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -8552,7 +8552,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=3993"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "300059.SZ": {
    "announcements": {
@@ -8680,9 +8680,17 @@
     ],
     "count_12m": 93
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
+     {
+      "question": "董秘您好。近期AI攻破银行系统盗刷现金的新闻频出。东方财富做了哪些应对AI攻击的措施？作为东方财富用户有些担忧。",
+      "answer": "尊敬的投资者，您好！互联网系统安全稳定运行重于泰山。公司始终高度重视网络安全、信息系统安全及客户资产安全，已注意到相关报道，并进一步采取针对性措施，持续提升安全风险的识别、防御和处置能力，以保障信息系统与网络系统稳定运行。感谢您对公司的关注。",
+      "ask_date": "2026-12-29",
+      "answer_date": "2026-12-31",
+      "source": "irm",
+      "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300059&orgId=9900010488"
+     },
      {
       "question": "董秘您好，我是公司股东兼客户。关注到 2026 年 12 月 21 日有报道称，香港某证券公司疑似遭受网络攻击并出现未经授权交易。请问公司目前网络安全防护、客户账户安全、异常交易监测及应急处置机制是否完善？是否开展过网络安全等级保护、渗透测试和漏洞排查？如发生网络安全事件，公司将如何保障客户资金与信息安全并及时履行披露义务？",
       "answer": "尊敬的投资者，您好！公司始终高度重视网络安全、信息系统安全及客户资产安全，持续加强网络安全防护、客户身份认证、账户安全管理、异常交易监测及应急处置机制建设，按照监管要求开展网络安全等级保护、渗透测试、漏洞排查、安全评估及应急演练，不断提升安全风险识别、防御和处置能力，切实维护客户资金及信息安全，并严格按照相关法律法规和监管要求履行报告及信息披露义务。感谢您对公司的关注。",
@@ -8738,20 +8746,12 @@
       "answer_date": "2026-11-27",
       "source": "irm",
       "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300059&orgId=9900010488"
-     },
-     {
-      "question": "公司这么多年这么赚钱，且现金流充足，为何不响应国家号召，多年来都没进行分红？不知道你们怎么想的，怎么回报投资者？",
-      "answer": "尊敬的投资者，您好，公司重视投资者回报，自上市以来每年进行现金分红。公司坚定贯彻“以投资者为本”的理念，在制定分红政策时，充分考虑业务发展资金需求、经营计划安排等因素，以确保在给予投资者持续、稳定投资回报的同时，保持公司可持续健康发展。感谢您对公司的关注。",
-      "ask_date": "2026-11-19",
-      "answer_date": "2026-11-27",
-      "source": "irm",
-      "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300059&orgId=9900010488"
      }
     ],
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300059&orgId=9900010488"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601816.SH": {
    "announcements": {
@@ -8879,7 +8879,7 @@
     ],
     "count_12m": 90
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -8950,7 +8950,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=155463"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688836.SH": {
    "announcements": {
@@ -9078,7 +9078,7 @@
     ],
     "count_12m": 48
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -9149,7 +9149,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=343142"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601211.SH": {
    "announcements": {
@@ -9277,7 +9277,7 @@
     ],
     "count_12m": 121
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -9289,18 +9289,18 @@
       "url": "https://sns.sseinfo.com/company.do?uid=44072"
      },
      {
-      "question": "近年以来，公司股价长期破净，股民损失惨重。然而股价下跌的趋势背后，董秘回答令我们感到寒心，二级市场有波动，投资者都知道，但国九条除了要求上市公司稳定，提高分红，还要求上市公司做好市值管理，股民拿着真金白银在支持，换来的是一次又一次被辜负，请问你们还有哪些措施，能够让我们感到安心！",
-      "answer": "尊敬的投资者，您好！基本面是决定长期投资价值的核心因素。公司完成合并后，综合竞争力跃居行业最前列。在此基础上，深入践行以客户为中心的经营理念，统筹推进整合融合、深化转型和境外拓展，经营业绩持续提升，多项核心业务指标保持领先。 上市公司股价不仅取决于公司基本面，还受到宏观经济、市场环境及供需关系等因素影响，短期看具有波动性。公司在高质量发展的基础上，综合运用常态化分红、并购重组、股权激励、股份回购、强化投资者关系管理与信息披露等多种方式，不断提升公司长期投资价值和股东回报能力。现金分红方面，公司坚持一年多次分红，保持高比例的分红水平，2025年现金分红加股份回购总额达100亿元，占当年扣非归母净利润的47%，分红金额和比例位居头部券商前列。2026年中期每股分配红利0.3元（含税）、同比增加100%，为连续第三年开展中期分红。回购注销方面，公司历史上曾多次实施股份回购，2025年，公司回购A股股份6,752万股，回购金额12亿元。2026年，公司将承继自原海通证券的4,779万A股回购股份的用途由“维护公司价值及股东权益”变更为“用于注销并减少公司注册资本”，并完成注销。信息披露及投资者沟通方面，公司首次以“现场会议+网络直播”的形式面向全球投资者举办公司2025年度业绩发布会，同时通过举办投资者交流会、开展业绩路演等方式，加强公司管理层与投资者的面对面沟通。未来，公司将持续关注资本市场动态及公司股价表现，在夯实核心竞争力、稳步提升ROE的基础上，不断增强分红稳定性、持续性和可预期性，持续优化股份回购机制，并结合公司实际情况，研究和考虑进一步丰富价值运营和价值实现手段，促进公司股价合理反映公司的投资价值，努力提升投资者回报水平。感谢您对公司的关注！",
+      "question": "海南矿业收购丰瑞氟业股权被上交所否决，做为该宗业务的财务顾问，国泰海通证券的专业水准就这么差吗，一份合乎逻辑的材料都整不出来，否决理由是“数字反复出错”，口口声声称自己是头部券商怎么犯这么低级的错误呀？",
+      "answer": "尊敬的投资者，您好！项目的顺利实施需要交易各方和中介团队的通力合作，针对上述事项，公司认真总结经验教训，持续健全投资银行业务内部控制管理体系，筑牢合规风控底线，不断提升投资银行业务执业质量。感谢您对公司的关注！",
       "ask_date": "2026-12-24",
-      "answer_date": "2026-12-30",
+      "answer_date": "2026-12-31",
       "source": "sse_e",
       "url": "https://sns.sseinfo.com/company.do?uid=44072"
      },
      {
-      "question": "海南矿业收购丰瑞氟业股权被上交所否决，做为该宗业务的财务顾问，国泰海通证券的专业水准就这么差吗，一份合乎逻辑的材料都整不出来，否决理由是“数字反复出错”，口口声声称自己是头部券商怎么犯这么低级的错误呀？",
-      "answer": null,
+      "question": "近年以来，公司股价长期破净，股民损失惨重。然而股价下跌的趋势背后，董秘回答令我们感到寒心，二级市场有波动，投资者都知道，但国九条除了要求上市公司稳定，提高分红，还要求上市公司做好市值管理，股民拿着真金白银在支持，换来的是一次又一次被辜负，请问你们还有哪些措施，能够让我们感到安心！",
+      "answer": "尊敬的投资者，您好！基本面是决定长期投资价值的核心因素。公司完成合并后，综合竞争力跃居行业最前列。在此基础上，深入践行以客户为中心的经营理念，统筹推进整合融合、深化转型和境外拓展，经营业绩持续提升，多项核心业务指标保持领先。 上市公司股价不仅取决于公司基本面，还受到宏观经济、市场环境及供需关系等因素影响，短期看具有波动性。公司在高质量发展的基础上，综合运用常态化分红、并购重组、股权激励、股份回购、强化投资者关系管理与信息披露等多种方式，不断提升公司长期投资价值和股东回报能力。现金分红方面，公司坚持一年多次分红，保持高比例的分红水平，2025年现金分红加股份回购总额达100亿元，占当年扣非归母净利润的47%，分红金额和比例位居头部券商前列。2026年中期每股分配红利0.3元（含税）、同比增加100%，为连续第三年开展中期分红。回购注销方面，公司历史上曾多次实施股份回购，2025年，公司回购A股股份6,752万股，回购金额12亿元。2026年，公司将承继自原海通证券的4,779万A股回购股份的用途由“维护公司价值及股东权益”变更为“用于注销并减少公司注册资本”，并完成注销。信息披露及投资者沟通方面，公司首次以“现场会议+网络直播”的形式面向全球投资者举办公司2025年度业绩发布会，同时通过举办投资者交流会、开展业绩路演等方式，加强公司管理层与投资者的面对面沟通。未来，公司将持续关注资本市场动态及公司股价表现，在夯实核心竞争力、稳步提升ROE的基础上，不断增强分红稳定性、持续性和可预期性，持续优化股份回购机制，并结合公司实际情况，研究和考虑进一步丰富价值运营和价值实现手段，促进公司股价合理反映公司的投资价值，努力提升投资者回报水平。感谢您对公司的关注！",
       "ask_date": "2026-12-24",
-      "answer_date": null,
+      "answer_date": "2026-12-30",
       "source": "sse_e",
       "url": "https://sns.sseinfo.com/company.do?uid=44072"
      },
@@ -9348,7 +9348,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=44072"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "003816.SZ": {
    "announcements": {
@@ -9476,7 +9476,7 @@
     ],
     "count_12m": 193
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -9547,7 +9547,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=003816&orgId=9900027002"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600919.SH": {
    "announcements": {
@@ -9675,7 +9675,7 @@
     ],
     "count_12m": 71
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -9746,7 +9746,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=74475"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "002714.SZ": {
    "announcements": {
@@ -9874,7 +9874,7 @@
     ],
     "count_12m": 195
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -9945,7 +9945,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002714&orgId=9900022995"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "002142.SZ": {
    "announcements": {
@@ -10073,7 +10073,7 @@
     ],
     "count_12m": 96
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -10144,7 +10144,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002142&orgId=9900003281"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "000001.SZ": {
    "announcements": {
@@ -10272,7 +10272,7 @@
     ],
     "count_12m": 69
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -10343,7 +10343,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000001&orgId=gssz0000001"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688012.SH": {
    "announcements": {
@@ -10471,7 +10471,7 @@
     ],
     "count_12m": 222
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -10526,7 +10526,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=145565"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688820.SH": {
    "announcements": {
@@ -10654,7 +10654,7 @@
     ],
     "count_12m": 71
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -10693,7 +10693,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=333130"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "300760.SZ": {
    "announcements": {
@@ -10821,7 +10821,7 @@
     ],
     "count_12m": 85
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -10892,7 +10892,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300760&orgId=9900035304"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "000651.SZ": {
    "announcements": {
@@ -11020,7 +11020,7 @@
     ],
     "count_12m": 91
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -11091,7 +11091,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000651&orgId=gssz0000651"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600887.SH": {
    "announcements": {
@@ -11219,7 +11219,7 @@
     ],
     "count_12m": 130
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -11290,7 +11290,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=887"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600309.SH": {
    "announcements": {
@@ -11418,7 +11418,7 @@
     ],
     "count_12m": 115
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -11489,7 +11489,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=309"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600690.SH": {
    "announcements": {
@@ -11617,7 +11617,7 @@
     ],
     "count_12m": 119
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -11688,7 +11688,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=690"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600025.SH": {
    "announcements": {
@@ -11816,7 +11816,7 @@
     ],
     "count_12m": 111
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -11847,11 +11847,17 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=109578"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "300502.SZ": {
    "announcements": {
     "items": [
+     {
+      "title": "关于回购股份实施结果暨股份变动的公告",
+      "date": "2026-12-31",
+      "type": null,
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-31/1225762669.PDF"
+     },
      {
       "title": "成都新易盛通信技术股份有限公司2026年第四次临时股东会法律意见书",
       "date": "2026-12-28",
@@ -11965,17 +11971,11 @@
       "date": "2026-12-11",
       "type": null,
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225717895.PDF"
-     },
-     {
-      "title": "独立董事候选人声明与承诺（许煦）",
-      "date": "2026-12-11",
-      "type": null,
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-11/1225717894.PDF"
      }
     ],
-    "count_12m": 148
+    "count_12m": 149
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -12046,7 +12046,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300502&orgId=9900026455"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601995.SH": {
    "announcements": {
@@ -12174,7 +12174,7 @@
     ],
     "count_12m": 185
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -12245,7 +12245,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=183297"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601985.SH": {
    "announcements": {
@@ -12373,7 +12373,7 @@
     ],
     "count_12m": 118
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -12444,7 +12444,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=42817"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601668.SH": {
    "announcements": {
@@ -12572,7 +12572,7 @@
     ],
     "count_12m": 119
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -12643,7 +12643,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1668"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600406.SH": {
    "announcements": {
@@ -12771,7 +12771,7 @@
     ],
     "count_12m": 134
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -12842,7 +12842,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=406"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "603288.SH": {
    "announcements": {
@@ -12970,14 +12970,14 @@
     ],
     "count_12m": 150
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
       "question": "董秘您好，看到信宸资本已完成“淘化大同食品有限公司”出售工作，当前海天味业持有100%股权。请问消息是否属实，是否已经并表，收购金额是多少呢？",
-      "answer": null,
+      "answer": "感谢您的关注。公司已于2026年9月完成对香港淘大100%股权的收购，目前整合工作正在有序推进。按照企业会计准则，公司自实际取得淘大控制权之日起将其纳入合并报表范围，相关财务影响请以公司定期报告披露数据为准。关于收购对价等具体信息，公司将遵守信息披露规则的相关要求，请以公司相关信息披露为准。谢谢。",
       "ask_date": "2026-12-16",
-      "answer_date": null,
+      "answer_date": "2026-12-31",
       "source": "sse_e",
       "url": "https://sns.sseinfo.com/company.do?uid=15546"
      },
@@ -12991,9 +12991,9 @@
      },
      {
       "question": "公司三季报打算分红吗",
-      "answer": null,
+      "answer": "感谢您的关注。公司高度重视股东回报，已制定2025-2027年股东回报规划，每年度现金分红比率不低于80%（不含特别分红，如有），后续具体分红计划请以公司公告为准。谢谢。",
       "ask_date": "2026-12-01",
-      "answer_date": null,
+      "answer_date": "2026-12-31",
       "source": "sse_e",
       "url": "https://sns.sseinfo.com/company.do?uid=15546"
      },
@@ -13041,7 +13041,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=15546"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601766.SH": {
    "announcements": {
@@ -13169,7 +13169,7 @@
     ],
     "count_12m": 96
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -13216,7 +13216,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1766"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601898.SH": {
    "announcements": {
@@ -13344,7 +13344,7 @@
     ],
     "count_12m": 79
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -13415,7 +13415,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1898"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600809.SH": {
    "announcements": {
@@ -13543,7 +13543,7 @@
     ],
     "count_12m": 60
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -13566,7 +13566,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=809"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601818.SH": {
    "announcements": {
@@ -13694,7 +13694,7 @@
     ],
     "count_12m": 95
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -13725,7 +13725,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1818"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "603268.SH": {
    "announcements": {
@@ -13853,7 +13853,7 @@
     ],
     "count_12m": 207
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -13924,7 +13924,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=33154"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601869.SH": {
    "announcements": {
@@ -14052,7 +14052,7 @@
     ],
     "count_12m": 98
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -14115,7 +14115,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=125388"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600188.SH": {
    "announcements": {
@@ -14243,7 +14243,7 @@
     ],
     "count_12m": 198
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -14314,7 +14314,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=188"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "002352.SZ": {
    "announcements": {
@@ -14442,7 +14442,7 @@
     ],
     "count_12m": 209
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -14513,7 +14513,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002352&orgId=9900010448"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600031.SH": {
    "announcements": {
@@ -14641,7 +14641,7 @@
     ],
     "count_12m": 130
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -14712,7 +14712,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=31"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688801.SH": {
    "announcements": {
@@ -14840,7 +14840,7 @@
     ],
     "count_12m": 48
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -14911,7 +14911,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=353147"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688008.SH": {
    "announcements": {
@@ -15039,7 +15039,7 @@
     ],
     "count_12m": 142
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -15110,7 +15110,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=145146"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "000338.SZ": {
    "announcements": {
@@ -15238,7 +15238,7 @@
     ],
     "count_12m": 108
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -15309,7 +15309,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000338&orgId=9900002961"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600930.SH": {
    "announcements": {
@@ -15437,7 +15437,7 @@
     ],
     "count_12m": 121
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -15508,7 +15508,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=313093"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601066.SH": {
    "announcements": {
@@ -15636,7 +15636,7 @@
     ],
     "count_12m": 116
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -15675,7 +15675,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=123807"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601336.SH": {
    "announcements": {
@@ -15803,7 +15803,7 @@
     ],
     "count_12m": 88
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -15874,7 +15874,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1336"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688795.SH": {
    "announcements": {
@@ -16002,7 +16002,7 @@
     ],
     "count_12m": 123
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -16073,7 +16073,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=323108"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600989.SH": {
    "announcements": {
@@ -16201,7 +16201,7 @@
     ],
     "count_12m": 92
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -16272,7 +16272,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=139997"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601009.SH": {
    "announcements": {
@@ -16400,7 +16400,7 @@
     ],
     "count_12m": 82
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -16415,7 +16415,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1009"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600660.SH": {
    "announcements": {
@@ -16543,7 +16543,7 @@
     ],
     "count_12m": 115
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -16614,7 +16614,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=660"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "300124.SZ": {
    "announcements": {
@@ -16742,7 +16742,7 @@
     ],
     "count_12m": 166
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -16813,7 +16813,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300124&orgId=9900012527"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601100.SH": {
    "announcements": {
@@ -16941,7 +16941,7 @@
     ],
     "count_12m": 59
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -16988,7 +16988,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1100"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "002379.SZ": {
    "announcements": {
@@ -17116,7 +17116,7 @@
     ],
     "count_12m": 167
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -17187,7 +17187,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002379&orgId=9900011448"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "000725.SZ": {
    "announcements": {
@@ -17315,7 +17315,7 @@
     ],
     "count_12m": 160
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -17386,7 +17386,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000725&orgId=gssz0000725"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600016.SH": {
    "announcements": {
@@ -17514,7 +17514,7 @@
     ],
     "count_12m": 68
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -17545,7 +17545,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=16"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "601688.SH": {
    "announcements": {
@@ -17673,7 +17673,7 @@
     ],
     "count_12m": 115
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -17744,7 +17744,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=1688"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688802.SH": {
    "announcements": {
@@ -17872,7 +17872,7 @@
     ],
     "count_12m": 122
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -17943,7 +17943,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=323111"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "600018.SH": {
    "announcements": {
@@ -18071,7 +18071,7 @@
     ],
     "count_12m": 106
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -18110,7 +18110,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=18"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "000776.SZ": {
    "announcements": {
@@ -18238,7 +18238,7 @@
     ],
     "count_12m": 298
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -18261,7 +18261,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=000776&orgId=gssz0000776"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "302132.SZ": {
    "announcements": {
@@ -18389,7 +18389,7 @@
     ],
     "count_12m": 77
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -18460,7 +18460,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=302132&orgId=9900013408"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "002050.SZ": {
    "announcements": {
@@ -18588,7 +18588,7 @@
     ],
     "count_12m": 145
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -18659,7 +18659,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=002050&orgId=gssz0002050"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "688072.SH": {
    "announcements": {
@@ -18787,7 +18787,7 @@
     ],
     "count_12m": 273
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -18802,7 +18802,7 @@
     "count_12m": null,
     "url": "https://sns.sseinfo.com/company.do?uid=247110"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   },
   "300033.SZ": {
    "announcements": {
@@ -18930,7 +18930,7 @@
     ],
     "count_12m": 53
    },
-   "announcements_at": "2026-12-31T15:11:56+08:00",
+   "announcements_at": "2026-12-31T19:31:20+08:00",
    "qa": {
     "items": [
      {
@@ -19001,7 +19001,7 @@
     "count_12m": null,
     "url": "https://irm.cninfo.com.cn/views/interactiveAnswer?stockcode=300033&orgId=9900008416"
    },
-   "qa_at": "2026-12-31T15:11:56+08:00"
+   "qa_at": "2026-12-31T19:31:20+08:00"
   }
  }
 }
