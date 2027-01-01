@@ -1,14 +1,14 @@
 {
  "meta": {
   "quote_date": "2026-12-31",
-  "generated_at": "2027-01-01T23:51:30+08:00",
+  "generated_at": "2027-01-02T00:45:06+08:00",
   "snapshot_generated_at": "2026-12-31T23:14:33+08:00",
   "sources": {
    "kline": "腾讯前复权日 K",
    "dividends": "东方财富数据中心分红明细"
   },
   "member_count": 100,
-  "covered": 99
+  "covered": 100
  },
  "metrics": {
   "601398.SH": {
@@ -781,6 +781,17 @@
    "dps_fiscal_year": 2025,
    "dps_pretax": 0.383
   },
+  "600809.SH": {
+   "price": 158.06,
+   "ytd_return": -4.29,
+   "return_1y": -4.29,
+   "return_3y": -26.05,
+   "high_52w": 177.41,
+   "low_52w": 97.08,
+   "dividend_yield": 4.15,
+   "dps_fiscal_year": 2025,
+   "dps_pretax": 6.56
+  },
   "601818.SH": {
    "price": 3.26,
    "ytd_return": -1.66,
@@ -1101,7 +1112,5 @@
    "dps_pretax": 5.2
   }
  },
- "errors": {
-  "600809.SH": "TimeoutError The read operation timed out"
- }
+ "errors": {}
 }
